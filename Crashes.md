@@ -1,3 +1,5 @@
+*Please visit https://docs.google.com/forms/d/e/1FAIpQLSeefaYQduMST_lg0IsYxZko8tHLKe2vtVZLFaPNycyhY4bidQ/viewform if you want to contribute your own compatibility report. Modifications to this page will be overwritten on sync-ups.*
+
 |  **Game** | **Distro** | **Driver** | **Specs** |
 |  :------: | :------: | :------: | :------ |
 |  **3DMark** | Arch Linux 64-bit (Kernel 4.18.4) | Mesa-git 104270.aa79cc2bc8-1 | i5-4690K / RX 580 |
