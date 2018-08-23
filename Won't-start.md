@@ -46,3 +46,4 @@
 |  **Trials: Fusion** | Antergos | AMDGPU | i5 6500, R9 380 |
 |  **Virtua Tennis 4** | Ubuntu 18.04 | Nvidia 396 | Nvidia 750Ti |
 |  **Yu-Gi-Oh Duel Links** | Fedora 28 | Intel Skylake GT2 ? | Intel(R) Core(TM) i7-6600U CPU @ 2.60GHz |
+|  **Cobalt** | Archlinux | Mesa 18.1 | i7-8700K, Vega64 |
