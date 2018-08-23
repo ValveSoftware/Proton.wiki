@@ -38,6 +38,7 @@
 |  **Ride 2** | Arch Linux | NVIDIA 396.51 | i7-4790k, GTX 1060, 16GB ram |
 |  **Rogue System** | Solus (rolling) | Intel iGPU ? | i5-7200U |
 |  **The Darkness II** | Antergos | Mesa-git 18.3 | i5-8400, RX 480 |
+|  **The Darkness II** | Antergos | NVIDIA 396.54-5 | Ryzen 1700, GTX 1050 TI |
 |  **The Sims 3** | Debian stretch 4.12 | ? | Nvidia 1080 |
 |  **The Sims 3** | Xubuntu | Nvidia Proprietary ? | i5 6600k, 780ti |
 |  **The Witness** | Ubuntu 18.04.1 | ? | HD Graphics 620 |
