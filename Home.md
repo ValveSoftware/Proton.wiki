@@ -4,3 +4,6 @@ Welcome to the wiki.
 
 ## Community
 * [[Compatibility Reports|Community Compatibility Reports]]
+
+## FAQ
+* [[Proton FAQ]]
