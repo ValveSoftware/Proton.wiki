@@ -1,3 +1,5 @@
+*Please visit https://docs.google.com/forms/d/e/1FAIpQLSeefaYQduMST_lg0IsYxZko8tHLKe2vtVZLFaPNycyhY4bidQ/viewform if you want to contribute your own compatibility report. Modifications to this page will be overwritten on sync-ups.*
+
 |  **Game** | **Distro** | **Driver** | **Specs** |
 |  :------: | :------: | :------: | :------ |
 |  **10 Seconds Ninja** | Ubuntu 18.04 | NVIDIA 396 | Intel i5-3210M  NVIDIA GeForce 610M |
