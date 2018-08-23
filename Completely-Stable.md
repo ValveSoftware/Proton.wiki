@@ -1,5 +1,5 @@
 |  **Game** | **Distro** | **Driver** | **Specs** |
-|  :------: | :------: | :------: | :------: | :------ |
+|  :------: | :------: | :------: | :------ |
 |  **10 Seconds Ninja** | Ubuntu 18.04 | NVIDIA 396 | Intel i5-3210M  NVIDIA GeForce 610M |
 |  **100% Orange Juice** | Kubuntu 18.04 | Mesa 18.1.6 | i5 3570 / RX 480 8GB |
 |  **200% Mixed Juice!** | Elementary OS 0.4.1 Loki  | NVIDIA 396.51 | FX-6100 / GTX 1050 |
