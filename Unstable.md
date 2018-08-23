@@ -1,3 +1,5 @@
+|  **Game** | **Distro** | **Driver** | **Specs** | **Notes** |
+|  :------: | :------: | :------: | :------: | :------ |
 |  **100% Orange Juice** | Elementary OS 0.4.1 Loki  | NVIDIA 396.51 | FX-6100 / GTX 1050 | A DXError popup appears, but after dismissal the game runs normally. Online play reports you as being disconnected from Steam, but online play is possible. Your profile will show you as LV0 with 0 wins. |
 |  **A Hat In Time** | Linux Mint 19 | Mesa 18.1 Git | Ryzen 5 1500x / RX 470 | Loading is Slow as molasses. Grab a cup of Tea. Menu's run at 10fps. World has minor glitches in the level. |
 |  **Absolver** | Gentoo | NVIDIA 396.51 | i5-6600k / GTX 1070 | Game runs in offline mode, can't play online due to EAC. At one point, EAC worked in lutris's patched fortnite build of wine. Framerate also seems worse with Proton. |
