@@ -1,7 +1,6 @@
 |  **Game** | **Distro** | **Driver** | **Specs** |
 |  :------: | :------: | :------: | :------: |
 |  **1993 Space Machine** | Arch Linux | ? | ? |
-|  ------ | ------ | ------ | ------ |
 |  **80 Days** | Antergos x64 KDE (4.18.3-arch1-1) | Mesa 18.1.6 | i7-7550U/ Intel HD 620 |
 |  **A Fistful of Gun** | Antergos 64-Bit (Kernel 4.18.3) | AMDGPU Mesa 18.1.6 | i5 6500 / R9 380 |
 |  **A Hat In Time** | Ubuntu 18.04 | Nvidia 396.51 | Xeon E5-2680 v4 / GTX 1070 |
