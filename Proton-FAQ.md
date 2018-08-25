@@ -7,7 +7,6 @@
 - [How does Proton manage WINE prefixes?](#how-does-proton-manage-wine-prefixes)
 - [Where are Proton's Wine binaries located?](#where-are-protons-wine-binaries-located)
 - [None of my games are launching / "prefix not owned by you" error](#none-of-my-games-are-launching--prefix-not-owned-by-you-error)
-- [None of my games are launching / "prefix not owned by you" error](#none-of-my-games-are-launching--prefix-not-owned-by-you-error-1)
 - [My game has a graphics launcher that only runs once and I need to change stuff!](#my-game-has-a-graphics-launcher-that-only-runs-once-and-i-need-to-change-stuff)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
