@@ -45,4 +45,10 @@ This is likely caused by attempting to launch games from a library located on an
 This is likely caused by attempting to launch games from a library located on an NTFS partition which is not owned by your user. See [#35](https://github.com/ValveSoftware/Proton/issues/35#issuecomment-414949271) for information on how to fix this.
 
 # My game has a graphics launcher that only runs once and I need to change stuff!
-"Proton-FAQ.md" 36L, 2143C
+
+In this case, you have a few options:
+
+* Remove the compatdata folder `~/.local/share/Steam/steamapps/compatdata/<APPID>` and relaunch the game
+* Delete or modify the ini/settings file (if the game saves one)
+* Reinstall the game
+* Launch the exe manually with Proton (requires a desktop launcher file, untested)
