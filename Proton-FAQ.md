@@ -43,10 +43,6 @@ All of Proton's binaries and libraries are stored in `Proton 3.7/dist/`. The mai
 
 This is likely caused by attempting to launch games from a library located on an NTFS partition which is not owned by your user. See [#35](https://github.com/ValveSoftware/Proton/issues/35#issuecomment-414949271) for information on how to fix this.
 
-# None of my games are launching / "prefix not owned by you" error
-
-This is likely caused by attempting to launch games from a library located on an NTFS partition which is not owned by your user. See [#35](https://github.com/ValveSoftware/Proton/issues/35#issuecomment-414949271) for information on how to fix this.
-
 # My game has a graphics launcher that only runs once and I need to change stuff!
 
 In this case, you have a few options:
