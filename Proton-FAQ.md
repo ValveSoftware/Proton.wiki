@@ -24,6 +24,9 @@ Keep in mind that Proton will be installed in the same library as the first Stea
 
 The configuration file is called `user_settings.py` and it is located in the "Proton 3.7" directory. You can either manually create the file, or edit the sample configuration `user_settings.sample.py` by renaming it to `user_settings.py`. 
 
+# How to enable Proton logs?
+
+Rename Proton settings file as mentioned above. Logs will be saved to $HOME/steam-$STEAM_APP_ID.log, overwriting any previous log with that name.
 
 # How does Proton manage WINE prefixes?
 
