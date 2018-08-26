@@ -39,7 +39,7 @@ Saved games are stored in the game's WINE prefix. For example, if a game's save 
 ```C:\Users\username\My Documents\My Games\SaveFolder```  
 on Windows, the folder would be located in  
 ```(path-to-prefix)/drive_c/users/username/My Documents/My Games/SaveFolder```  
-The [How does Proton manage WINE prefixes?](#how-does-proton-manage-wine-prefixes) covers how to find a game's WINE prefix.
+The [How does Proton manage WINE prefixes?](#how-does-proton-manage-wine-prefixes) section covers how to find a game's WINE prefix.
 
 # Where are Proton's WINE binaries located?
 
