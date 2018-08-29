@@ -58,3 +58,9 @@ In this case, you have a few options:
 * Delete or modify the ini/settings file (if the game saves one)
 * Reinstall the game
 * Launch the exe manually with Proton (requires a desktop launcher file, untested)
+
+# How to enable DXVK HUD with Proton.
+
+In launch options 
+* DXVK_HUD=1 %command% **or** 
+* DXVK_HUD=fps,devinfo %command%
