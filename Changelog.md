@@ -1,4 +1,8 @@
 ## Available in Proton 3.16 Beta:
+###### 3.16-3:
+- Fixed debug DXVK, again; same issue as originally fixed by 3.7-2 surfaced again with our new build system
+- Enabled more optimizations and instruction sets for Wine
+- Minor alt-tab fixes for Unreal Engine 1 games
 ###### 3.16-2:
 - DXVK is again built as a Windows DLL, due to incompatibilities with the Steam runtime. This should fix widespread crashes with Direct3D 11 titles.
 - DXVK updated to 0.90.
