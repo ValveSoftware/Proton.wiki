@@ -1,5 +1,7 @@
-[[Changelog|Changelog]]
-[[Driver Requirements|Requirements]]
+## Changelog
+* [[Changelog|Changelog]]
+## Requirements
+* [[Driver Requirements|Requirements]]
 
 # Sections
 
