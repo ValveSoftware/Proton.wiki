@@ -1,4 +1,5 @@
-Welcome to the wiki.
+[[Changelog|Changelog]]
+[[Requirements|Driver Requirements]]
 
 # Sections
 
