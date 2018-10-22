@@ -1,6 +1,6 @@
 ## QUICKSTART
 * [[Changelog|Changelog]]
-* [[Driver Requirements|Requirements]]
+* [[System and Driver Requirements|Requirements]]
 
 # Sections
 
