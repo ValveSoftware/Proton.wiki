@@ -13,7 +13,9 @@ Install Docker and make it start automatically:
 
 Proton build system expects, that Docker can be started by a user, so you need to:
 
-    $ sudo groupadd docker && sudo gpasswd -a ${USER} docker && sudo systemctl restart docker
+    $ sudo groupadd docker
+    $ sudo gpasswd -a ${USER} docker
+    $ sudo systemctl restart docker
     $ newgrp docker
 
 You can read more about docker installation in Fedora [here](https://developer.fedoraproject.org/tools/docker/docker-installation.html).
