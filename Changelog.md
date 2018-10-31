@@ -1,4 +1,11 @@
 ## Available in Proton 3.16 Beta:
+###### 3.16-4:
+- Proton now ships with corefonts support. This should fix many games with missing text, or that crash due to missing font support.
+- Significant Steamworks compatibility improvements. This should fix SOULCALIBUR VI's network failure when launched through Steam Play.
+- For Direct3D games (both DXVK and wined3d), Nvidia cards are now reported as if they are actually AMD cards. This prevents games from trying to load the Windows-only nvapi library and crashing or giving very bad performance.
+- Mouse focus and clipping improvements.
+- Upgrade OpenVR SDK support.
+- Fix for a keyboard input issue in S.T.A.L.K.E.R. games.
 ###### 3.16-3:
 - Fixed debug DXVK, again; same issue as originally fixed by 3.7-2 surfaced again with our new build system
 - Enabled more optimizations and instruction sets for Wine
