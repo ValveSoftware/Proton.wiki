@@ -1,11 +1,3 @@
-These compatibility reports mirror a [community-driven data project](https://spcr.netlify.com) to which you can contribute your own report. 
+You can track the latest compatibility reports from the community on [ProtonDB](https://www.protondb.com/) (formerly known as Steam Play Community Reports). Reports for a specific game are available under url `https://www.protondb.com/app/<appid>`, e.g. [reports for Doom (2016)](https://www.protondb.com/app/379720). The site uses rating system similar to [Wine AppDB rating](https://wiki.winehq.org/AppDB_Rating_Definitions).
 
-Please submit your reports through [this form](https://spcr.netlify.com/contribute).  *Do not edit these pages directly; all additions will be lost when replicating updates to the upstream spreadsheet.*
-
-### Report sections
-* [[Completely Stable|Completely Stable]]
-* [[Stable|Stable]]
-* [[Unstable|Unstable]]
-* [[Unplayable|Unplayable]]
-* [[Crashes|Crashes]]
-* [[Won't Start|Won't Start]]
+ProtonDB provides [statistics of all reports](https://www.protondb.com/stats). Raw reports can be downloaded from [here](https://github.com/bdefore/protondb-data).
