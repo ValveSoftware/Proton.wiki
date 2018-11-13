@@ -31,7 +31,7 @@ Now it's time to reboot your machine.
 
 ## Install build dependencies
 
-    $ sudo dnf install gnupg2 meson gcc-c++ \
+    $ sudo dnf install gnupg2 meson gcc-c++ fontforge \
                        mingw64-gcc mingw64-gcc-c++ mingw64-winpthreads-static \
                        mingw32-gcc mingw32-gcc-c++ mingw32-winpthreads-static
 
