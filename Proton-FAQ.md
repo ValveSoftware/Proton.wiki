@@ -70,7 +70,7 @@ See [the DXVK README](https://github.com/doitsujin/dxvk/blob/master/README.md#hu
 
 # Where are game documents defined in Proton?
 
-Path for `C:/users/<USER>/Documents` is defined in `/home/<USER>/.local/share/<developer>/...`
+Path for `C:/users/<USER>/My Documents` is defined in `/home/<USER>/.local/share/<developer>/...`
 
 e.g: `/home/<USER>/.local/share/cdprojektred/witcher2/GameDocuments`
 
