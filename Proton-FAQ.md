@@ -67,3 +67,11 @@ In launch options
 * `DXVK_HUD=fps,devinfo %command%`
 
 See [the DXVK README](https://github.com/doitsujin/dxvk/blob/master/README.md#hud) for a full list of HUD configuration options.
+
+# Where are game documents defined in Proton?
+
+Path for `C:/users/<USER>/Documents` is defined in `/home/<USER>/.local/share/<developer>/...`
+
+e.g: `/home/<USER>/.local/share/cdprojektred/witcher2/GameDocuments`
+
+This file location is usually used for modding, gamesaves and additional configuration.
