@@ -1,4 +1,5 @@
 ## Available in Proton 3.16 Beta:
+###### 3.16-6:
 - Support for gnutls >= 3.0, which should fix many networking issues with games. Note the Steam runtime doesn't ship this yet, so your distribution will need to provide it. For users on distros that don't provide this, Steam Play will still use the Steam runtime library as before. When the Steam runtime is updated, this will be available for all users. In our testing, we saw improvements in Eve Online, DOOM (2016) multiplayer, and HELLDIVERS.
 - Other networking fixes, too. In particular, Hitman 2 and Metal Gear Solid 5 should now be working online.
 - DXVK is upgraded to 0.94. In addition to the DXVK release notes, Dishonored 2 and Middle-earth: Shadow of War appear to be working with this release.
