@@ -24,7 +24,7 @@ https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa
 
 **VR Users should skip this section and see AMD+VR instead.**
 
-Linux users with AMD or Intel graphics cards should install recent versions of Mesa and LLVM through this repository: https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa
+Linux users with AMD or Intel Graphics Technology should install recent versions of Mesa and LLVM through this repository: https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
