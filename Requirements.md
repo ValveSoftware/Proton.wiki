@@ -49,6 +49,6 @@ You will need NVIDIA 396.54 or Mesa 18.1.x at a minimum. LLVM7 or above is recom
 ## Core OpenGL games (DOOM 2016, Google Earth VR, Wolfenstein: The Old Blood, etc):
 AMD/Intel users will need Mesa 18.2.x at a minimum.
 
-# FD LIMIT REQUIREMENTS
+# FD LIMIT REQUIREMENTS (systemd < 240)
 
-Proton uses the 'esync' patchset for performance improvements in multi-threaded games. It can require a higher File Descriptor limit per process than what it set up by default in some distributions. If you're not running Ubuntu, SteamOS or Debian, please follow the instructions over at https://github.com/zfigura/wine/blob/esync/README.esync to increase your FD limit.
+Proton uses the 'esync' patchset for performance improvements in multi-threaded games. It can require a higher File Descriptor limit per process than what it set up by default in some distributions. If you're not running Ubuntu, SteamOS or Debian, please follow the instructions over at https://github.com/zfigura/wine/blob/esync/README.esync to increase your FD limit. This is no longer required if you are using systemd 240 or later.
