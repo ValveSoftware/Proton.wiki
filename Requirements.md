@@ -64,6 +64,7 @@ echo "blacklist radeon" | sudo tee --append /etc/modprobe.d/blacklist.conf
 echo "options amdgpu si_support=1 cik_support=1" | sudo tee --append /etc/modprobe.d/amdgpu.conf
 sudo update-initramfs -u
 ```
+After that remember to reboot your PC.
 
 # FD LIMIT REQUIREMENTS (systemd < 240)
 
