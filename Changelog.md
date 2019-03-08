@@ -1,4 +1,10 @@
 ## Available in Proton 3.16 Beta:
+###### 3.16-8:
+- Fix for Unity games with the mouse cursor drifting to the bottom-right.
+- Update DXVK to 1.0.
+- Fix for networking in some games, including Sword Art Online: Fatal Bullet.
+- Improved steamworks API support for more older games, and some newer games like Battlerite.
+- Fixes for some DX9 games on certain hardware, including Final Fantasy XI.
 ###### 3.16-7:
 - Fix for fullscreen behavior in Into The Breach.
 - Fix for crashes in some d3d9 games on Mesa.
