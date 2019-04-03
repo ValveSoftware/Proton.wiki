@@ -1,4 +1,10 @@
 ## Available in Proton 4.2:
+###### 4.2-2:
+- Corrected command line parameters for some games, including Wadjet Eye games like Blackwell Epiphany.
+- Fixed some games failing or crashing in certain locales like Turkish.
+- Updated FAudio to 19.03-25-g8105923.
+- Fixed a crash when alt-tabbing out of Deus Ex.
+- Restored previous .NET installer functionality.
 ###### 4.2-1:
 - Rebased Proton patches on top of Wine 4.2. There are more than 2,400 improvements to Wine between those versions. 166 patches from Proton 3.16 have been upstreamed or are no longer needed.
 - Update DXVK to 1.0.1.
