@@ -1,4 +1,13 @@
 ## Available in Proton 4.2:
+###### 4.2-3:
+- Proton now includes wine-mono. Enables many XNA games, Unreal Engine 3 games, game launchers, and more.
+- The launcher and updater for Warframe is now functional.
+- Fix text input in Age of Empires II HD.
+- NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 is now playable.
+- Evochron Mercenary is now playable.
+- Continue maintaining Uplay functionality.
+- Update DXVK to [1.0.3](https://github.com/doitsujin/dxvk/releases/tag/v1.0.3).
+- Update FAudio to 19.04-13-ge8c0855.
 ###### 4.2-2:
 - Corrected command line parameters for some games, including Wadjet Eye games like Blackwell Epiphany.
 - Fixed some games failing or crashing in certain locales like Turkish.
