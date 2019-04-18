@@ -18,6 +18,10 @@
 - Better support for games that use IVRInput for controller input in VR.
 - Further improvements and new features in the "easy path" build system. Run "make help" in the Proton directory for documentation.
 ## Available in Proton 3.16 Beta:
+###### 3.16-9:
+- Update DXVK to 1.0.2.
+- Fixed some games failing or crashing in certain locales like Turkish.
+- Fix minor xaudio2 and winhttp bugs.
 ###### 3.16-8:
 - Fix for Unity games with the mouse cursor drifting to the bottom-right.
 - Update DXVK to 1.0.
