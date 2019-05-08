@@ -22,6 +22,9 @@ Tracked at https://github.com/ValveSoftware/Proton/issues/2613 by @HonkingGoose.
 Tracked at https://github.com/ValveSoftware/Proton/issues/2624 by @HonkingGoose.
 - ```err:module:import_dll Library MFC42.DLL```
 
+### Valve CEG DRM
+Currently games using Valve's CEG DRM don't work, this is tracked at https://github.com/ValveSoftware/Proton/issues/753
+
 ---
 
 ## Missing cinematic/cutscenes:
