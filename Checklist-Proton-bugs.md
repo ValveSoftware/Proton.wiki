@@ -36,7 +36,7 @@ These are tracked at https://github.com/ValveSoftware/Proton/issues/1464 by @Hon
 - ```mfplat.dll```
 - ```mfplay.dll```
 - ```mfreadwrite.dll```
-- ```mfstartup/dll```
+- ```mfstartup.dll```
 
 ### Quartz
 - ```quartz.dll```
