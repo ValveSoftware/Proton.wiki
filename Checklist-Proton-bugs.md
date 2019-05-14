@@ -32,7 +32,7 @@ You can look for `cegpublickey` on `https://steamdb.info/app/<appid>/config/` to
 ## Missing cinematic/cutscenes:
 
 Problems with missing cinematics/cutscenes are most likely due to Media Foundation, Quartz or WMVcore issues. 
-These are tracked at https://github.com/ValveSoftware/Proton/issues/1464 by @HonkingGoose.
+These are tracked at https://github.com/ValveSoftware/Proton/issues/1464
 
 ### Media Foundation
 - ```mfplat.dll```
