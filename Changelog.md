@@ -1,4 +1,13 @@
 ## Available in Proton 4.2:
+###### 4.2-4:
+* Fix crash on launch for RAGE 2. (requires Mesa development builds on AMD)
+* Update DXVK to v1.1.1.
+* Improve Vulkan support for the new No Man's Sky Vulkan build.
+* Better icons in some window managers.
+* Fix occasional stuck Wine process when upgrading Proton version.
+* Fix controller detection for Yakuza Kiwami and Telltale games.
+* Fix terrain generation in Space Engineers.
+* Fix for Flower failing to launch.
 ###### 4.2-3:
 - Proton now includes wine-mono. Enables many XNA games, Unreal Engine 3 games, game launchers, and more.
 - The launcher and updater for Warframe is now functional.
