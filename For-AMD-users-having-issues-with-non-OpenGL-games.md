@@ -36,6 +36,10 @@ If your desktop environment doesn't load, check the kernel log by running `sudo 
 
 https://wiki.archlinux.org/index.php/AMDGPU
 
+## Instructions for Gentoo Linux
+
+https://wiki.gentoo.org/wiki/AMDGPU
+
 ## If you're still encountering issues
 
 Write a message in https://github.com/ValveSoftware/Proton/issues/813.
