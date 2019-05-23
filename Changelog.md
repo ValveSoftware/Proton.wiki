@@ -1,6 +1,6 @@
 ## Available in Proton 4.2:
 ###### 4.2-5:
-- Update DXVK to [1.2.1].(https://github.com/doitsujin/dxvk/releases/tag/v1.2.1).
+- Update DXVK to [1.2.1](https://github.com/doitsujin/dxvk/releases/tag/v1.2.1).
 - Support for new Steam networking APIs. Should fix some newer titles, including A Hat in Time.
 - Many controller layout fixes. Should fix controller layout in many Unity-based titles, including Subnautica, and some Ubisoft titles.
 ###### 4.2-4:
