@@ -67,7 +67,6 @@ Now it's time to build Proton itself:
 
     $ mkdir proton-mybuild
     $ cd proton-mybuild
-    $ ../configure.sh --steam-runtime64=docker:steam-proton-dev --steam-runtime32=docker:steam-proton-dev32
     $ ../proton/configure.sh --steam-runtime64=docker:steam-proton-dev --steam-runtime32=docker:steam-proton-dev32 --steam-runtime="$HOME/.local/share/Steam/ubuntu12_32/steam-runtime" --build-name="proton-mybuild"
     $ make
 
