@@ -6,6 +6,8 @@ These instructions cover configuring a NTFS disk containing Steam games, that wa
 
 - Ubuntu 18.10
 - Ubuntu 19.04
+- Pop!_OS 18.10
+- Pop!_OS 19.04
 
 # Configuring and Automounting the NTFS Partition
 
@@ -69,6 +71,7 @@ $ sudo reboot
 ```
 
 ## Preventing NTFS Read Errors
+**THERE HAS BEEN A REPORT THAT THIS MAY CAUSE DATA LOSS**
 
 Due to the nature of NTFS, creating files/folders with characters Windows cannot read will cause disk errors (leading to games that don't launch), the most common issue is a `;` character in filenames that Proton creates on the NTFS disk.
 
