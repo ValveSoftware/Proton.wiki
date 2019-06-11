@@ -1,4 +1,6 @@
 ## Available in Proton 4.2:
+###### 4.2-7:
+- Fix for performance and sound regression that affected some games, like Wolfenstein: The New Order.
 ###### 4.2-6:
 - More fixes for the new Steam networking API. A Hat In Time's online multiplayer should be functional now.
 - DXVK 1.2.1 has been rebuilt with a modern compiler. This should increase performance especially for 32-bit games. (Note, if you build Proton yourself in Vagrant, you will want to `make clean` and `vagrant provision` to take advantage of the new compiler; or simply destroy and re-create the VM.)
