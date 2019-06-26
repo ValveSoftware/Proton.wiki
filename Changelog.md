@@ -1,7 +1,6 @@
 ## Available in Proton 4.2:
 ###### 4.2-8:
 - Fixes for games which embed web browsers using the Steam client. For example, Football Manager 2019.
-- Fix for Planet Coaster crashing on launch.
 - Fix an issue with Bloodstained: Ritual of the Night and other titles crashing with an error dialog on exit.
 - Upgrade wine-mono to 4.9.0, which includes winforms support. This may help some game launchers.
 - Various window management and alt-tab fixes.
