@@ -1,4 +1,6 @@
 ## Available in Proton 4.2:
+###### 4.2-9:
+- Fixes for multiplayer functionality in Mordhau, SOULCALIBUR VI, and others with problems from 4.2-8.
 ###### 4.2-8:
 - Fixes for games which embed web browsers using the Steam client. For example, Football Manager 2019.
 - Fix an issue with Bloodstained: Ritual of the Night and other titles crashing with an error dialog on exit.
