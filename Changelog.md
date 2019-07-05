@@ -56,7 +56,7 @@
 - Proton's fullscreen hack now works for GDI-based games.
 - Better support for games that use IVRInput for controller input in VR.
 - Further improvements and new features in the "easy path" build system. Run "make help" in the Proton directory for documentation.
-## Available in Proton 3.16 Beta:
+## Available in Proton 3.16:
 ###### 3.16-9:
 - Update DXVK to 1.0.2.
 - Fixed some games failing or crashing in certain locales like Turkish.
@@ -93,7 +93,6 @@
 - Compatibility improvements for changing paths between Linux and Windows using the Steam API. Among other things, this should fix Steam Controller icon images in certain games.
 - Minor fixes for PulseAudio users with certain hardware.
 - For developers, optional support for Vagrant, which should ease the process of creating Proton build VMs.
-## Available in Proton 3.16:
 ###### 3.16-4:
 - Proton now ships with corefonts support. This should fix many games with missing text, or that crash due to missing font support.
 - Significant Steamworks compatibility improvements. This should fix SOULCALIBUR VI's network failure when launched through Steam Play.
