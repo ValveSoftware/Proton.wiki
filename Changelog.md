@@ -1,4 +1,10 @@
 ## Available in Proton 4.11:
+###### 4.11-2:
+- Update DXVK to v1.3.2.
+- Update FAudio to 19.08.
+- Update wine-mono to 4.9.2. This is known to fix DARK and DLC quest.
+- For high framerate displays, also report a 60 FPS mode, for older games that require it.
+- Earth Defense Force 5 and Earth Defense Force 4.1 will no longer freeze when prompted to input text.
 ###### 4.11-1:
 - Rebased Proton patches on top of Wine 4.11. This brings more than 3300 improvements from Wine into Proton. 154 patches from Proton 4.2 were upstreamed or are no longer needed.
 - Proton now ships with D9VK v0.13f. D9VK is an experimental Vulkan-based Direct3D 9 renderer. It must be enabled by the user with the PROTON_USE_D9VK user setting.
