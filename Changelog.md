@@ -1,6 +1,6 @@
 ## Available in Proton 4.11:
 ###### 4.11-2:
-- Update DXVK to v1.3.2.
+- Update DXVK to [v1.3.2](https://github.com/doitsujin/dxvk/releases/tag/v1.3.2).
 - Update FAudio to 19.08.
 - Update wine-mono to 4.9.2. This is known to fix DARK and DLC quest.
 - For high framerate displays, also report a 60 FPS mode, for older games that require it.
