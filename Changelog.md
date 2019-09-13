@@ -1,4 +1,12 @@
 ## Available in Proton 4.11:
+###### 4.11-4:
+- Improve behavior of PlayStation 4 controllers and controllers connected by Bluetooth.
+- More improvements to mouse capture and window focus loss behavior.
+- Farming Simulator 19 is now playable.
+- Fix some graphics issues in A Hat in Time and Ultimate Marvel vs Capcom 3.
+- Update DXVK to v1.3.4
+- Update D9VK to 0.21-rc-p.
+- Update FAudio to 19.09.
 ###### 4.11-3:
 - Games will now attempt to access gamepads directly, instead of Proton emulating gamepads as if they were Xbox controllers. This means PlayStation 4 gamepads as well as fighting gamepads and other controllers will behave much more like they do on Windows. If you would like your gamepad to be emulated as if it were an Xbox controller, please use the Steam client controller mapping feature. If the controller cannot be accessed directly, due to a permissions issue, it will continue to be presented like an Xbox controller.
 - fsync hang and crash fixes.
