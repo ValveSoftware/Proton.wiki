@@ -1,4 +1,9 @@
 ## Available in Proton 4.11:
+###### 4.11-5:
+- Fix a crash caused by certain input devices that was introduced in Proton 4.11-4.
+- Fix games running in virtual desktops and semi-transparent windows, both problems introduced in Proton 4.11-4.
+- Performance optimization when using a controller on amdgpu driver.
+- Improvement to fsync implementation when WINEFSYNC_SPINCOUNT is set.
 ###### 4.11-4:
 - Improve behavior of PlayStation 4 controllers and controllers connected by Bluetooth.
 - More improvements to mouse capture and window focus loss behavior.
