@@ -1,4 +1,8 @@
 ## Available in Proton 4.11:
+###### 4.11-6:
+- The Surge 2 is now playable (currently doesn't work on radv).
+- Beginnings of support for Rockstar's new launcher. There is more work to do here, but Grand Theft Auto 5 should be playable again.
+- Update DXVK to v1.4.
 ###### 4.11-5:
 - Fix a crash caused by certain input devices that was introduced in Proton 4.11-4.
 - Fix games running in virtual desktops and semi-transparent windows, both problems introduced in Proton 4.11-4.
