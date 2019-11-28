@@ -1,4 +1,9 @@
 ## Available in Proton 4.11:
+###### 4.11-9:
+- Fix performance regression in 4.11-8 that affected 32-bit games using DXVK and D9VK.
+- Fix reporting too little GPU memory for certain GPUs.
+- Restore steering wheel controller force feedback.
+- Fix crash launching Crazy Machines 3 with certain GPUs.
 ###### 4.11-8:
 - Proton now includes vkd3d, which provides Direct3D 12 support.
 - Improvements for the Rockstar Launcher and Grand Theft Auto 5.
