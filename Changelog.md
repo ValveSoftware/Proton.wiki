@@ -1,4 +1,9 @@
 ## Available in Proton 4.11:
+###### 4.11-11:
+- Fix stuttering mouse cursor issue during longer play sessions.
+- [Update DXVK to v1.5](https://github.com/doitsujin/dxvk/releases/tag/v1.5), which now includes D9VK.
+- GTA5's latest update is now playable.
+- Restore support for mapped mouse cursor buttons.
 ###### 4.11-10:
 - Halo: The Master Chief Collection is now playable! Users on older distributions (with gnutls earlier than 3.5.4) will require the Steam Beta client for now. Some game modes are disabled due to missing EasyAntiCheat support.
 - Major improvements to mouse handling. In our testing, this improved Fallout 4, Furi, and Metal Gear Solid V mouse behavior.
