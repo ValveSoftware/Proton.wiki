@@ -30,6 +30,10 @@ Now it's time to reboot your machine.
     $ sudo apt-get install gnupg2 meson gcc g++ fontforge \
                            mingw-w64 mingw-w64-common mingw-w64-tools
 
+If the repository version of Meson is too old, install using pip:
+
+    $ pip3 install meson
+
 ## Obtain the source code
 
 Clone Proton repository using `--recurse-submodules` to automatically initialize all submodules:
