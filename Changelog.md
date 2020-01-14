@@ -1,4 +1,10 @@
 ## Available in Proton 4.11:
+###### 4.11-12:
+- Update DXVK to [v1.5.1](https://github.com/doitsujin/dxvk/releases/tag/v1.5.1).
+- Fix Xbox controller buttons in Elex.
+- Improve mouse cursor behavior in IL-2 Sturmovik.
+- Support newer OpenVR SDKs. Audioshield and Dance Collider are now playable.
+- Update steamworks SDK support.
 ###### 4.11-11:
 - Fix stuttering mouse cursor issue during longer play sessions.
 - [Update DXVK to v1.5](https://github.com/doitsujin/dxvk/releases/tag/v1.5), which now includes D9VK.
