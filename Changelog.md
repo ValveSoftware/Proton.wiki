@@ -1,4 +1,8 @@
 ## Available in Proton 5.0:
+###### 5.0-2:
+- Fix frequent crash introduced in Proton 5.0-1 related to video and audio playback.
+- Fix Planet Coaster crash on launch.
+- Fix Subnautica graphical issue.
 ###### 5.0-1:
 - Update Wine to version [5.0](https://source.winehq.org/git/wine.git/blob_plain/wine-5.0:/ANNOUNCE). Since the last major release of Proton, Wine has seen over 3500 changes, which are now integrated into Proton. 207 patches from Proton 4.11 were either upstreamed or are no longer needed.
 - Direct3D 9 games will now use DXVK for rendering by default. Users without Vulkan support can return to the OpenGL-based wined3d renderer with [the `PROTON_USE_WINED3D` configuration option](https://github.com/ValveSoftware/proton/#runtime-config-options).
