@@ -1,4 +1,9 @@
 ## Available in Proton 5.0:
+###### 5.0-3:
+- Support for Direct3D 12 mode in Metro Exodus.
+- Fix crash on launch in The Walking Dead: Saints and Sinners and eFootball PES 2020.
+- Fix Automobilista unable to load some assets.
+- Fix high polling rate mouse regression.
 ###### 5.0-2:
 - Fix frequent crash introduced in Proton 5.0-1 related to video and audio playback.
 - Fix Planet Coaster crash on launch.
