@@ -19,6 +19,8 @@
 - Update FAudio to [20.02](https://github.com/FNA-XNA/FAudio/releases/tag/20.02).
 - Note for users who build Proton: this branch has new submodules, please be sure to `git submodule update --init`.
 ## Available in Proton 4.11:
+###### 4.11-13:
+- Fix missing low color depth modes on certain hardware.
 ###### 4.11-12:
 - Update DXVK to [v1.5.1](https://github.com/doitsujin/dxvk/releases/tag/v1.5.1).
 - Fix Xbox controller buttons in Elex.
