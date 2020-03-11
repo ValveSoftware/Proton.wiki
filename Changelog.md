@@ -1,4 +1,13 @@
 ## Available in Proton 5.0:
+###### 5.0-4:
+- EA's Origin launcher is now functional and Jedi Fallen Order is playable.
+- Fix crash on launch in Grand Theft Auto V Online.
+- Fix Denuvo DRM failures in Just Cause 3 and Batman Arkham Knight.
+- Update DXVK to v1.5.5.
+- Improve performance when emulating display resolution changes.
+- Improve performance in Monster Hunter World.
+- Fix mouse cursor issue on focus loss in Ryse: Son of Rome.
+- Improve game launch times.
 ###### 5.0-3:
 - Support for Direct3D 12 mode in Metro Exodus.
 - Fix crash on launch in The Walking Dead: Saints and Sinners and eFootball PES 2020.
