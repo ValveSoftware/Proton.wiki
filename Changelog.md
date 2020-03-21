@@ -1,4 +1,9 @@
 ## Available in Proton 5.0:
+###### 5.0-5:
+- Fix crash in some games introduced in Proton 5.0-4.
+- Fix networking error in Granblue Fantasy: Versus.
+- Support for latest OpenVR SDKs.
+- Add support for new Vulkan extensions used by some recent titles.
 ###### 5.0-4:
 - EA's Origin launcher is now functional and Jedi Fallen Order is playable.
 - Fix crash on launch in Grand Theft Auto V Online.
