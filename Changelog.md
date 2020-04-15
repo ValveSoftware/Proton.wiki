@@ -1,7 +1,7 @@
 ## Available in Proton 5.0:
 ###### 5.0-6:
 - Fix DOOM Eternal DRM failures. This game requires the very latest video drivers.
-- Performance and graphical improvements for Resident Evil 2 in both Direct3D 11 and 12 modes.
+- Performance and graphical improvements for Resident Evil 2 in Direct3D 12 mode.
 - Fix Proton 5.0 regressions in Rock of Ages, Dead Space, and Elder Scrolls Online.
 - Fix Fallout 3, Panzer Corps hanging on launch.
 - Fix external web browser links in some games, including Football Manager 2020 and Age of Empires II: HD Edition.
