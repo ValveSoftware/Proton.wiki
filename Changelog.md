@@ -1,4 +1,14 @@
 ## Available in Proton 5.0:
+###### 5.0-6:
+- Fix DOOM Eternal DRM failures. This game requires the very latest video drivers.
+- Performance and graphical improvements for Resident Evil 2 in both Direct3D 11 and 12 modes.
+- Fix Proton 5.0 regressions in Rock of Ages, Dead Space, and Elder Scrolls Online.
+- Fix Fallout 3, Panzer Corps hanging on launch.
+- Fix external web browser links in some games, including Football Manager 2020 and Age of Empires II: HD Edition.
+- Improve Rockstar Launcher appearance.
+- Ignore Wacom tablets that present as joysticks.
+- Fix DmC Devil May Cry crashing with rumble controllers.
+- Fix VR error when users have a custom XDG_CONFIG_HOME setting.
 ###### 5.0-5:
 - Fix crash in some games introduced in Proton 5.0-4.
 - Fix networking error in Granblue Fantasy: Versus.
