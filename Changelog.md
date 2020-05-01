@@ -1,4 +1,13 @@
 ## Available in Proton 5.0:
+###### 5.0-7:
+- Street Fighter 5 and Streets of Rage 4 are now playable.
+- Update DXVK to v1.6.1.
+- Fixes for sound in TrackMania Nations Forever, TrackMania Ultimate Forever, and Zusi 3 Aerosoft.
+- Fix crash in Plebby Quest: The Crusades.
+- Fix connecting to Gearbox SHiFT in Borderlands 3.
+- Grand Theft Auto 4 is now playable.
+- Updates to vkd3d to improve Direct3D 12 compatibility and performance.
+- Improve developer debugging experience.
 ###### 5.0-6:
 - Fix DOOM Eternal DRM failures. This game requires the very latest video drivers.
 - Performance and graphical improvements for Resident Evil 2 in Direct3D 12 mode.
