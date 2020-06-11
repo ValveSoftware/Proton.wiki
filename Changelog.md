@@ -1,4 +1,7 @@
 ## Available in Proton 5.0:
+###### 5.0-9:
+- Fix running games that require the EA Origin client.
+- Fix crash in Final Fantasy XII: The Zodiac Age.
 ###### 5.0-8:
 - Dramatically improve loading times for Streets of Rage 4.
 - Fix crashes in Detroit: Become Human, Planet Zoo, Jurassic World: Evolution, Unity of Command II, and Splinter Cell Blacklist.
