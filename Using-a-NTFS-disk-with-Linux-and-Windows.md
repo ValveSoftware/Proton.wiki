@@ -6,6 +6,7 @@ These instructions cover configuring a NTFS disk containing Steam games, that wa
 
 - Ubuntu 18.10
 - Ubuntu 19.04
+- Ubuntu 20.04
 - Pop!_OS 18.10
 - Pop!_OS 19.04
 
