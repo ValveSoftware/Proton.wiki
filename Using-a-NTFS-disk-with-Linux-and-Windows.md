@@ -9,6 +9,7 @@ These instructions cover configuring a NTFS disk containing Steam games, that wa
 - Ubuntu 20.04
 - Pop!_OS 18.10
 - Pop!_OS 19.04
+- Pop!_OS 20.04
 
 # Configuring and Automounting the NTFS Partition
 
