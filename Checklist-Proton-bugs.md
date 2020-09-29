@@ -18,10 +18,6 @@ Search the Proton log for the following prefixes to find errors/warnings:
 Tracked at https://github.com/ValveSoftware/Proton/issues/2613
 - ```warn:module:load_builtin_dll cannot open .so lib for builtin L"Steam2.dll":```
 
-### MFC42.dll
-Tracked at https://github.com/ValveSoftware/Proton/issues/2624
-- ```err:module:import_dll Library MFC42.DLL```
-
 ### Valve CEG DRM
 Currently Steam for Linux does not generate the custom executable for games using Valve's CEG DRM, this is tracked at https://github.com/ValveSoftware/Proton/issues/753
 
