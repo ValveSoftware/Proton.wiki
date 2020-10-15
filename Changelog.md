@@ -8,7 +8,7 @@
   - Metal Gear Solid 5: Ground Zeroes
   - Final Fantasy XV
   - Sea of Thieves
-  - Star Wars: Battlefront II
+  - Star Wars: Battlefront II (2017)
   - Call of Duty: WWII
   - Call of Duty: Infinite Warfare
   - Call of Duty: Modern Warfare
