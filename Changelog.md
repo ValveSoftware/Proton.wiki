@@ -11,7 +11,7 @@
   - Star Wars: Battlefront II (2017)
   - Call of Duty: WWII
   - Call of Duty: Infinite Warfare
-  - Call of Duty: Modern Warfare
+  - Call of Duty: Modern Warfare Remastered
   - Asssassin's Creed: Rogue
   - Assassin's Creed IV Black Flag
   - South Park: The Fractured But Whole
