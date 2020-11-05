@@ -40,6 +40,10 @@
   - The build system now depends on being able to build Rust code.
   - If you use the Vagrant VM, you will need to destroy and rebuild it.
 ## Available in Proton 5.0:
+###### 5.0-10:
+- Added support for the latest Steamworks SDK.
+- Added support for the latest OpenVR SDKs.
+- Log directory is now configurable with `PROTON_LOG_DIR`.
 ###### 5.0-9:
 - Fix running games that require the EA Origin client.
 - Fix crash in Final Fantasy XII: The Zodiac Age.
