@@ -1,6 +1,20 @@
 ## Available in Proton 5.13:
+###### 5.13-2:
+- **KNOWN ISSUES**: https://github.com/ValveSoftware/Proton/issues/4289
+- Updated vkd3d-proton to [version 2.0](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.0), which improves Direct3D 12 support.
+- Fixed Risk of Rain 2 multiplayer lobbies.
+- Fixed Killer Instinct crash when battle ends.
+- Fixed Assetto Corsa Competizione and Summer Funland in VR mode.
+- Fixed games not launching in Uplay Connect, and Origin crashing when updating.
+- Fixed mouse cursor in Mount & Blade II: Bannerlord.
+- Fixed SpellForce crash on launch on some systems.
+- Fixed very long load times in Warhammer 40k: Inquisitor - Martyr.
+- Atelier Ryza: Ever Darkness & the Secret Hideout is playable again.
+- Fixed Healer's Quest and Coloring Game 2 on AMD.
+- Scaled resolution now functional for Middle Earth: Shadow of War.
+- Restore behavior of horizontal scrolling input from previous Proton versions.
+- Proton log directory can now be configured with PROTON_LOG_DIR. 
 ###### 5.13-1:
-- **KNOWN ISSUE**: Controller hotplugging is currently broken in some games.
 - Newly playable games include:
   - Red Dead Redemption 2
   - Horizon Zero Dawn
