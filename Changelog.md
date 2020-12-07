@@ -1,6 +1,15 @@
 ## Available in Proton 5.13:
+###### 5.13-3:
+- Restore controller hotplugging.
+- Yakuza: Like A Dragon, Soulcalibur 6, Lords of the Fallen, and Hammerting are now playable.
+- Fix sound in Warframe and Ghostrunner.
+- Fix flickering graphics in Serious Sam 4.
+- Fix networking failures in Call of Duty: World War II.
+- Fix Age of Empires II HD crash in multiplayer lobbies.
+- Fix Paradox games launchers.
+- Update FAudio to [20.12](https://github.com/FNA-XNA/FAudio/releases/tag/20.12).
+- Update DXVK to [v1.7.3](https://github.com/doitsujin/dxvk/releases/tag/v1.7.3).
 ###### 5.13-2:
-- **KNOWN ISSUES**: https://github.com/ValveSoftware/Proton/issues/4289
 - Updated vkd3d-proton to [version 2.0](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.0), which improves Direct3D 12 support.
 - Fixed Risk of Rain 2 multiplayer lobbies.
 - Fixed Killer Instinct crash when battle ends.
