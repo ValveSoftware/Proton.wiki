@@ -1,5 +1,6 @@
 ## Available in Proton Experimental:
 - Beginnings of Wine architectural work to reduce CPU overhead and improve performance in scenarios related to input and windowing.
+- Fixed a bug where face animations would appear wobbly in Cyberpunk 2077.
 - All other changes from 5.13-4.
 ## Available in Proton 5.13:
 ###### 5.13-4:
