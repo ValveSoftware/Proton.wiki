@@ -4,6 +4,8 @@
 - Implemented the Spatial Audio sound API, fixing Cyberpunk 2077 world sounds.
 - Updated vkd3d-proton to 2.1, fixing Cyberpunk 2077 facial animations.
 - Improvements for non-US keyboard layouts.
+- Better support for Red Dead Online, Kingdoms Reborn, and Anno 1404 - History Edition.
+- Improved video support, including infrastructure work for supporting video playback from Media Foundation. You may see [test pattern](https://duckduckgo.com/?q=test+pattern&iax=images&ia=images) videos. This is normal.
 - All other changes from 5.13-4.
 ## Available in Proton 5.13:
 ###### 5.13-4:
