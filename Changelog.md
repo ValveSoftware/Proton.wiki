@@ -6,6 +6,10 @@
 - Improvements for non-US keyboard layouts.
 - Better support for Red Dead Online, Kingdoms Reborn, and Anno 1404 - History Edition.
 - Improved video support, including infrastructure work for supporting video playback from Media Foundation. You may see [test pattern](https://duckduckgo.com/?q=test+pattern&iax=images&ia=images) videos. This is normal.
+- Support new OpenXR virtual reality API. Microsoft Flight Simulator's VR mode is now usable on AMD hardware.
+- Support setting thread priorities via RTKit, or Unix priorities if your user has permissions.
+- Improvements to controller hotplugging in Subnautica and other Unity titles; and DOOM (2016).
+- Improvements to Xbox controller support in Yakuza: Like a Dragon.
 - All other changes from 5.13-4.
 ## Available in Proton 5.13:
 ###### 5.13-4:
