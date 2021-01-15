@@ -2,9 +2,10 @@
 - All changes from 5.13-5.
 - Beginnings of Wine architectural work to reduce CPU overhead and improve performance in scenarios related to input and windowing.
 - Memory allocator performance improvements.
+- Further improvements to Cyberpunk 2077 world sounds.
 - Improvements for non-US keyboard layouts.
-- Better support Kingdoms Reborn, and Anno 1404 - History Edition.
-- Improved video support, including infrastructure work for supporting video playback from Media Foundation. You may see [test pattern](https://duckduckgo.com/?q=test+pattern&iax=images&ia=images) videos. This is normal.
+- Better support Anno 1404 - History Edition.
+- Improved video support, including infrastructure work for supporting video playback from Media Foundation. You may see [test pattern](https://duckduckgo.com/?q=color+bars&iax=images&ia=images) videos. This is normal.
 - Support setting thread priorities via RTKit, or Unix priorities if your user has permissions.
 - Improvements to controller hotplugging in Subnautica and other Unity titles; and DOOM (2016).
 - Improvements to Xbox controller support in Yakuza: Like a Dragon.
