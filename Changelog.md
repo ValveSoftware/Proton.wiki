@@ -1,17 +1,24 @@
 ## Available in Proton Experimental:
+- All changes from 5.13-5.
 - Beginnings of Wine architectural work to reduce CPU overhead and improve performance in scenarios related to input and windowing.
 - Memory allocator performance improvements.
-- Implemented the Spatial Audio sound API, fixing Cyberpunk 2077 world sounds.
-- Updated vkd3d-proton to 2.1, fixing Cyberpunk 2077 facial animations.
 - Improvements for non-US keyboard layouts.
-- Better support for Red Dead Online, Kingdoms Reborn, and Anno 1404 - History Edition.
+- Better support Kingdoms Reborn, and Anno 1404 - History Edition.
 - Improved video support, including infrastructure work for supporting video playback from Media Foundation. You may see [test pattern](https://duckduckgo.com/?q=test+pattern&iax=images&ia=images) videos. This is normal.
-- Support new OpenXR virtual reality API. Microsoft Flight Simulator's VR mode is now usable on AMD hardware.
 - Support setting thread priorities via RTKit, or Unix priorities if your user has permissions.
 - Improvements to controller hotplugging in Subnautica and other Unity titles; and DOOM (2016).
 - Improvements to Xbox controller support in Yakuza: Like a Dragon.
-- All other changes from 5.13-4.
 ## Available in Proton 5.13:
+###### 5.13-5:
+- Previously in Experimental: Support new OpenXR virtual reality API. Microsoft Flight Simulator's VR mode is now usable on AMD hardware
+- Previously in Experimental: Update vkd3d-proton to v2.1.
+- Previously in Experimental: Fixed world sounds in Cyberpunk 2077.
+- Previously in Experimental: Online play is now functional in Red Dead Online and Read Dead Redemption 2.
+- Fix hangs or crashes in Gears Tactics, Fallout 76, Kingdoms Reborn, Need For Speed Hot Pursuit, and Conan Exiles.
+- Screenshot function is now usable in Fallout 76 and Path of Exile.
+- Most games will now stop accepting input while the Steam game overlay is up.
+- Fix missing text in Lumberjack's Destiny.
+- Fix display resolution issue in DLC Quest and other XNA games.
 ###### 5.13-4:
 - Cyberpunk 2077 is now playable (**requires an AMD GPU and Mesa git**).
 ###### 5.13-3:
