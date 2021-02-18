@@ -31,7 +31,7 @@ Now it's time to reboot your machine.
 
 ## Install build dependencies
 
-    $ sudo dnf install gnupg2 meson gcc-c++ fontforge \
+    $ sudo dnf install gnupg2 meson gcc-c++ fontforge gtk-doc \
                        mingw64-gcc mingw64-gcc-c++ mingw64-winpthreads-static \
                        mingw32-gcc mingw32-gcc-c++ mingw32-winpthreads-static  
     $ pip install afdko
