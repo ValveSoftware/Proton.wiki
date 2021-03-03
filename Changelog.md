@@ -7,7 +7,9 @@
 - Better support Anno 1404 - History Edition.
 - Improved video support, including infrastructure work for supporting video playback from Media Foundation. You may see [test pattern](https://duckduckgo.com/?q=color+bars&iax=images&ia=images) videos. This is normal.
 - Support setting thread priorities via RTKit, or Unix priorities if your user has permissions.
-- Fix Xbox controller input in Hades.
+- Fix Xbox controller input and hotplugging in Hades.
+- More PlayStation 5 controller layout improvements.
+- Fix crash in Home Behind 2, Crown Trick, and possibly other Unity-based titles.
 ## Available in Proton 5.13:
 ###### 5.13-6:
 - Previously in Experimental: Fixed Cyberpunk 2077 world sound issues
