@@ -11,6 +11,7 @@
 - Fix Xbox controller input and hotplugging in Hades.
 - More PlayStation 5 controller layout improvements.
 - Fix crash in Home Behind 2, Crown Trick, and possibly other Unity-based titles.
+- Improved Virtual Reality startup time, and better compatibility with more games including Microsoft Flight Simulator, Gravity Sketch, Battle Arena VR, Until You Fall, and more.
 ## Available in Proton 5.13:
 ###### 5.13-6:
 - Previously in Experimental: Fixed Cyberpunk 2077 world sound issues
