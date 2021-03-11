@@ -1,5 +1,5 @@
 ## Available in Proton Experimental:
-#### (Last updated 2021-03-03.)
+#### (Last updated 2021-03-11.)
 - All changes from 5.13-6.
 - Beginnings of Wine architectural work to reduce CPU overhead and improve performance in scenarios related to input and windowing.
 - Memory allocator performance improvements.
@@ -9,6 +9,7 @@
 - Improved video support, including infrastructure work for supporting video playback from Media Foundation. You may see [test pattern](https://duckduckgo.com/?q=color+bars&iax=images&ia=images) videos. This is normal.
 - Support setting thread priorities via RTKit, or Unix priorities if your user has permissions.
 - Fix Xbox controller input and hotplugging in Hades.
+- Controller support improvements for Slay the Spire.
 - More PlayStation 5 controller layout improvements.
 - Fix crash in Home Behind 2, Crown Trick, and possibly other Unity-based titles.
 - Improved Virtual Reality startup time, and better compatibility with more games including Microsoft Flight Simulator, Gravity Sketch, Battle Arena VR, Until You Fall, and more.
