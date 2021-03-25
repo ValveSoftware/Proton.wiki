@@ -1,6 +1,6 @@
 # Enabling Discord RPC for games under Wine/Proton
 
-Since Wine doesn't offer a "native" interface for games running under it to connect to the Discord RPC listener on Linux, here's a short guide on how to make RPC work.
+Since Wine and Proton both don't offer a "native" interface for games running under them to connect to the Discord RPC listener on Linux, here's a short guide on how to make RPC work.
 
 I used this method on Manjaro 20.2.1 'Nibia,' though it should work the same on all other distros too.
 
