@@ -3,6 +3,7 @@
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
 - Better support Anno 1404 - History Edition.
+- Updated file distribution method to save disk space.
 ## Available in Proton 6.3:
 ###### 6.3-1:
 - Newly playable games include:
