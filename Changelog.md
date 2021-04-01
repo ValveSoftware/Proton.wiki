@@ -28,7 +28,7 @@
 - Updated DXVK to [v1.8.1](https://github.com/doitsujin/dxvk/releases/tag/v1.8.1).
 - Updated vkd3d-proton to [v2.2](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.2).
 - Updated FAudio to [21.03.05](https://github.com/FNA-XNA/FAudio/releases).
-- Update wine-mono to [6.1.1](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.1.0).
+- Update wine-mono to [6.1.1](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.1.1).
 - Previously in Experimental: Improvements for non-US keyboard layouts.
 - Previously in Experimental: Improved video support. You may see [test pattern](https://duckduckgo.com/?q=color+bars&iax=images&ia=images) videos. This is normal.
 - Previously in Experimental: Support setting thread priorities via RTKit, or Unix priorities if your user has permissions.
