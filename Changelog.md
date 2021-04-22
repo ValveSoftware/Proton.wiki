@@ -1,9 +1,13 @@
-## Available in Proton Experimental (as of 2021/04/07):
+## Available in Proton Experimental (as of 2021/04/22):
 - All changes from Proton 6.3-2.
+- Contains [vkd3d-proton v2.3](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.3).
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
-- Better support Anno 1404 - History Edition.
 - Updated file distribution method to save disk space.
+- Forza Horizon 4 is playable (requires AMD GPU with latest mesa-git drivers (known good mesa-git commit: `899dd8e60a5228c4506400d621ef6b5abfe5e32c`)).
+- Mount & Blade II: Bannerlord is playable.
+- The Origin Overlay is functional, which allows It Takes Two to be played with friends.
+- Better support Anno 1404 - History Edition.
 ## Available in Proton 6.3:
 ###### 6.3-2:
 - Fix stuttering mouse cursor issue during longer play sessions.
