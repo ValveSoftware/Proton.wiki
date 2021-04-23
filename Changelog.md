@@ -8,6 +8,8 @@
 - Mount & Blade II: Bannerlord is playable.
 - The Origin Overlay is functional, which allows It Takes Two to be played with friends.
 - Better support Anno 1404 - History Edition.
+- Fix Red Dead Redemption 2 "Not Purchased" error.
+- Fix Age of Empires II: Definitive Edition hang on startup.
 ## Available in Proton 6.3:
 ###### 6.3-2:
 - Fix stuttering mouse cursor issue during longer play sessions.
