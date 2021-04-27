@@ -1,6 +1,6 @@
-## Available in Proton Experimental (as of 2021/04/22):
+## Available in Proton Experimental (as of 2021/04/27):
 - All changes from Proton 6.3-2.
-- Contains [vkd3d-proton v2.3](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.3).
+- Contains [vkd3d-proton v2.3.1](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.3.1).
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
