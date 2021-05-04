@@ -7,7 +7,6 @@
 - Better support Anno 1404 - History Edition.
 ## Available in Proton 6.3:
 ###### 6.3-3:
-Suggested changelog:
 - Previously in Experimental: Update vkd3d-proton to [v2.3.1](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.3.1).
 - Previously in Experimental: The Origin Overlay is functional, which allows It Takes Two to be played with friends.
 - Previously in Experimental: Mount & Blade II: Bannerlord is playable.
