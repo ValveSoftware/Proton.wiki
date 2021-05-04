@@ -1,5 +1,5 @@
 ## Available in Proton Experimental (as of 2021/04/29):
-- Most changes from Proton 6.3-3.
+- All changes from Proton 6.3-3.
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
