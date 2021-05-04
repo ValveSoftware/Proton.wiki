@@ -1,16 +1,22 @@
 ## Available in Proton Experimental (as of 2021/04/29):
-- All changes from Proton 6.3-2.
-- Contains [vkd3d-proton v2.3.1](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.3.1).
+- Most changes from Proton 6.3-3.
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
 - Forza Horizon 4 is playable (requires AMD GPU with latest mesa-git drivers (known good mesa-git commit: `899dd8e60a5228c4506400d621ef6b5abfe5e32c`)).
-- Mount & Blade II: Bannerlord is playable.
-- The Origin Overlay is functional, which allows It Takes Two to be played with friends.
 - Better support Anno 1404 - History Edition.
-- Fix Red Dead Redemption 2 "Not Purchased" error.
-- Fix Age of Empires II: Definitive Edition hang on startup.
 ## Available in Proton 6.3:
+###### 6.3-3:
+Suggested changelog:
+- Previously in Experimental: Update vkd3d-proton to [v2.3.1](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.3.1).
+- Previously in Experimental: The Origin Overlay is functional, which allows It Takes Two to be played with friends.
+- Previously in Experimental: Mount & Blade II: Bannerlord is playable.
+- Previously in Experimental: Fix Red Dead Redemption 2 "Not Purchased" error.
+- Previously in Experimental: Fix Age of Empires II: Definitive Edition hang on startup.
+- Fixed launchers for Evil Genius 2, Zombie Army 4, Strange Brigade, Sniper Elite 4, Beam.NG, and Eve Online.
+- The Bus and Army General are now playable.
+- Support adjusting brightness/gamma in older games like Deus Ex.
+- Fix Xbox controller detection in Far Cry Primal.
 ###### 6.3-2:
 - Fix stuttering mouse cursor issue during longer play sessions.
 ###### 6.3-1:
