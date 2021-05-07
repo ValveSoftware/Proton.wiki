@@ -3,6 +3,7 @@
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
+- Beginnings of Resident Evil Village support.
 - Forza Horizon 4 is playable (requires AMD GPU with latest mesa-git drivers (known good mesa-git commit: `899dd8e60a5228c4506400d621ef6b5abfe5e32c`)).
 - Better support Anno 1404 - History Edition.
 ## Available in Proton 6.3:
