@@ -8,6 +8,12 @@
 - Fix latest 2K Games launcher.
 - Better support Anno 1404 - History Edition.
 ## Available in Proton 6.3:
+###### 6.3-4:
+- Fix recent 2K Games launcher update
+- Fix error on startup for some Direct3D 12 games
+- Fix Divinity Original Sin 2 and Rise of Venice launcher display issues
+- Fix Star Wars Squadrons VR incorrectly launching to desktop
+- Fix Sacred Gold visual artifacts
 ###### 6.3-3:
 - Previously in Experimental: Update vkd3d-proton to [v2.3.1](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.3.1).
 - Previously in Experimental: The Origin Overlay is functional, which allows It Takes Two to be played with friends.
