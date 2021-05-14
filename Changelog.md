@@ -1,11 +1,10 @@
-## Available in Proton Experimental (as of 2021/05/12):
-- All changes from Proton 6.3-3.
+## Available in Proton Experimental (as of 2021/05/14):
+- All changes from Proton 6.3-4.
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
 - Beginnings of Resident Evil Village support (graphics settings now functional in 2021/05/12 build).
 - Forza Horizon 4 is playable (requires AMD GPU with latest mesa-git drivers (known good mesa-git commit: `899dd8e60a5228c4506400d621ef6b5abfe5e32c`)).
-- Fix latest 2K Games launcher.
 - Better support Anno 1404 - History Edition.
 ## Available in Proton 6.3:
 ###### 6.3-4:
