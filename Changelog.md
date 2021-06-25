@@ -1,17 +1,12 @@
-## Available in Proton Experimental (as of 2021/06/02):
-- All changes from Proton 6.3-4.
+## Available in Proton Experimental (as of 2021/06/25):
+- All changes from Proton 6.3-5.
 - Performance improvements around input, windowing, and memory allocation.
-- Improved GPU device selection.
 - Optionally support Nvidia's NVAPI GPU support library. It is disabled by default and can be enabled with `PROTON_ENABLE_NVAPI=1`.
-- Prepare for Nvidia's upcoming DLSS support.
-- Update to recent DXVK and vkd3d-proton.
+- Support for Nvidia DLSS.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
-- Beginnings of Resident Evil Village support.
-- Better support for Xbox controllers in some Unity games.
+- Resident Evil Village, Forza Horizon 4, and Anno 1404 - History Edition are playable.
 - Fix Splitgate: Arena Warfare hangs and multiplayer performance issues.
-- Forza Horizon 4 is playable (requires AMD GPU with latest mesa-git drivers).
-- Better support Anno 1404 - History Edition.
 ## Available in Proton 6.3:
 ###### 6.3-5:
 - Many improvements to video rendering. Games known to be improved include:
