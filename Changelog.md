@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/06/29):
+## Available in Proton Experimental (as of 2021/07/09):
 - All changes from Proton 6.3-5.
 - Performance improvements around input, windowing, and memory allocation.
 - Optionally support Nvidia's NVAPI GPU support library. It is disabled by default and can be enabled with `PROTON_ENABLE_NVAPI=1`.
@@ -7,7 +7,10 @@
 - Updated file distribution method to save disk space.
 - Resident Evil Village, Forza Horizon 4, and Anno 1404 - History Edition are playable.
 - Fix Splitgate: Arena Warfare hangs and multiplayer performance issues.
+- Performance improvements for Mafia III: Definitive Edition.
+- Fixed layout for Logitech G920 steering wheel controllers.
 - Update wine-mono to [6.2.1](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.2.1).
+- Update vkd3d-proton to [v2.4](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.4).
 ## Available in Proton 6.3:
 ###### 6.3-5:
 - Many improvements to video rendering. Games known to be improved include:
