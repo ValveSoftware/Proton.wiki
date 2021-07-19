@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/07/09):
+## Available in Proton Experimental (as of 2021/07/19):
 - All changes from Proton 6.3-5.
 - Performance improvements around input, windowing, and memory allocation.
 - Optionally support Nvidia's NVAPI GPU support library. It is disabled by default and can be enabled with `PROTON_ENABLE_NVAPI=1`.
