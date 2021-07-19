@@ -9,6 +9,7 @@
 - Fix Splitgate: Arena Warfare hangs and multiplayer performance issues.
 - Performance improvements for Mafia III: Definitive Edition.
 - Fixed layout for Logitech G920 steering wheel controllers.
+- Fix crashes in recent Quake Champions update.
 - Update wine-mono to [6.2.1](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.2.1).
 - Update vkd3d-proton to [v2.4](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.4).
 ## Available in Proton 6.3:
