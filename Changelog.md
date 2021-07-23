@@ -11,8 +11,8 @@
 - Fixed layout for Logitech G920 steering wheel controllers.
 - Fix crashes in recent Quake Champions update.
 - Update wine-mono to [6.2.2](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.2.2).
-- Update vkd3d-proton to [v2.4](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.4).
-- Update to recent DXVK development branch.
+- Update vkd3d-proton to recent development branch.
+- Update DXVK to recent development branch.
 ## Available in Proton 6.3:
 ###### 6.3-5:
 - Many improvements to video rendering. Games known to be improved include:
