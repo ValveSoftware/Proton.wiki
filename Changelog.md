@@ -1,16 +1,18 @@
-## Available in Proton Experimental (as of 2021/07/23):
+## Available in Proton Experimental (as of 2021/07/29):
 - All changes from Proton 6.3-5.
 - Performance improvements around input, windowing, and memory allocation.
 - Optionally support Nvidia's NVAPI GPU support library. It is disabled by default and can be enabled with `PROTON_ENABLE_NVAPI=1`.
 - Support for Nvidia DLSS.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
-- Resident Evil Village, Forza Horizon 4, and Anno 1404 - History Edition are playable.
+- Resident Evil Village, Forza Horizon 4, Microsoft Flight Simulator, and Anno 1404 - History Edition are playable.
 - Fix Splitgate: Arena Warfare hangs and multiplayer performance issues.
 - Performance improvements for Mafia III: Definitive Edition.
 - Fixed layout for Logitech G920 steering wheel controllers.
 - Fix crashes in recent Quake Champions update.
-- Update wine-mono to [6.2.2](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.2.2).
+- Support copy-paste in Origin launcher.
+- Fix The Sims 3 launcher.
+- Update wine-mono to [6.3.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.3.0).
 - Update vkd3d-proton to recent development branch.
 - Update DXVK to recent development branch.
 ## Available in Proton 6.3:
