@@ -11,7 +11,6 @@
 - Fixed layout for Logitech G920 steering wheel controllers.
 - Fix crashes in recent Quake Champions update.
 - Support copy-paste in Origin launcher.
-- Fix The Sims 3 launcher.
 - Update wine-mono to [6.3.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.3.0).
 - Update vkd3d-proton to recent development branch.
 - Update DXVK to recent development branch.
