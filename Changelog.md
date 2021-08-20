@@ -1,21 +1,48 @@
-## Available in Proton Experimental (as of 2021/07/30):
-- All changes from Proton 6.3-5.
+## Available in Proton Experimental (as of 2021/08/20):
+- All changes from Proton 6.3-6.
 - Performance improvements around input, windowing, and memory allocation.
-- Optionally support Nvidia's NVAPI GPU support library. It is disabled by default and can be enabled with `PROTON_ENABLE_NVAPI=1`.
-- Support for Nvidia DLSS.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
 - Resident Evil Village, Forza Horizon 4, Microsoft Flight Simulator, and Anno 1404 - History Edition are playable.
 - Fix Splitgate: Arena Warfare hangs and multiplayer performance issues.
-- Performance improvements for Mafia III: Definitive Edition.
 - Fixed layout for Logitech G920 steering wheel controllers.
 - Fix crashes in recent Quake Champions update.
 - Fix window contents rendering in recent Uplay update.
-- Support copy-paste in Origin launcher.
-- Update wine-mono to [6.3.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.3.0).
 - Update vkd3d-proton to recent development branch.
 - Update DXVK to recent development branch.
 ## Available in Proton 6.3:
+###### 6.3-6:
+- The following games are now playable:
+  - Tokyo Xanadu eX+
+  - Sonic Adventure 2
+  - Rez Infinite
+  - Elite Dangerous
+  - Blood of Steel
+  - Homeworld Remastered Collection
+  - Star Wars Knights of the Old Republic
+  - Guardians VR
+  - 3D Aim Trainer
+- Improve non-English experience in Cyberpunk 2077 and Rockstar Games launchers.
+- Improve launcher behavior in Swords of Legends Online.
+- Improve video playback in Deep Rock Galactic, The Medium, Nier: Replicant, and Contra: Rogue Corps.
+- Add optional support for Nvidia's NVAPI GPU support library and DLSS. It is disabled by default and can be enabled with `PROTON_ENABLE_NVAPI=1`.
+- Update wine-mono to [6.3.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-6.3.0).
+- Update DXVK to [v1.9.1](https://github.com/doitsujin/dxvk/releases/tag/v1.9.1).
+- Update vkd3d-proton to [v2.4](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.4).
+- Update FAudio to [20.08](https://github.com/FNA-XNA/FAudio/releases/tag/21.08).
+- Fix Microsoft Flight Simulator hang while loading.
+- Fix Unreal Engine 4 update installation, which impacted Everspace 2 and KARDS.
+- Fix text input and clipboard pasting in Origin overlay and launcher.
+- Fix some music not playing in Planet Coaster.
+- Fix Mafia III: Definitive Edition performance when FPS limiter is enabled.
+- Fix audio playback issues in Fallout: New Vegas, Oblivion, Borderlands 3, and Deep Rock Galactic.
+- Improve cursor capture behavior for fullscreen windows.
+- Improve input handling after focus loss in some games, including Warhammer: Chaosbane and Far Cry Primal.
+- Correct game save locations to improve Steam cloud sync behavior in:
+  - Guilty Gear -Strive-
+  - Death Stranding
+  - Katamari Damacy Reroll
+  - Scarlet Nexus
 ###### 6.3-5:
 - Many improvements to video rendering. Games known to be improved include:
   - Bloodstained
@@ -358,7 +385,7 @@
 - Support for the latest OpenVR SDKs.
 - Update FAudio to 19.07.
 - Fix for networking in GameMaker games.
-- Many Wine modules are now built as Windows PE files instead of Linux libraries. As work in this area progresses, this will eventually help some DRM and anti-cheat systems. If you build Proton locally, you will likely need to re-create the Vagrant VM to build PE files.
+- Many Wine modules are now built as Windows PE files instead of Linux libraries. As work in this area progresses, this will eventually help some DRM and anti-cheat systems. If you build Proton locally, you will likely need to re-create the Vagrant VM to build PE files.
 ## Available in Proton 4.2:
 ###### 4.2-9:
 - Fixes for multiplayer functionality in Mordhau, SOULCALIBUR VI, and others with problems from 4.2-8.
