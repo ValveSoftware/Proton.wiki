@@ -8,7 +8,7 @@ I used this method on Manjaro 20.2.1 'Nibia,' though it should work the same on 
 
 - [x] An internet connection
 - [x] Wine/Proton already set up with winetricks/protontricks installed
-- [x] [This tarball](https://github.com/Marc3842h/rpc-wine/releases/download/1.0.0/rpc-wine.tar.gz) by [Marc3842h](https://github.com/Marc3842h) 
+- [x] [This tarball](https://github.com/mellowagain/rpc-wine/releases/download/1.0.0/rpc-wine.tar.gz) by [mellowagain](https://github.com/mellowagain) 
 - [x] A Terminal
 
 ### How-to
