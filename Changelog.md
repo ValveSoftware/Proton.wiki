@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/09/08):
+## Available in Proton Experimental (as of 2021/09/13):
 - All changes from Proton 6.3-6.
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
