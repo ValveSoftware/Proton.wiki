@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/09/17):
+## Available in Proton Experimental (as of 2021/09/21):
 - All changes from Proton 6.3-6.
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
@@ -15,6 +15,9 @@
 - Fix Life is Strange: True Colors showing "fatal error" and exiting when connected to internet.
 - Fix Pathfinder: Wrath of the Righteous freezing when loading maps.
 - DEATHLOOP is playable.
+- Fix sporadic lockup in DEATHLOOP when starting the game.
+- Fix regression causing networking problems with HITMAN 2 and Death Stranding.
+- Fix The Sims 3 and Victoria II launcher crashes.
 - Support latest Steamworks SDK.
 - Update vkd3d-proton to recent development branch.
 - Update DXVK to recent development branch.
