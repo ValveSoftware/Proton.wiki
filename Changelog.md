@@ -1,9 +1,9 @@
-## Available in Proton Experimental (as of 2021/09/21):
+## Available in Proton Experimental (as of 2021/09/24):
 - All changes from Proton 6.3-6.
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
-- Resident Evil Village, Forza Horizon 4, Microsoft Flight Simulator, F1 2021, WRC 8, WRC 9, WRC 10, Assassin's Creed and Anno 1404 - History Edition are playable.
+- Resident Evil Village, Forza Horizon 4, Microsoft Flight Simulator, F1 2021, WRC 8, WRC 9, WRC 10, Assassin's Creed, Anno 1404 - History Edition and Mass Effect Legendary Edition are playable.
 - Fix Splitgate: Arena Warfare hangs and multiplayer performance issues.
 - Fix a few eFootbal PES 2021 issues
 - Fixed layout for Logitech G920 steering wheel controllers.
