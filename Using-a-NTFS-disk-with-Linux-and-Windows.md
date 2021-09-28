@@ -84,6 +84,7 @@ Fixing this is pretty simple. Create a symlink from the `/compatdata` folder on 
 Creating the symlink:
 
 ```
+$ mkdir -p ~/.steam/steam/steamapps/compatdata
 $ ln -s ~/.steam/steam/steamapps/compatdata /media/gamedisk/Steam/steamapps/
 ```
 
