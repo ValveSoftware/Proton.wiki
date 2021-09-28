@@ -88,4 +88,4 @@ $ mkdir -p ~/.steam/steam/steamapps/compatdata
 $ ln -s ~/.steam/steam/steamapps/compatdata /media/gamedisk/Steam/steamapps/
 ```
 
-*If the `/compatdata` folder already exists on the mounted disk BEFORE the syslink, DELETE IT!*
+*If the `/compatdata` folder already exists on the mounted disk BEFORE the symlink, DELETE IT!*
