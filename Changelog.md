@@ -2,8 +2,7 @@
 - All changes from Proton 6.3-7.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
-- Assassin's Creed and Mass Effect Legendary Edition are playable.
-- DEATHLOOP is playable.
+- Assassin's Creed, DEATHLOOP and Mass Effect Legendary Edition are playable.
 - Fix The Sims 3 and Victoria II launcher crashes.
 - Support DLSS in DX12 games (guarded by `PROTON_ENABLE_NVAPI=1`).
 - Fix crashes in Project Wingman, Satisfactory and other Unreal Engine 4 games using the Vulkan renderer.
