@@ -1,10 +1,8 @@
 ## Available in Proton Experimental (as of 2021/09/30):
 - All changes from Proton 6.3-7.
 - Performance improvements around input, windowing, and memory allocation.
-- Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
-- Microsoft Flight Simulator, Assassin's Creed and Mass Effect Legendary Edition are playable.
-- Fix window contents rendering in recent Uplay update.
+- Assassin's Creed and Mass Effect Legendary Edition are playable.
 - DEATHLOOP is playable.
 - Fix The Sims 3 and Victoria II launcher crashes.
 - Support DLSS in DX12 games (guarded by `PROTON_ENABLE_NVAPI=1`).
