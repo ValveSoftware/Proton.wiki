@@ -6,16 +6,12 @@
 - Resident Evil Village, Forza Horizon 4, Microsoft Flight Simulator, F1 2021, Assassin's Creed, Anno 1404 - History Edition and Mass Effect Legendary Edition are playable.
 - Fix Splitgate: Arena Warfare hangs and multiplayer performance issues.
 - Fix window contents rendering in recent Uplay update.
-- Improve compatibility with DLSS versions shipped with some games.
-- Fix Pathfinder: Wrath of the Righteous freezing when loading maps.
 - DEATHLOOP is playable.
 - Fix regression causing networking problems with HITMAN 2 and Death Stranding.
 - Fix The Sims 3 and Victoria II launcher crashes.
 - Support DLSS in DX12 games (guarded by `PROTON_ENABLE_NVAPI=1`).
 - Fix crashes in Project Wingman, Satisfactory and other Unreal Engine 4 games using the Vulkan renderer.
 - Support latest Steamworks SDK.
-- Update vkd3d-proton to recent development branch.
-- Update DXVK to recent development branch.
 ## Available in Proton 6.3:
 ###### 6.3-7:
 - The following games are now playable:
