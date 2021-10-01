@@ -3,7 +3,7 @@
 - Performance improvements around input, windowing, and memory allocation.
 - Added support for Vulkan child window rendering.
 - Updated file distribution method to save disk space.
-- Resident Evil Village, Forza Horizon 4, Microsoft Flight Simulator, F1 2021, Assassin's Creed, Anno 1404 - History Edition and Mass Effect Legendary Edition are playable.
+- Microsoft Flight Simulator, Assassin's Creed and Mass Effect Legendary Edition are playable.
 - Fix Splitgate: Arena Warfare hangs and multiplayer performance issues.
 - Fix window contents rendering in recent Uplay update.
 - DEATHLOOP is playable.
