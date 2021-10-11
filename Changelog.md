@@ -1,11 +1,16 @@
-## Available in Proton Experimental (as of 2021/10/04):
+## Available in Proton Experimental (as of 2021/10/11):
 - All changes from Proton 6.3-7.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
-- Assassin's Creed, DEATHLOOP, Mass Effect Legendary Edition and Monster Boy and the Cursed Kingdom are playable.
+- Assassin's Creed, DEATHLOOP, Mass Effect Legendary Edition, Monster Boy and the Cursed Kingdom, GreedFall, Eve Online, Nickelodeon All-Star Brawl are playable.
 - Fix The Sims 3 and Victoria II launcher crashes.
 - Support DLSS in DX11 and DX12 games (guarded by `PROTON_ENABLE_NVAPI=1` and [`dxgi.nvapiHack = False`](https://github.com/doitsujin/dxvk/blob/581f09696e7c6918d00240cb5abdd23c7a9c0332/dxvk.conf#L51)).
 - Fix crashes in Project Wingman, Satisfactory and other Unreal Engine 4 games using the Vulkan renderer.
+- Fix Call of Duty: Infinite Warfare hanging on exit.
+- Improve Paradox Launcher windowing
+- Fix regressions introduced in previous experimental releases:
+  - Fix crashes with older CPUs that lack the timestamp counter.
+  - Fix crashes with some FNA/XNA games.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
 ## Available in Proton 6.3:
