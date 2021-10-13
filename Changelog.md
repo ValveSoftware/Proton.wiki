@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/10/11):
+## Available in Proton Experimental (as of 2021/10/13):
 - All changes from Proton 6.3-7.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
