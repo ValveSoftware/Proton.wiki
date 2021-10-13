@@ -8,6 +8,7 @@
 - Fix crashes in Project Wingman, Satisfactory and other Unreal Engine 4 games using the Vulkan renderer.
 - Fix Call of Duty: Infinite Warfare hanging on exit.
 - Improve Paradox Launcher windowing
+- Fix connection issues in Satisfactory on systems with multiple network interfaces.
 - Fix regressions introduced in previous experimental releases:
   - Fix crashes with older CPUs that lack the timestamp counter.
   - Fix crashes with some FNA/XNA games.
