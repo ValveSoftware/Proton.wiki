@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/10/13):
+## Available in Proton Experimental (as of 2021/10/18):
 - All changes from Proton 6.3-7.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -7,13 +7,14 @@
 - Support DLSS in DX11 and DX12 games (guarded by `PROTON_ENABLE_NVAPI=1` and [`dxgi.nvapiHack = False`](https://github.com/doitsujin/dxvk/blob/581f09696e7c6918d00240cb5abdd23c7a9c0332/dxvk.conf#L51)).
 - Fix crashes in Project Wingman, Satisfactory and other Unreal Engine 4 games using the Vulkan renderer.
 - Fix Call of Duty: Infinite Warfare hanging on exit.
-- Improve Paradox Launcher windowing
+- Improve Paradox Launcher windowing.
 - Fix connection issues in Satisfactory on systems with multiple network interfaces.
-- Fix regressions introduced in previous experimental releases:
-  - Fix crashes with older CPUs that lack the timestamp counter.
-  - Fix crashes with some FNA/XNA games.
+- Fix Atomic Shop and random crashes on start in Fallout 76.
+- Fix multiplayer in RaceRoom.
+- Fix flickering in Mount & Blade II: Bannerlord launcher.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
+- Update vkd3d to v2.5.
 ## Available in Proton 6.3:
 ###### 6.3-7:
 - The following games are now playable:
