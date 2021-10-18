@@ -1,3 +1,8 @@
+# UPDATE: THIS WIKI GUIDE IS OUTDATED AND THE INSTRUCTIONS FROM THE MAIN README IN THE MAIN REPOSITORY PAGE ARE PREFERRED
+I'm doing an edit instead of removing the page because this needs to be reviewed.
+
+Tried on Fedora 34.
+
 # Introduction
 
 These instructions cover building Proton 4.2 or newer on Fedora using Docker. It is possible to compile without Docker (with `--no-steam-runtime` option to configure script), but this article does not cover such scenario.
