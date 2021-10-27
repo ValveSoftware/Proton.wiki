@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/10/20):
+## Available in Proton Experimental (as of 2021/10/27):
 - All changes from Proton 6.3-7.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -12,9 +12,10 @@
 - Fix Atomic Shop and random crashes on start in Fallout 76.
 - Fix multiplayer in RaceRoom.
 - Fix flickering in Mount & Blade II: Bannerlord launcher.
-- Fix regressions introduced in previous Experimental releases:
-  - Fix performance regression in Civilization VI.
-  - Fix cursor rendering issues with Path of Exile.
+- Fix Project CARS 3 ignoring inputs after Alt+Tab.
+- Fix stuck Alt key after Alt+Tabbing out and back for Warhammer: Chaosbane.
+- Fix Age of Empires II HD Edition and possibly other games failing to render anything after displaying a video.
+- Improve Control windowing.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to v2.5.
