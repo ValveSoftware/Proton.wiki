@@ -18,7 +18,7 @@
 - Improve Control windowing.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
-- Update vkd3d-proton to v2.5.
+- Update vkd3d-proton to include the latest development work.
 ## Available in Proton 6.3:
 ###### 6.3-7:
 - The following games are now playable:
