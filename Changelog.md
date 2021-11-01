@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/10/27):
+## Available in Proton Experimental (as of 2021/11/01):
 - All changes from Proton 6.3-7.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -16,6 +16,7 @@
 - Fix stuck Alt key after Alt+Tabbing out and back for Warhammer: Chaosbane.
 - Fix Age of Empires II HD Edition and possibly other games failing to render anything after displaying a video.
 - Improve Control windowing.
+- Improve compatibility with games using CEG DRM.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
