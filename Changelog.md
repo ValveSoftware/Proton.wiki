@@ -17,7 +17,6 @@
 - Fix Age of Empires II HD Edition and possibly other games failing to render anything after displaying a video.
 - Improve Control windowing.
 - Improve compatibility with games using CEG DRM.
-Add  to playable games. 
 - Improve startup time of games using CEG DRM.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
