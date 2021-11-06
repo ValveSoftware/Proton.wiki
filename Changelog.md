@@ -19,6 +19,7 @@
 - Improve Control windowing.
 - Improve compatibility with games using CEG DRM.
 - Improve startup time of games using CEG DRM.
+- Fixed regression with 2K launcher.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
