@@ -5,13 +5,19 @@ These instructions cover configuring a NTFS disk containing Steam games, that wa
 Alternatively, see this guide for a more secure method to use NTFS and Steam: [Steam & NTFS: The Secure Way](https://github.com/FizzleFuze/SteamNTFS/blob/main/README.md)
 
 # Tested On
+<details>
+<summary>Ubuntu versions (Click to expand)</summary>
+Ubuntu 19.04 <br> 
+Ubuntu 20.04 <br> 
+Ubuntu 21.04 <br> 
+</details>
 
-- Ubuntu 18.10
-- Ubuntu 19.04
-- Ubuntu 20.04
-- Pop!_OS 18.10
-- Pop!_OS 19.04
-- Pop!_OS 20.04
+<details>
+<summary>Pop_OS! versions (Click to expand)</summary>
+Pop!_OS 19.04 <br> 
+Pop!_OS 20.04 <br> 
+Pop!_OS 21.04 <br> 
+</details>
 
 # Configuring and Automounting the NTFS Partition
 
