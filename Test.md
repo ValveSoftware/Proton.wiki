@@ -1,1 +1,0 @@
-Wollma skypen?
