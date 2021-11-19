@@ -1,1 +1,0 @@
-Why can I edit this wiki?
