@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/11/18):
+## Available in Proton Experimental (as of 2021/11/24):
 - All changes from Proton 6.3-7.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -26,6 +26,9 @@
 - Fix EVE Online Client crashing on launch.
 - Silence screen reader error when starting Forza Horizon 5.
 - Silence AMD driver error when starting Age of Empires 4.
+- Fix regressions introduced in previous releases of Proton Experimental:
+  - DOOM Eternal performance regression with vsync on.
+  - The Darkness 2 missing dialogue audio.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
