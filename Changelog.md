@@ -30,7 +30,7 @@
   - GreedFall
   - Mafia II (Classic)
   - Magicka
-  - Marvel's Guardian of the Galaxy (AMD GPUs only)
+  - Marvel's Guardians of the Galaxy (AMD GPUs only)
   - Mass Effect Legendary Edition (ME1 does not have working audio, see #4823)
   - Monster Boy and the Cursed Kingdom
   - Monster Energy Supercross - The Official Video Game
