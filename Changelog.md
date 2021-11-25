@@ -42,7 +42,7 @@
   - Sol Survivor
   - TT Isle of Man Ride on the Edge
   - TT Isle of Man Ride on the Edge 2
-- Added support for [an initial set of BattlEye games](https://store.steampowered.com/news/group/4145017/view/3104663180636096966) (requires Steam Beta Client).
+- Added support for [an initial set of BattlEye games](https://store.steampowered.com/news/group/4145017/view/3104663180636096966).
 - Improve compatibility with games using Valve's CEG DRM.
 - Support DLSS in DX11 and DX12 games (guarded by [`PROTON_ENABLE_NVAPI=1`](https://github.com/ValveSoftware/Proton/tree/proton_6.3-rc#runtime-config-options) and [`dxgi.nvapiHack = False`](https://github.com/doitsujin/dxvk/blob/581f09696e7c6918d00240cb5abdd23c7a9c0332/dxvk.conf#L51)).
 - Support latest Steamworks SDK.
