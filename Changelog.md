@@ -3,16 +3,13 @@
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
 - Eve Online, Disgaea 4 Complete+ and Forza Horizon 5 are playable.
-- Fix The Sims 3 and Victoria II launcher crashes.
 - Fix Call of Duty: Infinite Warfare hanging on exit.
 - Fix flickering in Mount & Blade II: Bannerlord launcher.
 - Fix Age of Empires II HD Edition and possibly other games failing to render anything after displaying a video.
-- Improve Control windowing.
 - Improve startup time of games using CEG DRM.
-- Fixed regression with 2K launcher.
 - Fix Forza Horizon 5 multiplayer.
-- Fix EVE Online Client crashing on launch.
 - Silence screen reader error when starting Forza Horizon 5.
+- Fix EVE Online Client crashing on launch.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 6.3:
