@@ -1,8 +1,8 @@
-## Available in Proton Experimental (as of 2021/11/24):
+## Available in Proton Experimental (as of 2021/12/01):
 - All changes from Proton 6.3-8.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
-- Eve Online, Disgaea 4 Complete+ and Forza Horizon 5 are playable.
+- Eve Online, Disgaea 4 Complete+, Forza Horizon 5 and Final Fantasy XIV are playable.
 - Fix Call of Duty: Infinite Warfare hanging on exit.
 - Fix flickering in Mount & Blade II: Bannerlord launcher.
 - Fix Age of Empires II HD Edition and possibly other games failing to render anything after displaying a video.
@@ -10,6 +10,8 @@
 - Fix Forza Horizon 5 multiplayer.
 - Silence screen reader error when starting Forza Horizon 5.
 - Fix EVE Online Client crashing on launch.
+- Fix Marvel's Avengers showing prompt about outdated drivers on lauch.
+- Fix eFootball PES 2021 and 2022 crashing on launch.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 6.3:
