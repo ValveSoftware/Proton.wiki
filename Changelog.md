@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/12/01):
+## Available in Proton Experimental (as of 2021/12/03):
 - All changes from Proton 6.3-8.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -12,6 +12,8 @@
 - Fix EVE Online Client crashing on launch.
 - Fix Marvel's Avengers showing prompt about outdated drivers on lauch.
 - Fix eFootball PES 2021 and 2022 crashing on launch.
+- Fix audio in Mass Effect 1 from Mass Effect Legendary Edition.
+- Improve compatibility with binary Nvidia drivers.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 6.3:
