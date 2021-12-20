@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/12/09):
+## Available in Proton Experimental (as of 2021/12/20):
 - All changes from Proton 6.3-8.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -16,6 +16,10 @@
 - Improve compatibility with binary Nvidia drivers.
 - Fix regressions introduced in previous experimental releases:
   - Fix Age of Empires: Definitive Edition launch failure.
+  - Fix XBox login window behavior in Forza Horizon 5
+- Workaround graphics glitching in DEATHLOOP.
+- Speed up Proton's wind-down after exiting the game.
+- Fix Mount & Blade II: Bannerlord occasionally getting stuck in a loop displaying error dialogs.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 6.3:
