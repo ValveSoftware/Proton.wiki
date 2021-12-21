@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2021/12/20):
+## Available in Proton Experimental (as of 2021/12/21):
 - All changes from Proton 6.3-8.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -20,6 +20,7 @@
 - Workaround graphics glitching in DEATHLOOP.
 - Speed up Proton's wind-down after exiting the game.
 - Fix Mount & Blade II: Bannerlord occasionally getting stuck in a loop displaying error dialogs.
+- Fix the new Rockstar Launcher crashing.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 6.3:
