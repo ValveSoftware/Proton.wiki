@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2022/01/04):
+## Available in Proton Experimental (as of 2022/01/13):
 - All changes from Proton 6.3-8.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -22,6 +22,11 @@
 - Fix Mount & Blade II: Bannerlord occasionally getting stuck in a loop displaying error dialogs.
 - Fix the new Rockstar Launcher crashing.
 - Fix Gravity Sketch VR showing black screen after software update.
+- Fix hang on exit in Pathfinder: Wrath of the Righteous.
+- Fix Doom Eternal's multiplayer.
+- Fix Sea of Thieves' voice chat.
+- Fix Disgaea PC showing black window after losing focus on Gnome.
+- Fix map scrolling getting stuck after Alt+Tab in Age of Empires games.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
