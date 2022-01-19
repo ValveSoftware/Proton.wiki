@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2022/01/13):
+## Available in Proton Experimental (as of 2022/01/19):
 - All changes from Proton 6.3-8.
 - Performance improvements around input, windowing, and memory allocation.
 - Updated file distribution method to save disk space.
@@ -27,6 +27,7 @@
 - Fix Sea of Thieves' voice chat.
 - Fix Disgaea PC showing black window after losing focus on Gnome.
 - Fix map scrolling getting stuck after Alt+Tab in Age of Empires games.
+- Fix Sea of Thieves getting stuck on "locating fresh supplies" when joining multiplayer.
 - Support latest Steamworks SDK.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
