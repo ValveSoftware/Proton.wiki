@@ -2,8 +2,6 @@
 
 These instructions cover configuring a NTFS disk containing Steam games, that was previously used in a Windows environment, to work with Proton on Linux. This allows a user to use the same files to play games on both Windows and Linux without needing to reinstall games for each operating system.
 
-Alternatively, see this guide for a more secure method to use NTFS and Steam: [Steam & NTFS: The Secure Way](https://github.com/FizzleFuze/SteamNTFS/blob/main/README.md)
-
 # Tested On
 <details>
 <summary>Ubuntu versions (Click to expand)</summary>
