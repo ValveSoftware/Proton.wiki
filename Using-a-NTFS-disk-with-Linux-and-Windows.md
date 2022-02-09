@@ -78,6 +78,12 @@ Reboot the computer for the changes to take effect:
 $ sudo reboot
 ```
 
+**If the partition is mounted as read-only after reboot**
+
+If Windows is installed on the NTFS partition, the Windows Fast Startup feature can cause the mount command to fail.
+To prevent that, consider to disable it. Example tutorial: [PassFab: Disable Fast Startup](https://www.passfab.com/windows-10/disable-fast-boot-windows-10.html#way3)
+
+
 ## Preventing NTFS Read Errors
 **THERE HAS BEEN A REPORT THAT THIS MAY CAUSE DATA LOSS**
 
