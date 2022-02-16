@@ -1,7 +1,7 @@
 ## Available in Proton 7.0:
 ###### 7.0-1:
 * The following games are now playable:
-- Anno 1404
+  - Anno 1404
 - Call of Juarez
 - DCS World Steam Edition
 - Disgaea 4 Complete+
