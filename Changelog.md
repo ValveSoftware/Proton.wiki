@@ -8,6 +8,7 @@
 - Fix Teardown randomly crashing.
 - Fix Melty Blood: Type Lumina hanging on the intro video.
 - Fix Arma 3 launcher.
+- Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 7.0:
