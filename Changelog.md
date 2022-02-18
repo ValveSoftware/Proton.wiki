@@ -1,3 +1,15 @@
+## Available in Proton Experimental (as of 2022/02/18):
+- All changes from Proton 7.0-1.
+- Fix STAR WARS: Squadrons displaying warning about outdated drivers.
+- Fix Dead Cells hanging on launch.
+- Fix Devil May Cry 5 and Capcom Arcade Stadium crashing when scrolling through videos too quickly.
+- Fix Uplay / Ubisoft Connect reliably failing to update with fsync enabled.
+- Fix GTA V randomly crashing on certain window managers.
+- Fix Teardown randomly crashing.
+- Fix Melty Blood: Type Lumina hanging on the intro video.
+- Fix Arma 3 launcher.
+- Update dxvk to include the latest development work.
+- Update vkd3d-proton to include the latest development work.
 ## Available in Proton 7.0:
 ###### 7.0-1:
 * The following games are now playable:
@@ -47,39 +59,6 @@ previously in Experimental.
 [2.5-146-g33f17cc7](https://github.com/HansKristian-Work/vkd3d-proton/commits/33f17cc7).
 - Update wine-mono to
 [7.1.2](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-7.1.2).
-## Available in Proton Experimental (as of 2022/01/19):
-- All changes from Proton 6.3-8.
-- Performance improvements around input, windowing, and memory allocation.
-- Updated file distribution method to save disk space.
-- Eve Online, Disgaea 4 Complete+, Forza Horizon 5, Final Fantasy XIV and Wartales are playable.
-- Fix Call of Duty: Infinite Warfare hanging on exit.
-- Fix flickering in Mount & Blade II: Bannerlord launcher.
-- Fix Age of Empires II HD Edition and possibly other games failing to render anything after displaying a video.
-- Improve startup time of games using CEG DRM.
-- Fix Forza Horizon 5 multiplayer.
-- Silence screen reader error when starting Forza Horizon 5.
-- Fix EVE Online Client crashing on launch.
-- Fix Marvel's Avengers showing prompt about outdated drivers on lauch.
-- Fix eFootball PES 2021 and 2022 crashing on launch.
-- Fix audio in Mass Effect 1 from Mass Effect Legendary Edition.
-- Improve compatibility with binary Nvidia drivers.
-- Fix regressions introduced in previous experimental releases:
-  - Fix Age of Empires: Definitive Edition launch failure.
-  - Fix XBox login window behavior in Forza Horizon 5
-- Workaround graphics glitching in DEATHLOOP.
-- Speed up Proton's wind-down after exiting the game.
-- Fix Mount & Blade II: Bannerlord occasionally getting stuck in a loop displaying error dialogs.
-- Fix the new Rockstar Launcher crashing.
-- Fix Gravity Sketch VR showing black screen after software update.
-- Fix hang on exit in Pathfinder: Wrath of the Righteous.
-- Fix Doom Eternal's multiplayer.
-- Fix Sea of Thieves' voice chat.
-- Fix Disgaea PC showing black window after losing focus on Gnome.
-- Fix map scrolling getting stuck after Alt+Tab in Age of Empires games.
-- Fix Sea of Thieves getting stuck on "locating fresh supplies" when joining multiplayer.
-- Support latest Steamworks SDK.
-- Update dxvk to include the latest development work.
-- Update vkd3d-proton to include the latest development work.
 ## Available in Proton 6.3:
 ###### 6.3-8:
 - The following games are now playable:
