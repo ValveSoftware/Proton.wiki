@@ -1,5 +1,10 @@
-## Available in Proton Experimental (as of 2022/02/18):
+## Available in Proton Experimental (as of 2022/02/25):
 - All changes from Proton 7.0-1.
+- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2.
+- Fix Sea of Thieves hanging on the xbox login screen. (experimental regression)
+- Fix low Forza Horizon 5 performance with fsync enabled.
+- Fix TOHU displaying garbled videos.
+- Fix Uplay / Ubisoft Connect reliably failing to update with fsync enabled.
 - Fix STAR WARS: Squadrons displaying warning about outdated drivers.
 - Fix Dead Cells hanging on launch.
 - Fix Devil May Cry 5 and Capcom Arcade Stadium crashing when scrolling through videos too quickly.
@@ -9,6 +14,8 @@
 - Fix Melty Blood: Type Lumina hanging on the intro video.
 - Fix Arma 3 launcher.
 - Update file distribution method to save disk space.
+- Improve steering wheel detection.
+- Update Wine Mono to 7.1.3.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 7.0:
