@@ -1,6 +1,8 @@
-## Available in Proton Experimental (as of 2022/02/25):
+## Available in Proton Experimental (as of 2022/02/28):
 - All changes from Proton 7.0-1.
 - Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2.
+- Improve Elden Ring performance.
+- Fix Persona 4 Golden lacking audio in the cutscenes.
 - Fix Sea of Thieves hanging on the xbox login screen. (experimental regression)
 - Fix low Forza Horizon 5 performance with fsync enabled.
 - Fix TOHU displaying garbled videos.
@@ -15,7 +17,7 @@
 - Fix Arma 3 launcher.
 - Update file distribution method to save disk space.
 - Improve steering wheel detection.
-- Update Wine Mono to 7.1.3.
+- Update Wine Mono to 7.1.5.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 7.0:
