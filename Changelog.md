@@ -1,6 +1,6 @@
-## Available in Proton Experimental (as of 2022/02/28):
+## Available in Proton Experimental (as of 2022/03/10):
 - All changes from Proton 7.0-1.
-- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2.
+- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out.
 - Improve Elden Ring performance.
 - Fix Persona 4 Golden lacking audio in the cutscenes.
 - Fix Sea of Thieves hanging on the xbox login screen. (experimental regression)
@@ -15,11 +15,19 @@
 - Fix Teardown randomly crashing.
 - Fix Melty Blood: Type Lumina hanging on the intro video.
 - Fix Arma 3 launcher.
+- Fix garbled videos in Rustler.
+- Fix VR Chat not handling suspend / resume well.
+- Fix Vampyr and The Beast Inside displaying menus a few pixels wide on Steam Decks.
+- Fix Apex Legends sometimes starting minimized on Steam Decks.
+- Fix Quake Live being unable to connect to multiplayer matches.
+- Fix Killing Floor 2 not connecting to the item server.
+- Fix Xbox login window lagging with updating window's content.
 - Update file distribution method to save disk space.
 - Improve steering wheel detection.
 - Update Wine Mono to 7.1.5.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
+- Update dxvk-nvapi to [v0.5.3](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.5.3).
 ## Available in Proton 7.0:
 ###### 7.0-1:
 * The following games are now playable:
