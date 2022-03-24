@@ -1,6 +1,14 @@
-## Available in Proton Experimental (as of 2022/03/10):
+## Available in Proton Experimental (as of 2022/03/24):
 - All changes from Proton 7.0-1.
-- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out.
+- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out, Fall in Labyrinth, King of Fighters XIII, Montaro, Metal Slug 2, Metal Slug 3, Double Dragon Trilogy, Baseball Stars 2, Saint Seiya: Soldiers' Soul, ATRI -My Dear Moments-.
+- Fix non-steering-wheel controller support in WRC10.
+- Fix Swords of Legends Online performance regression.
+- Fix video playback in Atelier Meruru, Cook-out, Gloomhaven, Rust, and Haven.
+- Fix Dirt Rally 2 not being able to connect to the game server.
+- Fix Cyberpunk 2077 crashing with 4.0 audio setups.
+- Fix random hang on exit in Little Nightmares 2.
+- Fix Civilization VI and Chicken Invaders Universe crashing few minutes into the game.
+- Fix Assassin Creed Odyssey displaying unsupported driver warning in the overlay.
 - Improve Elden Ring performance.
 - Fix Persona 4 Golden lacking audio in the cutscenes.
 - Fix Sea of Thieves hanging on the xbox login screen. (experimental regression)
@@ -26,7 +34,7 @@
 - Improve steering wheel detection.
 - Update Wine Mono to 7.1.5.
 - Update dxvk to include the latest development work.
-- Update vkd3d-proton to include the latest development work.
+- Update vkd3d-proton to [v2.6](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.6).
 - Update dxvk-nvapi to [v0.5.3](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.5.3).
 ## Available in Proton 7.0:
 ###### 7.0-1:
