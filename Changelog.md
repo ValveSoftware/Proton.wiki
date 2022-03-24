@@ -1,6 +1,6 @@
 ## Available in Proton Experimental (as of 2022/03/24):
 - All changes from Proton 7.0-1.
-- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out, Fall in Labyrinth, King of Fighters XIII, Montaro, Metal Slug 2, Metal Slug 3, Double Dragon Trilogy, Baseball Stars 2, Saint Seiya: Soldiers' Soul, ATRI -My Dear Moments-.
+- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out, Fall in Labyrinth, King of Fighters XIII, Montaro, Metal Slug 2, Metal Slug 3, Double Dragon Trilogy, Baseball Stars 2, ATRI -My Dear Moments-.
 - Fix non-steering-wheel controller support in WRC10.
 - Fix Swords of Legends Online performance regression.
 - Fix video playback in Atelier Meruru, Cook-out, Gloomhaven, Rust, and Haven.
