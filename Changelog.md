@@ -1,6 +1,7 @@
-## Available in Proton Experimental (as of 2022/03/30):
+## Available in Proton Experimental (as of 2022/03/31):
 - All changes from Proton 7.0-1.
-- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out, Fall in Labyrinth, King of Fighters XIII, Montaro, Metal Slug 2, Metal Slug 3, Double Dragon Trilogy, Baseball Stars 2, ATRI -My Dear Moments-, Guilty Gear Isuka.
+- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out, Fall in Labyrinth, King of Fighters XIII, Montaro, Metal Slug 2, Metal Slug 3, Double Dragon Trilogy, Baseball Stars 2, ATRI -My Dear Moments-, Guilty Gear Isuka, INVERSUS Deluxe.
+- Fix Unity games crashing on launch with certain peripherals connected.
 - Fix Microsoft Flight Simulator crashing after a recent game update.
 - Fix Quake Champions crashing after a recent game update.
 - Fix multiplayer in UNO.
