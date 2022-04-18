@@ -1,6 +1,7 @@
 ## Available in Proton Experimental (as of 2022/03/31):
 - All changes from Proton 7.0-1.
-- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out, Fall in Labyrinth, King of Fighters XIII, Montaro, Metal Slug 2, Metal Slug 3, Double Dragon Trilogy, Baseball Stars 2, ATRI -My Dear Moments-, Guilty Gear Isuka, INVERSUS Deluxe.
+- Now playable: Devil May Cry HD Collection, Dragon Quest Builders 2, A Way Out, Fall in Labyrinth, King of Fighters XIII, Montaro, Metal Slug 2, Metal Slug 3, Double Dragon Trilogy, Baseball Stars 2, ATRI -My Dear Moments-, Guilty Gear Isuka, INVERSUS Deluxe, One Shot, One Shot: Fading Memory, Age of Chivalry, Chrono Cross: The Radical Dreamer Edition.
+- Fix Resident Evil Revelations 2 not starting on the Steam Deck.
 - Fix Unity games crashing on launch with certain peripherals connected.
 - Fix Microsoft Flight Simulator crashing after a recent game update.
 - Fix Quake Champions crashing after a recent game update.
@@ -37,10 +38,10 @@
 - Fix Xbox login window lagging with updating window's content.
 - Update file distribution method to save disk space.
 - Improve steering wheel detection.
-- Update Wine Mono to 7.1.5.
+- Update Wine Mono to 7.2.0.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to [v2.6](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.6).
-- Update dxvk-nvapi to [v0.5.3](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.5.3).
+- Update dxvk-nvapi to [v0.5.4](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.5.4).
 ## Available in Proton 7.0:
 ###### 7.0-1:
 * The following games are now playable:
