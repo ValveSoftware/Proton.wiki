@@ -1,6 +1,6 @@
 ## Available in Proton Experimental (as of 2022/04/21):
 - All changes from Proton 7.0-2.
-- Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue.
+- Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue, One Piece: Pirate Warriors 4, Atelier Meruru.
 - Fix Resident Evil Revelations 2 not starting on the Steam Deck.
 - Fix non-steering-wheel controller support in WRC10.
 - Update file distribution method to save disk space.
