@@ -29,7 +29,8 @@
   - Medieval Dynasty
   - Bright Memory: Infinite
   - Double Dragon Trilogy
-  - Baseball Stars 2,
+  - Baseball Stars 2
+  - Elden Ring
 - Fix The Last Campfire not starting on the Steam Deck.
 - Fix STAR WARS Jedi Knight - Jedi Academy not displaying anything on the Steam Deck.
 - Fix Unity games crashing on launch with certain peripherals connected (e.g. Logitech's Unifying Receiver).
