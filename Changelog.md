@@ -1,6 +1,6 @@
 ## Available in Proton Experimental (as of 2022/04/21):
 - All changes from Proton 7.0-2.
-- Now playable: Double Dragon Trilogy, Baseball Stars 2, Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue.
+- Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue.
 - Fix Resident Evil Revelations 2 not starting on the Steam Deck.
 - Fix non-steering-wheel controller support in WRC10.
 - Update file distribution method to save disk space.
@@ -19,7 +19,7 @@
   - Fall in Labyrinth
   - King of Fighters XIII
   - Montaro
-  - ATRI -My Dear Moments
+  - ATRI -My Dear Moments-
   - Guilty Gear Isuka
   - INVERSUS Deluxe
   - Metal Slug 2 and 3 and X
@@ -28,6 +28,8 @@
   - Saint Seiya: Soldiers' Soul
   - Medieval Dynasty
   - Bright Memory: Infinite
+  - Double Dragon Trilogy
+  - Baseball Stars 2,
 - Fix The Last Campfire not starting on the Steam Deck.
 - Fix STAR WARS Jedi Knight - Jedi Academy not displaying anything on the Steam Deck.
 - Fix Unity games crashing on launch with certain peripherals connected (e.g. Logitech's Unifying Receiver).
