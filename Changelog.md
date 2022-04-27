@@ -1,10 +1,13 @@
-## Available in Proton Experimental (as of 2022/04/21):
+## Available in Proton Experimental (as of 2022/04/27):
 - All changes from Proton 7.0-2.
-- Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue, One Piece: Pirate Warriors 4, Atelier Meruru.
+- Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue, One Piece: Pirate Warriors 4, Atelier Meruru, Warhammer: End Times - Vermintide, Star Wars Episode I Racer.
 - Fix Resident Evil Revelations 2 not starting on the Steam Deck.
+- Fix video playback in Ember Knights.
+- Fix video playback in Ghostwire: Tokyo and other games using VP8 and VP9 codecs.
 - Fix non-steering-wheel controller support in WRC10.
 - Update file distribution method to save disk space.
 - Improve steering wheel detection.
+- Support xinput controller reordering on the Steam Deck.
 - Update Wine Mono to 7.2.0.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to [v2.6](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.6).
