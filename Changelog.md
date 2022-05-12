@@ -6,7 +6,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - All changes from Proton 7.0-2.
 - Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue, One Piece: Pirate Warriors 4, Atelier Meruru, Warhammer: End Times - Vermintide, Star Wars Episode I Racer, Gary Grigsby's War in the East, Gary Grigsby's War in the West, Beneath a Steel Sky.
 - Fix Resident Evil Revelations 2 not starting on the Steam Deck.
-- Fix video playback in Ember Knights, Street Figter V, Disintegration, POSTAL4: No Regerts.
+- Fix video playback in Ember Knights, Street Fighter V, Disintegration, POSTAL4: No Regerts.
 - Fix video playback in Ghostwire: Tokyo and other games using VP8 and VP9 codecs.
 - Fix non-steering-wheel controller support in WRC10.
 - Fix Elden Ring crashing during prolonged gameplay.
