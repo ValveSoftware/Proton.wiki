@@ -1,20 +1,21 @@
-## Available in Proton Experimental (as of 2022/05/19):
+## Available in Proton Experimental (as of 2022/05/27):
 
 **Proton Experimental only: DirectX 12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br/>
 Please make sure that you've updated your distribution / drivers before reporting a problem.<br/>
 
 - All changes from Proton 7.0-2.
-- Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue, One Piece: Pirate Warriors 4, Atelier Meruru, Warhammer: End Times - Vermintide, Star Wars Episode I Racer, Gary Grigsby's War in the East, Gary Grigsby's War in the West, Beneath a Steel Sky, We Were Here Forever, Cities XXL, Cladun X2, Succubus x Saint, Cursed Armor.
+- Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue, One Piece: Pirate Warriors 4, Atelier Meruru, Warhammer: End Times - Vermintide, Star Wars Episode I Racer, Gary Grigsby's War in the East, Gary Grigsby's War in the West, Beneath a Steel Sky, We Were Here Forever, Cities XXL, Cladun X2, Succubus x Saint, Cursed Armor, **V Rising, MechWarrior Online, Small Radios Big Televisions.**
 - Fix the new Final Fantasy XIV Online launcher.
 - Fix The Turing Test crashing when starting Chapter 4.
 - Improve FPS in Street Fighter V during online matches.
 - Fix controller support in Mini Ninja.
 - Fix Resident Evil Revelations 2 not starting on the Steam Deck.
-- Fix video playback in Ember Knights, Street Fighter V, Disintegration, POSTAL4: No Regerts, Solasta: Crown of the Magister, Power Rangers: Battle for the Grid, The Room 4: Old Sins.
+- Fix video playback in Ember Knights, Street Fighter V, Disintegration, POSTAL4: No Regerts, Solasta: Crown of the Magister, Power Rangers: Battle for the Grid, The Room 4: Old Sins, **EZ2ON REBOOT : R, Outward: Definitive Edition.**
 - Fix video playback in Ghostwire: Tokyo and other games using VP8 and VP9 codecs.
 - Fix non-steering-wheel controller support in WRC10.
 - Fix Elden Ring crashing during prolonged gameplay.
 - Fix DEATHLOOP crashing after long system suspend.
+- **Improve text rendering in Rockstar Launcher.**
 - Update file distribution method to save disk space.
 - Improve steering wheel detection.
 - Support xinput controller reordering on the Steam Deck.
