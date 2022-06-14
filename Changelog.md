@@ -8,7 +8,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix video playback in: POSTAL: Brain Damaged, Turbo Overkill, Slayers X Demo.
 - Fix The Ball displaying error message on the first launch.
 - Use copy on write for prefixes on supported files systems.
-- Fix SCP: Secret Labratory crashing on launch after a game update.
+- Fix SCP: Secret Laboratory crashing on launch after a game update.
 - Fix Bloons TD 6 crashing on touch input.
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
