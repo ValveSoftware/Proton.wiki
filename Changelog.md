@@ -22,7 +22,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix Split/Second freezing on keyboard input.
 - Fix LAN multiplayer in Split/Second.
 - **Fix The Ball displaying error message on the first launch.**
-- **Fix SCP: Secret Labratory crashing on launch after a game update.**
+- **Fix SCP: Secret Laboratory crashing on launch after a game update.**
 - **Fix Bloons TD 6 crashing on touch input.**
 - Fix Final Fantasy XIV Online launcher displaying login form below the news which required scrolling.
 - Fix Mortal Kombat Komplete crashing when audio devices with long names are present.
