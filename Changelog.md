@@ -1,41 +1,61 @@
 ## Available in Proton Experimental (as of 2022/06/14):
 
-**Proton Experimental only: DirectX 12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br/>
-Please make sure that you've updated your distribution / drivers before reporting a problem.<br/>
+**Proton Experimental only: DirectX 12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**
+Please make sure that you've updated your distribution / drivers before reporting a problem.
 
-- All changes from Proton 7.0-2.
-- Now playable: Age of Chivalry, Chrono Cross: The Radical Dreamer Edition, Saviors of Sapphire Wings/Stranger of Sword City Revisited, Iragon: Prologue, One Piece: Pirate Warriors 4, Atelier Meruru, Warhammer: End Times - Vermintide, Star Wars Episode I Racer, Gary Grigsby's War in the East, Gary Grigsby's War in the West, Beneath a Steel Sky, We Were Here Forever, Cities XXL, Cladun X2, Succubus x Saint, Cursed Armor, V Rising, MechWarrior Online, Small Radios Big Televisions, **Karmaflow The Rock Opera Videogame - Act I & Act II.**
-- Fix the new Final Fantasy XIV Online launcher.
-- Fix The Turing Test crashing when starting Chapter 4.
-- Improve FPS in Street Fighter V during online matches.
-- Fix controller support in Mini Ninja.
-- Fix Resident Evil Revelations 2 not starting on the Steam Deck.
-- Fix video playback in Ember Knights, Street Fighter V, Disintegration, POSTAL4: No Regerts, Solasta: Crown of the Magister, Power Rangers: Battle for the Grid, The Room 4: Old Sins, EZ2ON REBOOT : R, Outward: Definitive Edition, **POSTAL: Brain Damaged, Turbo Overkill, Slayers X Demo.**
-- Fix video playback in Ghostwire: Tokyo and other games using VP8 and VP9 codecs.
-- Fix non-steering-wheel controller support in WRC10.
-- Fix Elden Ring crashing during prolonged gameplay.
-- Fix DEATHLOOP crashing after long system suspend.
-- Fix S&box not finding any games to join.
-- Fix The Legend of Heroes: Zero no Kiseki Kai failing to start.
-- Fix Cladun X2 displaying textures incorrectly on AMD GPUs.
-- Fix We Were Here Forever hanging on exit.
-- Fix Split/Second freezing on keyboard input.
-- Fix LAN multiplayer in Split/Second.
-- **Fix The Ball displaying error message on the first launch.**
-- **Fix SCP: Secret Laboratory crashing on launch after a game update.**
-- **Fix Bloons TD 6 crashing on touch input.**
-- Fix Final Fantasy XIV Online launcher displaying login form below the news which required scrolling.
-- Fix Mortal Kombat Komplete crashing when audio devices with long names are present.
-- Improve text rendering in Rockstar Launcher.
-- Update file distribution method to save disk space.
-- Improve steering wheel detection.
-- Support xinput controller reordering on the Steam Deck.
+- All changes from Proton 7.0-3.
+- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru.
+- Fix video playback in: POSTAL: Brain Damaged, Turbo Overkill, Slayers X Demo.
+- Fix The Ball displaying error message on the first launch.
 - Use copy on write for prefixes on supported files systems.
-- Update Wine Mono to 7.2.0.
+- Fix SCP: Secret Labratory crashing on launch after a game update.
+- Fix Bloons TD 6 crashing on touch input.
+- Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
-- Update dxvk-nvapi to [v0.5.4](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.5.4).
 ## Available in Proton 7.0:
+###### 7.0-3:
+- The following games are now playable:
+  - Age of Chivalry
+  - Beneath a Steel Sky
+  - Chrono Cross: The Radical Dreamer Edition
+  - Cities XXL
+  - Cladun X2
+  - Cursed Armor
+  - Flanarion Tactics
+  - Gary Grigsby's War in the East
+  - Gary Grigsby's War in the West
+  - Iragon: Prologue
+  - MechWarrior Online
+  - Small Radios Big Televisions
+  - Split/Second
+  - Star Wars Episode I Racer
+  - Stranger of Sword City Revisited
+  - Succubus x Saint
+  - V Rising
+  - Warhammer: End Times - Vermintide
+  - We Were Here Forever
+- Add support for Windows.Gaming.Input.
+- Improve FPS in Street Fighter V during online matches.
+- Improve Sekiro: Shadow Die Twice performance in certain areas.
+- Fix Elden Ring crashing during prolonged gameplay.
+- Fix the new Final Fantasy XIV Online launcher.
+- Fix DEATHLOOP crashing after long system suspend.
+- Fix The Turing Test crashing when starting Chapter 4.
+- Fix controller support in Mini Ninja.
+- Fix Resident Evil Revelations 2 not starting on the Steam Deck.
+- Fix video playback in: Disintegration, Dread X Collection: The Hunt, EZ2ON REBOOT : R, El Hijo - A Wild West Tale, Ember Knights, Outward: Definitive Edition, POSTAL4: No Regerts, Power Rangers: Battle for the Grid, Solasta: Crown of the Magister, Street Fighter V, The Room 4: Old Sins. Fix video playback in Ghostwire: Tokyo and other games using VP8 and VP9 codecs.
+- Fix non-steering-wheel controller support in WRC10.
+- Fix S&box not finding any games to join.
+- Fix The Legend of Heroes: Zero no Kiseki Kai failing to start for the first time.
+- Fix Mortal Kombat Komplete crashing when audio devices with long names are present.
+- Fix handling of external links in Castle Morihisa.
+- Improve text rendering in Rockstar Launcher.
+- Improve steering wheel detection.
+- Support xinput controller reordering on the Steam Deck.
+- Update Wine Mono to [7.3.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-7.3.0).
+- Update dxvk-nvapi to [v0.5.4](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.5.4).
+- Update dxvk to v1.10.1-57-g279b4b7e.
 ###### 7.0-2:
 - Now playable:
   - Atelier Ayesha
