@@ -1,17 +1,25 @@
-## Available in Proton Experimental (as of 2022/06/22):
+## Available in Proton Experimental (as of 2022/06/30):
 
 **Proton Experimental only: DirectX 12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-3.
-- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,**The Rising of the Shield Hero: Relive The Animation, Paladins.**
-- **Fix Tekken 7 crashing at launch.**
-- **Improve video playback for many games that [previously required targeted hacks](https://github.com/ValveSoftware/Proton/commit/c5f0d51b3e28f2502ff5c975ac0a98dabf61b0b5).**
+- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins.
+- Fix Tekken 7 crashing at launch.
+- Improve video playback for many games that [previously required targeted hacks](https://github.com/ValveSoftware/Proton/commit/c5f0d51b3e28f2502ff5c975ac0a98dabf61b0b5).
 - Fix video playback in: POSTAL: Brain Damaged, Turbo Overkill, Slayers X Demo.
 - Fix The Ball displaying error message on the first launch.
 - Use copy on write for prefixes on supported files systems.
 - Fix SCP: Secret Laboratory crashing on launch after a game update.
 - Fix Bloons TD 6 crashing on touch input.
+- **Fix Final Fantasy XIV launcher exiting silently when there's not enough space to download the update.**
+- **Fix Elite Dangerous and other launchers not working properly when cloned displays are present.**
+- **Fix Call of Duty: Black Ops II - Zombies and Call of Duty: Black Ops II - Multiplayer crashing after connecting online.**
+- **Fix Azur Lane: Crosswave hanging on a black screen for some users.**
+- **Fix Chrono Trigger randomly crashing during cutscenes.**
+- **Improve video playback in Persona 4 Golden.**
+- **Implement Vulkan other process rendering (used by nw.js games).**
+- **Implement network video support for The Good Life and VRChat.**
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
