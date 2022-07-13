@@ -1,10 +1,12 @@
-## Available in Proton Experimental (as of 2022/07/07):
+## Available in Proton Experimental (as of 2022/07/13):
 
 **Proton Experimental only: DirectX 12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-3.
-- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins, **Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition.**
+- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, **Rift.**
+- **Fix Warframe's launcher displaying an empty window (experimental regression).**
+- **Fix Assassin's Creed Origins hanging during gameplay after recent game update.**
 - Fix Tekken 7 crashing at launch.
 - Improve video playback for many games that [previously required targeted hacks](https://github.com/ValveSoftware/Proton/commit/c5f0d51b3e28f2502ff5c975ac0a98dabf61b0b5).
 - Fix video playback in: POSTAL: Brain Damaged, Turbo Overkill, Slayers X Demo.
@@ -17,9 +19,9 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix Call of Duty: Black Ops II - Zombies and Call of Duty: Black Ops II - Multiplayer crashing after connecting online.
 - Fix Azur Lane: Crosswave hanging on a black screen for some users.
 - Fix Chrono Trigger randomly crashing during cutscenes.
-- **Fix experimental regression that made Monkey Island 2 Special Edition: LeChuck’s Revenge unplayable.**
-- **Fix Hardspace: Shipbreaker failing to connect to online services.**
-- **Fix experimental regression that made UNO unplayable.**
+- Fix experimental regression that made Monkey Island 2 Special Edition: LeChuck’s Revenge unplayable.
+- Fix Hardspace: Shipbreaker failing to connect to online services.**
+- Fix experimental regression that made UNO unplayable.
 - Improve video playback in Persona 4 Golden.
 - Implement Vulkan other process rendering (used by nw.js games).
 - Implement network video support for The Good Life and VRChat.
