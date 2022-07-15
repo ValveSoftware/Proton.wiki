@@ -1,12 +1,14 @@
-## Available in Proton Experimental (as of 2022/07/13):
+## Available in Proton Experimental (as of 2022/07/15):
 
 **Proton Experimental only: DirectX 12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-3.
-- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, **Rift.**
-- **Fix Warframe's launcher displaying an empty window (experimental regression).**
-- **Fix Assassin's Creed Origins hanging during gameplay after recent game update.**
+- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, Rift.
+- **Fix Final Fantasy XIV not being playable on new prefixes (experimental regression).**
+- **Support automatically bringing up on screen keyboard on Steam Deck in Final Fantasy XIV launcher.**
+- Fix Warframe's launcher displaying an empty window (experimental regression).
+- Fix Assassin's Creed Origins hanging during gameplay after recent game update.
 - Fix Tekken 7 crashing at launch.
 - Improve video playback for many games that [previously required targeted hacks](https://github.com/ValveSoftware/Proton/commit/c5f0d51b3e28f2502ff5c975ac0a98dabf61b0b5).
 - Fix video playback in: POSTAL: Brain Damaged, Turbo Overkill, Slayers X Demo.
