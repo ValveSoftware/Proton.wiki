@@ -5,7 +5,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 
 - All changes from Proton 7.0-3.
 - Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, Rift, **Unravel 2, Zuma's Revenge**.
-- **Fix OUTSIDERS hanging on a black screen after launch on the Steam Deck.**
+- **Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck.**
 - **Fix Sid Meier's Civilization IV crashing on world creation.**
 - **Improve performance of HROT.**
 - Fix Final Fantasy XIV not being playable on new prefixes (experimental regression).
