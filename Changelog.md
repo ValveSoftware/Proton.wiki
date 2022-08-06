@@ -4,7 +4,7 @@
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-3.
-- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, Rift, Unravel 2, Zuma's Revenge!, **Airborne Kingdom, ToGather:Island**
+- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, Rift, Unravel 2, Zuma's Revenge!, **Airborne Kingdom, ToGather:Island**
 - **Halo Infinite now gets in-game. On AMD Desktop, requires mesa-git. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.**
 - **Fix recent regression that caused VRChat to intermittently hang.**
 - **Fix SCP: Secret Labratory not being playable after a recent game update (again).**
