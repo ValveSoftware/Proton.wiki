@@ -1,6 +1,6 @@
 ## Available in Proton Experimental (as of 2022/08/05):
 
-**Proton Experimental only: DirectX 10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
+**Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-3.
