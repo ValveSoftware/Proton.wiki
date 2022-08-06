@@ -1,13 +1,16 @@
-## Available in Proton Experimental (as of 2022/07/28):
+## Available in Proton Experimental (as of 2022/08/05):
 
 **Proton Experimental only: DirectX 12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-3.
-- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, Rift, **Unravel 2, Zuma's Revenge!**
-- **Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck.**
-- **Fix Sid Meier's Civilization IV crashing on world creation.**
-- **Improve performance of HROT.**
+- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Paladins, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, Rift, Unravel 2, Zuma's Revenge!, **Airborne Kingdom, ToGather:Island**
+- **Halo Infinite now gets in-game. On AMD Desktop, requires mesa-git. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.**
+- **Fix recent regression that caused VRChat to intermittently hang.**
+- **Fix SCP: Secret Labratory not being playable after a recent game update (again).**
+- Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck
+- Fix Sid Meier's Civilization IV crashing on world creation.
+- Improve performance of HROT.
 - Fix Final Fantasy XIV not being playable on new prefixes (experimental regression).
 - Support automatically bringing up on screen keyboard on Steam Deck in Final Fantasy XIV launcher.
 - Fix Warframe's launcher displaying an empty window (experimental regression).
