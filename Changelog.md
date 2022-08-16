@@ -28,7 +28,7 @@ Please make sure that you've updated your distribution / drivers before reportin
   - The Rising of the Shield Hero: Relive The Animation
   - Disgaea 5
 - Fix Elden Ring getting stuck on a white screen on first launch.
-- Support automatically bringing up on screen keyboard on Steam Deck in Final Fantasy XIV launcher.
+- Support automatically bringing up on screen keyboard on Steam Deck in the Final Fantasy XIV launcher.
 - Fix Final Fantasy XIV launcher exiting silently when there's not enough space to download the update.
 - Fix Chrono Trigger, Adventure Pals crashing during cutscenes.
 - Fix The Ball displaying error message on the first launch.
@@ -47,8 +47,8 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Improve performance of HROT.
 - Improve video playback for many games that previously required targeted hacks.
 - Reduce space used by game prefixes if filesystem supports copy on write.
-- Update dxvk to [v1.10.3](https://github.com/doitsujin/dxvk/releases/tag/v1.10.3)
-- Update vkd3d-proton to [v2.6-1-gc05900da](https://github.com/HansKristian-Work/vkd3d-proton/commits/proton-v2.6-support)
+- Update dxvk to [v1.10.3](https://github.com/doitsujin/dxvk/releases/tag/v1.10.3).
+- Update vkd3d-proton to [v2.6-1-gc05900da](https://github.com/HansKristian-Work/vkd3d-proton/commits/proton-v2.6-support).
 ###### 7.0-3:
 - The following games are now playable:
   - Age of Chivalry
