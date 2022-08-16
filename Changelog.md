@@ -3,40 +3,52 @@
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
-- All changes from Proton 7.0-3.
-- Now playable: Karmaflow The Rock Opera Videogame - Act I & Act II, One Piece: Pirate Warriors 4, Atelier Meruru,The Rising of the Shield Hero: Relive The Animation, Aquarist - My First Job, Trove, Disgaea 5, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, Rift, Unravel 2, Zuma's Revenge!, **Airborne Kingdom, ToGather:Island**
+- All changes from Proton 7.0-4.
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Plants vs. Zombies Garden Warfare 2: Deluxe Edition, Rift, Unravel 2, **Airborne Kingdom, ToGather:Island**
 - **Halo Infinite now gets in-game. On AMD Desktop, requires mesa-git. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.**
 - **Fix recent regression that caused VRChat to intermittently hang.**
 - **Fix SCP: Secret Labratory not being playable after a recent game update (again).**
 - Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck
-- Fix Sid Meier's Civilization IV crashing on world creation.
-- Improve performance of HROT.
-- Fix Final Fantasy XIV not being playable on new prefixes (experimental regression).
-- Support automatically bringing up on screen keyboard on Steam Deck in Final Fantasy XIV launcher.
-- Fix Warframe's launcher displaying an empty window (experimental regression).
 - Fix Assassin's Creed Origins hanging during gameplay after recent game update.
 - Fix Tekken 7 crashing at launch.
-- Improve video playback for many games that [previously required targeted hacks](https://github.com/ValveSoftware/Proton/commit/c5f0d51b3e28f2502ff5c975ac0a98dabf61b0b5).
-- Fix video playback in: POSTAL: Brain Damaged, Turbo Overkill, Slayers X Demo.
-- Fix The Ball displaying error message on the first launch.
-- Use copy on write for prefixes on supported files systems.
 - Fix SCP: Secret Laboratory crashing on launch after a game update.
-- Fix Bloons TD 6 crashing on touch input.
-- Fix Final Fantasy XIV launcher exiting silently when there's not enough space to download the update.
-- Fix Elite Dangerous and other launchers not working properly when cloned displays are present.
-- Fix Call of Duty: Black Ops II - Zombies and Call of Duty: Black Ops II - Multiplayer crashing after connecting online.
-- Fix Azur Lane: Crosswave hanging on a black screen for some users.
-- Fix Chrono Trigger randomly crashing during cutscenes.
-- Fix experimental regression that made Monkey Island 2 Special Edition: LeChuck’s Revenge unplayable.
-- Fix Hardspace: Shipbreaker failing to connect to online services.**
-- Fix experimental regression that made UNO unplayable.
 - Improve video playback in Persona 4 Golden.
-- Implement Vulkan other process rendering (used by nw.js games).
 - Implement network video support for The Good Life and VRChat.
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 7.0:
+###### 7.0-3:
+- The following games are now playable:
+  - Aquarist - My First Job
+  - Trove
+  - Chuzzle Deluxe
+  - Zuma's Revenge!
+  - Karmaflow The Rock Opera Videogame - Act I & Act II
+  - The Rising of the Shield Hero: Relive The Animation
+  - Disgaea 5
+- Fix Elden Ring getting stuck on a white screen on first launch.
+- Support automatically bringing up on screen keyboard on Steam Deck in Final Fantasy XIV launcher.
+- Fix Final Fantasy XIV launcher exiting silently when there's not enough space to download the update.
+- Fix Chrono Trigger, Adventure Pals crashing during cutscenes.
+- Fix The Ball displaying error message on the first launch.
+- Fix video playback in: POSTAL: Brain Damaged, Lost Ember.
+- Fix Hardspace: Shipbreaker failing to connect to online services.
+- Fix Azur Lane: Crosswave hanging on a black screen for some users.
+- Fix Dokyusei Bangin' Summer showing only flickering black window on desktop.
+- Fix Bloons TD 6 crashing on touch input.
+- Fix Sid Meier's Civilization IV crashing on world creation.
+- Fix Assassin's Creed Origins hanging during gameplay after recent game update.
+- Fix Call of Duty: Black Ops II - Zombies and Call of Duty: Black Ops II - Multiplayer crashing after connecting online.
+- Fix graphical glitches in Cossacs 3 on desktop.
+- Fix garbled audio in Monster Hunter Rise: Sunbreak.
+- Fix Elite Dangerous and other launchers not working properly when cloned displays are present.
+- Implement Vulkan other process rendering (used by nw.js games).
+- Improve performance of HROT.
+- Improve video playback for many games that previously required targeted hacks.
+- Reduce space used by game prefixes if filesystem supports copy on write.
+- Update dxvk to [v1.10.3](https://github.com/doitsujin/dxvk/releases/tag/v1.10.3)
+- Update vkd3d-proton to [v2.6-1-gc05900da](https://github.com/HansKristian-Work/vkd3d-proton/commits/proton-v2.6-support)
 ###### 7.0-3:
 - The following games are now playable:
   - Age of Chivalry
