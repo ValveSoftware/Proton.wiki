@@ -18,7 +18,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 7.0:
-###### 7.0-3:
+###### 7.0-4:
 - The following games are now playable:
   - Aquarist - My First Job
   - Trove
