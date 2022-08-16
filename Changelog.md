@@ -10,7 +10,6 @@ Please make sure that you've updated your distribution / drivers before reportin
 - **Fix SCP: Secret Labratory not being playable after a recent game update (again).**
 - Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck
 - Fix Tekken 7 crashing at launch.
-- Fix SCP: Secret Laboratory crashing on launch after a game update.
 - Improve video playback in Persona 4 Golden.
 - Implement network video support for The Good Life and VRChat.
 - Update file distribution method to save disk space.
