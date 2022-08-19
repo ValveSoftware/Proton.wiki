@@ -1,13 +1,18 @@
-## Available in Proton Experimental (as of 2022/08/05):
+## Available in Proton Experimental (as of 2022/08/19):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-4.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, **Airborne Kingdom, ToGather:Island**
-- **Halo Infinite now gets in-game. On AMD Desktop, requires mesa-git. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.**
-- **Fix recent regression that caused VRChat to intermittently hang.**
-- **Fix SCP: Secret Labratory not being playable after a recent game update (again).**
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, **Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS.**
+- **Fix cutscene stutter in Disgaea 5.**
+- **Fix Thrustmaster HOTAS having non-functional dial in Elite Dangerous.**
+- **Fix raytracing in Crysis Remastered.**
+- **Fix Planet Zoo randomly crashing.**
+- **Improve video playback in Dragon's Dogma: Dark Arisen.**
+- Halo Infinite now gets in-game. On AMD Desktop, requires mesa-git. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.
+- Fix recent regression that caused VRChat to intermittently hang.
+- Fix SCP: Secret Labratory not being playable after a recent game update (again).
 - Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck
 - Fix Tekken 7 crashing at launch.
 - Improve video playback in Persona 4 Golden.
