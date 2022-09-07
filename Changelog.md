@@ -1,11 +1,12 @@
-## Available in Proton Experimental (as of 2022/08/29):
+## Available in Proton Experimental (as of 2022/09/07):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-4.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS.
-- **Fix Final Fantasy XIV Online launcher functionality after game update.**
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, **Deathsmiles II, Primal Carnage: Extinction.**
+- **Fix Red Dead Redemption 2 crashing after a recent game update.**
+- Fix Final Fantasy XIV Online launcher functionality after game update.
 - Fix OpenXR compatibility with Blacktop Hoops.
 - Mitigate GTA V having issues loading textures.
 - Fix cutscene stutter in Disgaea 5.
