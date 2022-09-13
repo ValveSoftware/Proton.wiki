@@ -4,11 +4,11 @@
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-4.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, **Deathsmiles II, Primal Carnage: Extinction.**
-- **Fix Red Dead Redemption 2 crashing after a recent game update.**
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction.
+- **Include an improved version of fixes for GTA V having hard time loading textures.**
+- Fix Red Dead Redemption 2 crashing after a recent game update.
 - Fix Final Fantasy XIV Online launcher functionality after game update.
 - Fix OpenXR compatibility with Blacktop Hoops.
-- Mitigate GTA V having issues loading textures.
 - Fix cutscene stutter in Disgaea 5.
 - Fix Thrustmaster HOTAS having non-functional dial in Elite Dangerous.
 - Fix raytracing in Crysis Remastered.
