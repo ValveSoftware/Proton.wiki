@@ -1,11 +1,16 @@
-## Available in Proton Experimental (as of 2022/09/13):
+## Available in Proton Experimental (as of 2022/09/20):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-4.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction.
-- **Include an improved version of fixes for GTA V having hard time loading textures.**
+- **Fix black texture issues in BeamNG.drive.**
+- **Fix upsidedown videos in VRChat and many other games.**
+- **Fix Call of Duty II Zombies and Multiplayer hanging on exit.**
+- **Fix Bail or Jail Demo crashing when opening the Terms of Serivce.**
+- **Enable nvapi for:** Amid Evil, Apocalypse: 2.0 Edition, The Ascent, Assetto Corsa Competizione, Back 4 Blood, Bright Memory Infinite, Bright Memory Infinite Benchmark, Chorus, Chorus Demo, Cions of Vega, Cions of Vega Demo, Control Ultimate Edition, Cyberpunk 2077, Death Stranding, Deathloop, Deep Rock Galactic, Deliver Us The Moon, Dying Light 2, Edge of Eternity, Engine Evolution 2022, Engine Evolution 2022 Demo, Everspace 2, Everspace 2 Demo, F1 2020, Get Stuffed, Ghostrunner, Ghostrunner Demo, God of War, Hellblade: Senua's Sacrifice, Hitman 3, Hitman 3 Free Starter Pack, Island of the Ancients, Island of the Ancients Demo, Iron Conflict, Lego Builder's Journey, Marvel's Spider-Man Remastered, Mechwarrior 5: Mercenaries, Mortal Online 2, Mount & Blade II: Bannerlord, No Man's Sky, The Persistence, Pluviophile, Pumpkin Jack, Rise of the Tomb Raider, Shadow of the Tomb Raider, Soulstice, Soulstice Demo, Stay in the Light, Supraland, System Shock Demo, The Cycle: Frontier, The Elder Scrolls Online, The Orville: Interactive Fan Experience, The Redress of Mira, The Redress of Mira Demo, To Hell With It, Twin stones: The Journey of Bukka, War Thunder, Wrench, Xuan-Yuan Sword VII.
+- Include an improved version of fixes for GTA V having hard time loading textures.
 - Fix Red Dead Redemption 2 crashing after a recent game update.
 - Fix Final Fantasy XIV Online launcher functionality after game update.
 - Fix OpenXR compatibility with Blacktop Hoops.
