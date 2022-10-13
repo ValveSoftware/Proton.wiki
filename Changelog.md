@@ -1,12 +1,14 @@
-## Available in Proton Experimental (as of 2022/09/30):
+## Available in Proton Experimental (as of 2022/10/13):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-4.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction, **Pico Park Classic Edition, Six Ages: Ride Like the Wind, Darkstar One, Indiana Jones and the Emperor Tomb, Crazy Machines 3.**
-- **Fix Final Fantasy IV (3D Remake) having no audio.**
-- **Fix Return to Monkey Island not reacting to mouse clicks after a recent game update.**
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction, Pico Park Classic Edition, Six Ages: Ride Like the Wind, Darkstar One, Indiana Jones and the Emperor Tomb, Crazy Machines 3.
+- **Fix Halo Infinite crashing without internet.**
+- **Fix Marvel's Spider-Man Remastered displaying dialog about outdated drivers on AMD systems.**
+- Fix Final Fantasy IV (3D Remake) having no audio.
+- Fix Return to Monkey Island not reacting to mouse clicks after a recent game update.
 - Fix black texture issues in BeamNG.drive.
 - Fix upsidedown videos in VRChat and many other games.
 - Fix Call of Duty Black Ops II Zombies and Multiplayer hanging on exit.
