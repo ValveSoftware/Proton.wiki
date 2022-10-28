@@ -1,12 +1,17 @@
-## Available in Proton Experimental (as of 2022/10/13):
+## Available in Proton Experimental (as of 2022/10/28):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-4.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction, Pico Park Classic Edition, Six Ages: Ride Like the Wind, Darkstar One, Indiana Jones and the Emperor Tomb, Crazy Machines 3.
-- **Fix Halo Infinite crashing without internet.**
-- **Fix Marvel's Spider-Man Remastered displaying dialog about outdated drivers on AMD systems.**
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction, Pico Park Classic Edition, Six Ages: Ride Like the Wind, Darkstar One, Indiana Jones and the Emperor Tomb, Crazy Machines 3, **Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights.**
+- **Fix Super House of Dead Ninjas, Enemy Mind, and Out There Somewhere frame hitching every few seconds.**
+- **Fix on-screen keyboard popping up every time when starting A Plague Tale: Requiem on the Steam Deck.**
+- **Fix Alone in the Dark 3 failing to launch with recent Proton versions.**
+- **Fix Lost Lands: Dark Overlord, Lost Lands: Dark Lord, Lost Lands: Redemption, and Haunted Hotel: Silent Waters Collector's Edition crashing when trying to set a wallpaper.**
+- **Fix Jurassic World Evolution 2 bad performance with recent Proton versions.**
+- Fix Halo Infinite crashing without internet.
+- Fix Marvel's Spider-Man Remastered displaying dialog about outdated drivers on AMD systems.
 - Fix Final Fantasy IV (3D Remake) having no audio.
 - Fix Return to Monkey Island not reacting to mouse clicks after a recent game update.
 - Fix black texture issues in BeamNG.drive.
