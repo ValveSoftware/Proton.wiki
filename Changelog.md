@@ -8,7 +8,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix Edge Webview installer throwing an error when starting Vermintide 2 for the first time.
 - Fix the new EA launcher displaying a blank window.
 - **Fix the new EA launcher flickering on Steam Deck in handheld mode.**
-- Fix QUAKE III: Team Arena displaying character texture map over the menu.
+- **Fix QUAKE III: Team Arena displaying character texture map over the menu.**
 - Fix The Anacrusis not displaying video when joining a match (experimental regression).
 - Fix Super House of Dead Ninjas, Enemy Mind, and Out There Somewhere frame hitching every few seconds.
 - Fix on-screen keyboard popping up every time when starting A Plague Tale: Requiem on the Steam Deck.
