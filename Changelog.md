@@ -1,13 +1,15 @@
-## Available in Proton Experimental (as of 2022/11/02):
+## Available in Proton Experimental (as of 2022/11/04):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-4.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction, Pico Park Classic Edition, Six Ages: Ride Like the Wind, Darkstar One, Indiana Jones and the Emperor Tomb, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights.
-- **Fix Edge Webview installer throwing an error when starting Vermintide 2 for the first time.**
-- **Fix the new EA launcher displaying a blank window.**
-- **Fix The Anacrusis not displaying video when joining a match (experimental regression).**
+- Fix Edge Webview installer throwing an error when starting Vermintide 2 for the first time.
+- Fix the new EA launcher displaying a blank window.
+- **Fix the new EA launcher flickering on Steam Deck in handheld mode.**
+- Fix QUAKE III: Team Arena displaying character texture map over the menu.
+- Fix The Anacrusis not displaying video when joining a match (experimental regression).
 - Fix Super House of Dead Ninjas, Enemy Mind, and Out There Somewhere frame hitching every few seconds.
 - Fix on-screen keyboard popping up every time when starting A Plague Tale: Requiem on the Steam Deck.
 - Fix Alone in the Dark 3 failing to launch with recent Proton versions.
