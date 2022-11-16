@@ -1,14 +1,25 @@
-## Available in Proton Experimental (as of 2022/11/04):
+## Available in Proton Experimental (as of 2022/11/16):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-4.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction, Pico Park Classic Edition, Six Ages: Ride Like the Wind, Darkstar One, Indiana Jones and the Emperor Tomb, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights.
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction, Pico Park Classic Edition, Six Ages: Ride Like the Wind, Darkstar One, Indiana Jones and the Emperor Tomb, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, **NinNinDays2, King under the Mountain.**
+- **Fix Halo Infinite not starting after a recent game update.**
+- **Fix Halo Infinite hanging at multiplayer match start when game window is not focused.**
+- **Fix friend invite to Fireteam lobby not working in Halo Infinite.**
+- **Fix Spyro Reignited Trilogy playing intro video in a wrong language.**
+- **Fix Seperra Core hanging on redistributables installation.**
+- **Fix Microsoft Flight Simulator not starting after a recent game update.**
+- **Fix multiple langauages not rendering correctly in Sins of a Solar Empire: Rebellion.**
+- **Fix Korean not being rendered correctly in Romance of the Three Kingdoms XIII launche.**
+- **Fix multiple monitor support in Project Cars 2.**
+- **Fix Microsoft Flight Simulator not displaying live traffic.**
+- **Fix Microsoft Flight Simulator crashing when starting next to big cities.**
 - Fix Edge Webview installer throwing an error when starting Vermintide 2 for the first time.
 - Fix the new EA launcher displaying a blank window.
-- **Fix the new EA launcher flickering on Steam Deck in handheld mode.**
-- **Fix Quake III: Arena and Quake III: Team Arena displaying weird texture over the menu.**
+- Fix the new EA launcher flickering on Steam Deck in handheld mode.
+- Fix Quake III: Arena and Quake III: Team Arena displaying weird texture over the menu.
 - Fix The Anacrusis not displaying video when joining a match (experimental regression).
 - Fix Super House of Dead Ninjas, Enemy Mind, and Out There Somewhere frame hitching every few seconds.
 - Fix on-screen keyboard popping up every time when starting A Plague Tale: Requiem on the Steam Deck.
