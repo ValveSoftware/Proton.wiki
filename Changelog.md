@@ -11,7 +11,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - **Fix Spyro Reignited Trilogy playing intro video in a wrong language.**
 - **Fix Seperra Core hanging on redistributables installation.**
 - **Fix Microsoft Flight Simulator not starting after a recent game update.**
-- **Fix multiple langauages not rendering correctly in Sins of a Solar Empire: Rebellion.**
+- **Fix multiple languages not rendering correctly in Sins of a Solar Empire: Rebellion.**
 - **Fix Korean not being rendered correctly in Romance of the Three Kingdoms XIII launche.**
 - **Fix multiple monitor support in Project Cars 2.**
 - **Fix Microsoft Flight Simulator not displaying live traffic.**
