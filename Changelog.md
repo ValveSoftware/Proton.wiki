@@ -3,8 +3,8 @@
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
-- All changes from Proton 7.0-4.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, Rift, Unravel 2, Airborne Kingdom, ToGather:Island, Nancy Drew: Legend of the Crystal Skull, Re-Volt, Warhammer: Vermintide 2, Aspire: Ina's Tale, Battle Realms: Zen Edition, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Primal Carnage: Extinction, Pico Park Classic Edition, Six Ages: Ride Like the Wind, Darkstar One, Indiana Jones and the Emperor Tomb, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, **NinNinDays2, King under the Mountain.**
+- All changes from Proton 7.0-5.
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, **NinNinDays2, King under the Mountain.**
 - **Fix Halo Infinite not starting after a recent game update.**
 - **Fix Halo Infinite hanging at multiplayer match start when game window is not focused.**
 - **Fix friend invite to Fireteam lobby not working in Halo Infinite.**
@@ -27,30 +27,10 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix Lost Lands: Dark Overlord, Lost Lands: Dark Lord, Lost Lands: Redemption, and Haunted Hotel: Silent Waters Collector's Edition crashing when trying to set a wallpaper.
 - Fix Jurassic World Evolution 2 bad performance with recent Proton versions.
 - Fix Halo Infinite crashing without internet.
-- Fix Marvel's Spider-Man Remastered displaying dialog about outdated drivers on AMD systems.
-- Fix Final Fantasy IV (3D Remake) having no audio.
-- Fix Return to Monkey Island not reacting to mouse clicks after a recent game update.
-- Fix black texture issues in BeamNG.drive.
-- Fix upsidedown videos in VRChat and many other games.
-- Fix Call of Duty Black Ops II Zombies and Multiplayer hanging on exit.
-- Fix Bail or Jail Demo crashing when opening the Terms of Serivce.
-- Enable nvapi for: Amid Evil, Apocalypse: 2.0 Edition, The Ascent, Assetto Corsa Competizione, Back 4 Blood, Bright Memory Infinite, Bright Memory Infinite Benchmark, Chorus, Chorus Demo, Cions of Vega, Cions of Vega Demo, Control Ultimate Edition, Cyberpunk 2077, Death Stranding, Deathloop, Deep Rock Galactic, Deliver Us The Moon, Dying Light 2, Edge of Eternity, Engine Evolution 2022, Engine Evolution 2022 Demo, Everspace 2, Everspace 2 Demo, F1 2020, Get Stuffed, Ghostrunner, Ghostrunner Demo, God of War, Hellblade: Senua's Sacrifice, Hitman 3, Hitman 3 Free Starter Pack, Island of the Ancients, Island of the Ancients Demo, Iron Conflict, Lego Builder's Journey, Marvel's Spider-Man Remastered, Mechwarrior 5: Mercenaries, Mortal Online 2, Mount & Blade II: Bannerlord, No Man's Sky, The Persistence, Pluviophile, Pumpkin Jack, Rise of the Tomb Raider, Shadow of the Tomb Raider, Soulstice, Soulstice Demo, Stay in the Light, Supraland, System Shock Demo, The Cycle: Frontier, The Elder Scrolls Online, The Orville: Interactive Fan Experience, The Redress of Mira, The Redress of Mira Demo, To Hell With It, Twin stones: The Journey of Bukka, War Thunder, Wrench, Xuan-Yuan Sword VII, Red Dead Redemption 2, Red Dead Online.
-- Include an improved version of fixes for GTA V having hard time loading textures.
-- Fix Red Dead Redemption 2 crashing after a recent game update.
-- Fix Final Fantasy XIV Online launcher functionality after game update.
-- Fix OpenXR compatibility with Blacktop Hoops.
-- Fix cutscene stutter in Disgaea 5.
-- Fix Thrustmaster HOTAS having non-functional dial in Elite Dangerous.
+- Enable nvapi for [many games](https://github.com/ValveSoftware/Proton/blob/experimental_7.0/proton#L1072).
 - Fix raytracing in Crysis Remastered.
-- Fix Planet Zoo randomly crashing.
-- Improve video playback in Dragon's Dogma: Dark Arisen.
 - Halo Infinite now gets in-game. On AMD Desktop, requires mesa-git. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.
-- Fix recent regression that caused VRChat to intermittently hang.
-- Fix SCP: Secret Labratory not being playable after a recent game update (again).
 - Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck
-- Fix Tekken 7 crashing at launch.
-- Improve video playback in Persona 4 Golden.
-- Implement network video support for The Good Life and VRChat.
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
