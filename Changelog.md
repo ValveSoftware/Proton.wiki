@@ -20,7 +20,6 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix the new EA launcher displaying a blank window.
 - Fix the new EA launcher flickering on Steam Deck in handheld mode.
 - Fix Quake III: Arena and Quake III: Team Arena displaying weird texture over the menu.
-- Fix The Anacrusis not displaying video when joining a match (experimental regression).
 - Fix Super House of Dead Ninjas, Enemy Mind, and Out There Somewhere frame hitching every few seconds.
 - Fix on-screen keyboard popping up every time when starting A Plague Tale: Requiem on the Steam Deck.
 - Fix Alone in the Dark 3 failing to launch with recent Proton versions.
@@ -29,7 +28,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix Halo Infinite crashing without internet.
 - Enable nvapi for [many games](https://github.com/ValveSoftware/Proton/blob/experimental_7.0/proton#L1072).
 - Fix raytracing in Crysis Remastered.
-- Halo Infinite now gets in-game. On AMD Desktop, requires mesa-git. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.
+- Halo Infinite now gets in-game. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.
 - Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
