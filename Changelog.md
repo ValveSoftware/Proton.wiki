@@ -4,7 +4,7 @@
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-5.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, **NinNinDays2, King under the Mountain, **雀姬 (Mahjong ladies)**.
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, NinNinDays2, King under the Mountain, **雀姬 (Mahjong ladies)**.
  - **Fix Zeepkist freezing when using controller.**
  - **Fix Microsoft Flight Simulator crashing during longer flights.**
  - **Fix Vampire Survivors crashing on SteamOS 3.4.**
@@ -17,7 +17,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix Halo Infinite hanging at multiplayer match start when game window is not focused.
 - Fix friend invite to Fireteam lobby not working in Halo Infinite.
 - Fix Spyro Reignited Trilogy playing intro video in a wrong language.
-- Fix Seperra Core hanging on redistributables installation.
+- Fix Septerra Core hanging on redistributables installation.
 - Fix Microsoft Flight Simulator not starting after a recent game update.
 - Fix multiple languages not rendering correctly in Sins of a Solar Empire: Rebellion.
 - Fix Korean not being rendered correctly in Romance of the Three Kingdoms XIII launcher.
