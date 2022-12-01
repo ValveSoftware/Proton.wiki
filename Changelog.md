@@ -1,21 +1,29 @@
-## Available in Proton Experimental (as of 2022/11/16):
+## Available in Proton Experimental (as of 2022/12/01):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-5.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, **NinNinDays2, King under the Mountain.**
-- **Fix Halo Infinite not starting after a recent game update.**
-- **Fix Halo Infinite hanging at multiplayer match start when game window is not focused.**
-- **Fix friend invite to Fireteam lobby not working in Halo Infinite.**
-- **Fix Spyro Reignited Trilogy playing intro video in a wrong language.**
-- **Fix Seperra Core hanging on redistributables installation.**
-- **Fix Microsoft Flight Simulator not starting after a recent game update.**
-- **Fix multiple languages not rendering correctly in Sins of a Solar Empire: Rebellion.**
-- **Fix Korean not being rendered correctly in Romance of the Three Kingdoms XIII launcher.**
-- **Fix multiple monitor support in Project Cars 2.**
-- **Fix Microsoft Flight Simulator not displaying live traffic.**
-- **Fix Microsoft Flight Simulator crashing when starting next to big cities.**
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, **NinNinDays2, King under the Mountain, **雀姬 (Mahjong ladies)**.
+ - **Fix Zeepkist freezing when using controller.**
+ - **Fix Microsoft Flight Simulator crashing during longer flights.**
+ - **Fix Vampire Survivors crashing on SteamOS 3.4.**
+ - **Enable hidraw for simucube racing wheels and Fanatec pedals.**
+ - **Fix Sackboy: A Big Adventure failing to start the first time it's launched.**
+ - **Fix Marvel Snap not being able connect to online services.**
+ - **Fix video playback speed/stutter in METAL GEAR SOLID V: THE PHANTOM PAIN.**
+ - **Fix Halo Infinite intro video playing in a wrong language.**
+- Fix Halo Infinite not starting after a recent game update.
+- Fix Halo Infinite hanging at multiplayer match start when game window is not focused.
+- Fix friend invite to Fireteam lobby not working in Halo Infinite.
+- Fix Spyro Reignited Trilogy playing intro video in a wrong language.
+- Fix Seperra Core hanging on redistributables installation.
+- Fix Microsoft Flight Simulator not starting after a recent game update.
+- Fix multiple languages not rendering correctly in Sins of a Solar Empire: Rebellion.
+- Fix Korean not being rendered correctly in Romance of the Three Kingdoms XIII launcher.
+- Fix multiple monitor support in Project Cars 2.
+- Fix Microsoft Flight Simulator not displaying live traffic.
+- Fix Microsoft Flight Simulator crashing when starting next to big cities.
 - Fix Edge Webview installer throwing an error when starting Vermintide 2 for the first time.
 - Fix the new EA launcher displaying a blank window.
 - Fix the new EA launcher flickering on Steam Deck in handheld mode.
