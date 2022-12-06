@@ -41,7 +41,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
-## Available in Proton Next:
+## Available in Proton 7.0:
 ###### 7.0-5:
 - The following games are now playable:
   - Rift
@@ -79,7 +79,6 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix Dragon's Dogma: Dark Arisen videos not playing correctly.
 - Implement network video support for VRChat.
 - Update dxvk to v1.10.3-28-ge3daa699.
-## Available in Proton 7.0:
 ###### 7.0-4:
 - The following games are now playable:
   - Aquarist - My First Job
