@@ -1,18 +1,21 @@
-## Available in Proton Experimental (as of 2022/12/01):
+## Available in Proton Experimental (as of 2022/12/08):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-5.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, NinNinDays2, King under the Mountain, **雀姬 (Mahjong ladies)**.
- - **Fix Zeepkist freezing when using controller.**
- - **Fix Microsoft Flight Simulator crashing during longer flights.**
- - **Fix Vampire Survivors crashing on SteamOS 3.4.**
- - **Enable hidraw for simucube racing wheels and Fanatec pedals.**
- - **Fix Sackboy: A Big Adventure failing to start the first time it's launched.**
- - **Fix Marvel Snap not being able connect to online services.**
- - **Fix video playback speed/stutter in METAL GEAR SOLID V: THE PHANTOM PAIN.**
- - **Fix Halo Infinite intro video playing in a wrong language.**
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, NinNinDays2, King under the Mountain, 雀姬 (Mahjong ladies), **Exceed - Gun Bullet Children**.
+- **Fix EA Desktop failing to update rendering games unplayable.** (may require a few game restarts)
+- **Fix Forza Horizon having wrong default mappings with Logitech G920 wheel.**
+- **Fix experimental regression: Star Wars: The Old Republic launcher failing to pen.**
+- Fix Zeepkist freezing when using controller.
+- Fix Microsoft Flight Simulator crashing during longer flights.
+- Fix Vampire Survivors crashing on SteamOS 3.4.
+- Enable hidraw for simucube racing wheels and Fanatec pedals.
+- Fix Sackboy: A Big Adventure failing to start the first time it's launched.
+- Fix Marvel Snap not being able connect to online services.
+- Fix video playback speed/stutter in METAL GEAR SOLID V: THE PHANTOM PAIN.
+- Fix Halo Infinite intro video playing in a wrong language.
 - Fix Halo Infinite not starting after a recent game update.
 - Fix Halo Infinite hanging at multiplayer match start when game window is not focused.
 - Fix friend invite to Fireteam lobby not working in Halo Infinite.
@@ -41,6 +44,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
+- **Update dxvk-nvapi to [v0.6](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.6).**
 ## Available in Proton 7.0:
 ###### 7.0-5:
 - The following games are now playable:
