@@ -1,13 +1,16 @@
-## Available in Proton Experimental (as of 2022/12/08):
+## Available in Proton Experimental (as of 2022/12/19):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
-- All changes from Proton 7.0-5.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, NinNinDays2, King under the Mountain, 雀姬 (Mahjong ladies), **Exceed - Gun Bullet Children**.
-- **Fix EA Desktop failing to update rendering games unplayable.** (may require a few game restarts)
-- **Fix Forza Horizon having wrong default mappings with Logitech G920 wheel.**
-- **Fix experimental regression: Star Wars: The Old Republic launcher failing to pen.**
+- All changes from Proton 7.0-6.
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, NinNinDays2, King under the Mountain, 雀姬 (Mahjong ladies), Exceed - Gun Bullet Children, **The Witcher 3: Wild Hunt**.
+- **Improved support for steering wheels.**
+- **Fix regression with Mortal Combat X performance.**
+- **Fixed OpenGL launch option for Youropa.**
+- Fix EA Desktop failing to update rendering games unplayable. (may require a few game restarts)
+- Fix Forza Horizon having wrong default mappings with Logitech G920 wheel.
+- Fix experimental regression: Star Wars: The Old Republic launcher failing to pen.
 - Fix Zeepkist freezing when using controller.
 - Fix Microsoft Flight Simulator crashing during longer flights.
 - Fix Vampire Survivors crashing on SteamOS 3.4.
