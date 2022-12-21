@@ -7,7 +7,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, NinNinDays2, King under the Mountain, 雀姬 (Mahjong ladies), Exceed - Gun Bullet Children, **The Witcher 3: Wild Hunt**.
 - **Improved support for steering wheels.**
 - **Fix regression with Mortal Combat X performance.**
-- **Fixed OpenGL launch option for Youropa.**
+- **Fix OpenGL launch option for Youropa.**
 - Fix EA Desktop failing to update rendering games unplayable. (may require a few game restarts)
 - Fix Forza Horizon having wrong default mappings with Logitech G920 wheel.
 - Fix experimental regression: Star Wars: The Old Republic launcher failing to pen.
