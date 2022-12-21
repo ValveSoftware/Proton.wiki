@@ -47,7 +47,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
-- **Update dxvk-nvapi to [v0.6](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.6).**
+- Update dxvk-nvapi to [v0.6](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.6).
 ## Available in Proton 7.0:
 ###### 7.0-5:
 - The following games are now playable:
