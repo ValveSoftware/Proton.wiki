@@ -4,53 +4,19 @@
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-6.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, OUTRIDERS, Deathsmiles II, Crazy Machines 3, Persona 5 Royal, UNCHARTED: Legacy of Thieves Collection, Gotham Knights, NinNinDays2, King under the Mountain, 雀姬 (Mahjong ladies), Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, **Gungrave G.O.R.E**.
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, **Gungrave G.O.R.E**.
 - **Fix Life is Strange Remastered crashing at the end of chapter 2.**
 - **Fix Alt+Tab not working on Gnome 43.**
 - **Improve force feedback compatibility for BeamNG and Forza Horizon 5.**
-- Improved support for steering wheels.
 - Fix regression with Mortal Combat X performance.
 - Fix OpenGL launch option for Youropa.
-- Fix EA Desktop failing to update rendering games unplayable. (may require a few game restarts)
-- Fix Forza Horizon having wrong default mappings with Logitech G920 wheel.
-- Fix experimental regression: Star Wars: The Old Republic launcher failing to pen.
-- Fix Zeepkist freezing when using controller.
-- Fix Microsoft Flight Simulator crashing during longer flights.
-- Fix Vampire Survivors crashing on SteamOS 3.4.
-- Enable hidraw for simucube racing wheels and Fanatec pedals.
-- Fix Sackboy: A Big Adventure failing to start the first time it's launched.
-- Fix Marvel Snap not being able connect to online services.
 - Fix video playback speed/stutter in METAL GEAR SOLID V: THE PHANTOM PAIN.
-- Fix Halo Infinite intro video playing in a wrong language.
-- Fix Halo Infinite not starting after a recent game update.
-- Fix Halo Infinite hanging at multiplayer match start when game window is not focused.
-- Fix friend invite to Fireteam lobby not working in Halo Infinite.
-- Fix Spyro Reignited Trilogy playing intro video in a wrong language.
-- Fix Septerra Core hanging on redistributables installation.
-- Fix Microsoft Flight Simulator not starting after a recent game update.
-- Fix multiple languages not rendering correctly in Sins of a Solar Empire: Rebellion.
-- Fix Korean not being rendered correctly in Romance of the Three Kingdoms XIII launcher.
-- Fix multiple monitor support in Project Cars 2.
-- Fix Microsoft Flight Simulator not displaying live traffic.
-- Fix Microsoft Flight Simulator crashing when starting next to big cities.
-- Fix Edge Webview installer throwing an error when starting Vermintide 2 for the first time.
-- Fix the new EA launcher displaying a blank window.
-- Fix the new EA launcher flickering on Steam Deck in handheld mode.
-- Fix Quake III: Arena and Quake III: Team Arena displaying weird texture over the menu.
-- Fix Super House of Dead Ninjas, Enemy Mind, and Out There Somewhere frame hitching every few seconds.
-- Fix on-screen keyboard popping up every time when starting A Plague Tale: Requiem on the Steam Deck.
-- Fix Alone in the Dark 3 failing to launch with recent Proton versions.
-- Fix Lost Lands: Dark Overlord, Lost Lands: Dark Lord, Lost Lands: Redemption, and Haunted Hotel: Silent Waters Collector's Edition crashing when trying to set a wallpaper.
-- Fix Jurassic World Evolution 2 bad performance with recent Proton versions.
-- Fix Halo Infinite crashing without internet.
-- Enable nvapi for [many games](https://github.com/ValveSoftware/Proton/blob/experimental_7.0/proton#L1072).
-- Fix raytracing in Crysis Remastered.
 - Halo Infinite now gets in-game. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.
-- Fix OUTRIDERS hanging on a black screen after launch on the Steam Deck
+- Fix raytracing in Crysis Remastered.
+- Enable nvapi for [many games](https://github.com/ValveSoftware/Proton/blob/experimental_7.0/proton#L1072).
 - Update file distribution method to save disk space.
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
-- Update dxvk-nvapi to [v0.6](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.6).
 ## Available in Proton 7.0:
 ###### 7.0-6 (available as Proton Next):
   - Now playable:
