@@ -6,7 +6,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E.
 - **Fix A Plague Tale: Innocence showing on-screen keyboard when starting the game on the Steam Deck.**
-- **Fix rendering issues during cutscenes in Tom Clancy's Splinter Cell**
+- **Fix rendering issues during cutscenes in Tom Clancy's Splinter Cell.**
 - **Fix Japanese keyboard input in Final Fantasy XIV Online.**
 - **Fix Football manager 2023 crashing when trying to return from a player profile.**
 - **Fix experimental regression: Fall in Labyrinth started crashing on some setups.**
