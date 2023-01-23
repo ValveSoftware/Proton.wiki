@@ -1,16 +1,18 @@
-## Available in Proton Experimental (as of 2023/01/13):
+## Available in Proton Experimental (as of 2023/01/23):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E.
-- **Fix A Plague Tale: Innocence showing on-screen keyboard when starting the game on the Steam Deck.**
-- **Fix rendering issues during cutscenes in Tom Clancy's Splinter Cell.**
-- **Fix Japanese keyboard input in Final Fantasy XIV Online.**
-- **Fix Football manager 2023 crashing when trying to return from a player profile.**
-- **Fix experimental regression: Fall in Labyrinth started crashing on some setups.**
-- **Improve CJK characters rendering in many games including NOBUNAGA'S AMBITION: Souzou with Power Up Kit.**
+- **Improve multi-touch support.**
+- **Fix native scrollbar being always visible in Final Fantasy XIV Online launcher.**
+- Fix A Plague Tale: Innocence showing on-screen keyboard when starting the game on the Steam Deck.
+- Fix rendering issues during cutscenes in Tom Clancy's Splinter Cell.
+- Fix Japanese keyboard input in Final Fantasy XIV Online.
+- Fix Football manager 2023 crashing when trying to return from a player profile.
+- Fix experimental regression: Fall in Labyrinth started crashing on some setups.
+- Improve CJK characters rendering in many games including NOBUNAGA'S AMBITION: Souzou with Power Up Kit.
 - Fix Life is Strange Remastered crashing at the end of chapter 2.
 - Fix Alt+Tab not working on Gnome 43.
 - Improve force feedback compatibility for BeamNG and Forza Horizon 5.
