@@ -1,12 +1,13 @@
-## Available in Proton Experimental (as of 2023/01/23):
+## Available in Proton Experimental (as of 2023/01/30):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-6.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E.
-- **Improve multi-touch support.**
-- **Fix native scrollbar being always visible in Final Fantasy XIV Online launcher.**
+- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., **Forspoken, Samurai Maiden.**
+- **Improve sleep/resume functionality on Steam Deck for Tiny Tina's Wonderland.**
+- Improve multi-touch support.
+- Fix native scrollbar being always visible in Final Fantasy XIV Online launcher.
 - Fix A Plague Tale: Innocence showing on-screen keyboard when starting the game on the Steam Deck.
 - Fix rendering issues during cutscenes in Tom Clancy's Splinter Cell.
 - Fix Japanese keyboard input in Final Fantasy XIV Online.
