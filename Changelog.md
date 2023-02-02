@@ -6,7 +6,6 @@ Please make sure that you've updated your distribution / drivers before reportin
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., Forspoken, Samurai Maiden.
 - **Fix 2K launcher failure caused by launcher update.**
-- **Fix Ubisoft Connect launcher failure caused by launcher update.** 
 - Improve sleep/resume functionality on Steam Deck for Tiny Tina's Wonderland.
 - Improve multi-touch support.
 - Fix native scrollbar being always visible in Final Fantasy XIV Online launcher.
@@ -39,6 +38,7 @@ Please make sure that you've updated your distribution / drivers before reportin
     - King under the Mountain
     - NinNinDays2
     - 雀姬 (Mahjong ladies)
+  - Fix Ubisoft Connect launcher failure caused by launcher update.
   - Fix Septerra Core hanging on redistributables installation.
   - Fix Persona 5 Royal crashing when creating game save data.
   - Fix Vampire Survivors intermittent error message.
