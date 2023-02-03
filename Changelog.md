@@ -28,7 +28,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Update dxvk to include the latest development work.
 - Update vkd3d-proton to include the latest development work.
 ## Available in Proton 7.0:
-###### 7.0-6 (available as Proton Next):
+###### 7.0-6:
   - Now playable:
     - Gotham Knights
     - UNCHARTED: Legacy of Thieves Collection
