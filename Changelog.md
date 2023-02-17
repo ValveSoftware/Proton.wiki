@@ -1,12 +1,15 @@
-## Available in Proton Experimental (as of 2023/02/10):
+## Available in Proton Experimental (as of 2023/02/16):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., Forspoken, Samurai Maiden.
+- **Fix multiplayer in Age of Empires III: Definitive Edition.**
+- **Improve monitor names visible in settings in Hogwart Legacy and other games. (X11 only)**
+- **Fix Wild Hearts keyboard input issues.**
 - Fix 2K launcher failure caused by launcher update.
-- **Fix Arabic fonts in FIFA 21 and 22.**
+- Fix Arabic fonts in FIFA 21 and 22.
 - Improve sleep/resume functionality on Steam Deck for Tiny Tina's Wonderland.
 - Improve multi-touch support.
 - Fix native scrollbar being always visible in Final Fantasy XIV Online launcher.
