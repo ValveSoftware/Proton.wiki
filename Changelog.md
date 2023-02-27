@@ -10,7 +10,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - **Fix intro video not playing in Wo Long: Fallen Dynasty demo.**
 - **Fix Pentiment not working on desktop.**
 - **Fix Locoland rendering main menu incorrectly.**
-- **Fix Deus Ex: Human Revolution DIrectors Cut hanging indefinitely on Exit.**
+- **Fix Deus Ex: Human Revolution DIrectors Cut hanging indefinitely on exit.**
 - Fix Guild Wars 2 launcher not showing up (Proton Experimental regression).
 - Fix multiplayer in Age of Empires III: Definitive Edition.
 - Improve monitor names visible in settings in Hogwart Legacy and other games. (X11 only)
