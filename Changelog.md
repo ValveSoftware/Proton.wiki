@@ -1,11 +1,17 @@
-## Available in Proton Experimental (as of 2023/02/20):
+## Available in Proton Experimental (as of 2023/02/27):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., Forspoken, Samurai Maiden.
-- **Fix Guild Wars 2 launcher not showing up (Proton Experimental regression).**
+- **Fix No Man's Sky VR mode not working after a recent game update.**
+- **Fix No Man's Sky crashing when using a controller after a recent game update.**
+- **Fix intro video not playing in Wo Long: Fallen Dynasty demo.**
+- **Fix Pentiment not working on desktop.**
+- **Fix Locoland rendering main menu incorrectly.**
+- **Fix Deus Ex: Human Revolution DIrectors Cut hanging indefinitely on Exit.**
+- Fix Guild Wars 2 launcher not showing up (Proton Experimental regression).
 - Fix multiplayer in Age of Empires III: Definitive Edition.
 - Improve monitor names visible in settings in Hogwart Legacy and other games. (X11 only)
 - Fix Wild Hearts keyboard input issues.
