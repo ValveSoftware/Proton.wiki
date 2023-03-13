@@ -5,7 +5,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., Forspoken, Samurai Maiden.
-- **Improve performance and stability in Bloodrayne Terminal Cut 1 & 2.**
+- **Improve performance and stability in BloodRayne: Terminal Cut & BloodRayne 2: Terminal Cut.**
 - **Fix Richman: Clasic not starting in OpenGL mode.**
 - **Fix memory leak while playing in-game videos in Wo Long: Fallen Dynasty.**
 - **Fix Wo Long: Fallen dynasty locking up after playing many videos.**
