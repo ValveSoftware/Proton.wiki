@@ -37,7 +37,6 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix regression with Mortal Combat X performance.
 - Fix OpenGL launch option for Youropa.
 - Fix video playback speed/stutter in METAL GEAR SOLID V: THE PHANTOM PAIN.
-- Halo Infinite now gets in-game. Many graphical artifacts still known on NVIDIA, minor artifacts expected on Deck and AMD Desktop.
 - Fix raytracing in Crysis Remastered.
 - Enable nvapi for [many games](https://github.com/ValveSoftware/Proton/blob/experimental_7.0/proton#L1099).
 - Update file distribution method to save disk space.
