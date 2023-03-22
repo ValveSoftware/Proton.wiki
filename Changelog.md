@@ -1,15 +1,17 @@
-## Available in Proton Experimental (as of 2023/03/13):
+## Available in Proton Experimental (as of 2023/03/22):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., Forspoken, Samurai Maiden.
-- **Improve performance and stability in BloodRayne: Terminal Cut & BloodRayne 2: Terminal Cut.**
-- **Fix Richman: Clasic not starting in OpenGL mode.**
-- **Fix memory leak while playing in-game videos in Wo Long: Fallen Dynasty.**
-- **Fix Wo Long: Fallen dynasty locking up after playing many videos.**
-- **Fix Prototype hanging randomly.**
+- **Fix PooShooter starting to a black screen.**
+- **Fix graphical issues in Call of Duty: Black Ops III while playing videos**
+- Improve performance and stability in BloodRayne: Terminal Cut & BloodRayne 2: Terminal Cut.
+- Fix Richman: Clasic not starting in OpenGL mode.
+- Fix memory leak while playing in-game videos in Wo Long: Fallen Dynasty.
+- Fix Wo Long: Fallen dynasty locking up after playing many videos.
+- Fix Prototype hanging randomly.
 - Fix No Man's Sky VR mode not working after a recent game update.
 - Fix No Man's Sky crashing when using a controller after a recent game update.
 - Fix intro video not playing in Wo Long: Fallen Dynasty demo.
