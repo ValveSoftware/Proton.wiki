@@ -5,8 +5,8 @@ Please make sure that you've updated your distribution / drivers before reportin
 
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., Forspoken, Samurai Maiden.
-- Fix EOS services failing to update for Fall Guys, Returnal and other games. This may require Proton prefix to be re-created.
-- Fix recent experimental regression that made THE KING OF FIGHTERS XV start to a black screen.
+- **Fix EOS services failing to update for Fall Guys, Returnal and other games. This may require Proton prefix to be re-created.**
+- **Fix recent experimental regression that made THE KING OF FIGHTERS XV start to a black screen.**
 - Fix graphical issues in Call of Duty: Black Ops III while playing videos
 - Fix PooShooter: Toilet Invaders starting to a black screen.
 - Improve performance and stability in BloodRayne: Terminal Cut & BloodRayne 2: Terminal Cut.
