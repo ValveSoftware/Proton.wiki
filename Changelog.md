@@ -1,12 +1,14 @@
-## Available in Proton Experimental (as of 2023/03/22):
+## Available in Proton Experimental (as of 2023/03/31):
 
 **Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
 Please make sure that you've updated your distribution / drivers before reporting a problem.
 
 - All changes from Proton 7.0-6.
 - Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., Forspoken, Samurai Maiden.
-- **Fix graphical issues in Call of Duty: Black Ops III while playing videos**
-- **Fix PooShooter: Toilet Invaders starting to a black screen.**
+- Fix EOS services failing to update for Fall Guys, Returnal and other games. This may require Proton prefix to be re-created.
+- Fix recent experimental regression that made THE KING OF FIGHTERS XV start to a black screen.
+- Fix graphical issues in Call of Duty: Black Ops III while playing videos
+- Fix PooShooter: Toilet Invaders starting to a black screen.
 - Improve performance and stability in BloodRayne: Terminal Cut & BloodRayne 2: Terminal Cut.
 - Fix Richman: Clasic not starting in OpenGL mode.
 - Fix memory leak while playing in-game videos in Wo Long: Fallen Dynasty.
