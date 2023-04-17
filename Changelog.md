@@ -38,7 +38,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 - Fix Life is Strange Remastered crashing at the end of chapter 2.
 - Fix Alt+Tab not working on Gnome 43.
 - Improve force feedback compatibility for BeamNG and Forza Horizon 5.
-- Fix regression with Mortal Combat X performance.
+- Fix regression with Mortal Kombat X performance.
 - Fix OpenGL launch option for Youropa.
 - Fix video playback speed/stutter in METAL GEAR SOLID V: THE PHANTOM PAIN.
 - Fix raytracing in Crysis Remastered.
@@ -85,7 +85,7 @@ Please make sure that you've updated your distribution / drivers before reportin
 * Fixed Life is Strange Remastered crashing at the end of chapter 2.
 * Fixed Alt+Tab not working on Gnome 43.
 * Improved force feedback compatibility for BeamNG and Forza Horizon 5.
-* Fixed regression with Mortal Combat X performance.
+* Fixed regression with Mortal Kombat X performance.
 * Fixed OpenGL launch option for Youropa.
 * Fixed raytracing in Crysis Remastered.
 * Improved multiplayer support in Company of Heroes III.
