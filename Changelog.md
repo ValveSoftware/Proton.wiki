@@ -2,6 +2,7 @@
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
+- All changes from Proton 8.0-1.
 - Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles,
 - Fixed various Wo Long: Fallen Dynasty issues around video playback.
 - Fixed game launcher DC Universe Online.
