@@ -91,7 +91,6 @@ Please make sure that you've updated your distribution / drivers before reportin
 * Improved multiplayer support in Company of Heroes III.
 * Improved fullscreen support for The Last Blade 2.
 * Fixed regression: Minecraft Dungeons was hanging when disconnecting from multiplayer game.
-* Fixed The Witcher 3: Wild Hunt launcher flickering on Wayland.
 * Fixed Story Mode not working in Dead or Alive 6.
 * Enabled nvapi for many games.
 * Updated wine to 8.0.
