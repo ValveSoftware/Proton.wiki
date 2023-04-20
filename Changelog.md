@@ -1,51 +1,26 @@
-## Available in Proton Experimental (as of 2023/03/31):
+## Available in Proton Experimental (as of 2023/04/20):
 
-**Proton Experimental only: DirectX 9/10/11/12 games now require Mesa 22 / Nvidia drivers 510.47 or newer.**<br>
-Please make sure that you've updated your distribution / drivers before reporting a problem.
+**Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
-- All changes from Proton 7.0-6.
-- Now playable: One Piece: Pirate Warriors 4, Atelier Meruru, ToGather:Island, WARRIORS OROCHI 3 Ultimate Definitive Edition, Exceed - Gun Bullet Children, The Witcher 3: Wild Hunt, Gungrave G.O.R.E., Forspoken, Samurai Maiden.
-- **Fix EOS services failing to update for Fall Guys, Returnal and other games. This may require Proton prefix to be re-created.**
-- **Fix recent experimental regression that made THE KING OF FIGHTERS XV start to a black screen.**
-- Fix graphical issues in Call of Duty: Black Ops III while playing videos
-- Fix PooShooter: Toilet Invaders starting to a black screen.
-- Improve performance and stability in BloodRayne: Terminal Cut & BloodRayne 2: Terminal Cut.
-- Fix Richman: Clasic not starting in OpenGL mode.
-- Fix memory leak while playing in-game videos in Wo Long: Fallen Dynasty.
-- Fix Wo Long: Fallen dynasty locking up after playing many videos.
-- Fix Prototype hanging randomly.
-- Fix No Man's Sky VR mode not working after a recent game update.
-- Fix No Man's Sky crashing when using a controller after a recent game update.
-- Fix intro video not playing in Wo Long: Fallen Dynasty demo.
-- Fix Pentiment not working on desktop.
-- Fix Locoland rendering main menu incorrectly.
-- Fix Deus Ex: Human Revolution Director's Cut hanging indefinitely on exit.
-- Fix Guild Wars 2 launcher not showing up (Proton Experimental regression).
-- Fix multiplayer in Age of Empires III: Definitive Edition.
-- Improve monitor names visible in settings in Hogwart Legacy and other games. (X11 only)
-- Fix Wild Hearts keyboard input issues.
-- Fix 2K launcher failure caused by launcher update.
-- Fix Arabic fonts in FIFA 21 and 22.
-- Improve sleep/resume functionality on Steam Deck for Tiny Tina's Wonderland.
-- Improve multi-touch support.
-- Fix native scrollbar being always visible in Final Fantasy XIV Online launcher.
-- Fix A Plague Tale: Innocence showing on-screen keyboard when starting the game on the Steam Deck.
-- Fix rendering issues during cutscenes in Tom Clancy's Splinter Cell.
-- Fix Japanese keyboard input in Final Fantasy XIV Online.
-- Fix Football manager 2023 crashing when trying to return from a player profile.
-- Fix experimental regression: Fall in Labyrinth started crashing on some setups.
-- Improve CJK characters rendering in many games including NOBUNAGA'S AMBITION: Souzou with Power Up Kit.
-- Fix Life is Strange Remastered crashing at the end of chapter 2.
-- Fix Alt+Tab not working on Gnome 43.
-- Improve force feedback compatibility for BeamNG and Forza Horizon 5.
-- Fix regression with Mortal Kombat X performance.
-- Fix OpenGL launch option for Youropa.
-- Fix video playback speed/stutter in METAL GEAR SOLID V: THE PHANTOM PAIN.
-- Fix raytracing in Crysis Remastered.
-- Enable nvapi for [many games](https://github.com/ValveSoftware/Proton/blob/experimental_7.0/proton#L1099).
-- Update file distribution method to save disk space.
-- Update dxvk to include the latest development work.
-- Update vkd3d-proton to include the latest development work.
+- Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles,
+- Fixed various Wo Long: Fallen Dynasty issues around video playback.
+- Fixed game launcher DC Universe Online.
+- Fixed audio controls and spatialization in VRChat with AVPro.
+- Fixed the key presses registering weirdly in Wild Hearts.
+- Fixed video playback in Nioh: Complete Edition.
+- Fixed Pentiment not being playable on desktop.
+- Fixed cutscene desync in Immortals Fenyx Rising.
+- Fixed Witcher 3 launcher rendering issues.
+- Fixed Call of Duty: Black Ops III graphical glitches when loading Hex Tower.
+- Fixed video playback speed issues in METAL GEAR SOLID V: THE PHANTOM PAIN.
+- Fixed Deus Ex: Human Revolution Director's Cut hanging on exit.
+- Fixed connection error at the end of Chapter 2 in Life is Strange Remastered.
+- Fixed EOS error message with Returnal and other EOS games.
+- Fixed intermittent hangs with Prototype. 
+- Updated file distribution method to save disk space.
+- Updated dxvk to include the latest development work.
+- Updated vkd3d-proton to include the latest development work.
+
 ## Available in Proton 8.0:
 
 **Note: Proton 8.0 requires a GPU that supports Vulkan 1.3.**
