@@ -10,7 +10,7 @@
 - Fixed the key presses registering weirdly in Wild Hearts.
 - Fixed video playback in Nioh: Complete Edition.
 - Fixed Pentiment not being playable on desktop.
-- Fixed cutscene desync in Immortals Fenyx Rising.
+- Improved cutscene desync in Immortals Fenyx Rising.
 - Fixed Witcher 3 launcher rendering issues.
 - Fixed Call of Duty: Black Ops III graphical glitches when loading Hex Tower.
 - Fixed video playback speed issues in METAL GEAR SOLID V: THE PHANTOM PAIN.
