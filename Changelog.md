@@ -15,7 +15,6 @@
 - **Added a temporary workaround for EA Launcher crashing. Steam Deck's on-screen keyboard may not pop up automatically while using it.**
 - **Fixed Madballs in Babo: Invasion claiming the game wasn't purchased.**
 - **Fixed PlanetSide 2 launcher.**
-- **Fixed Tales of Berseria screen tearing with Vsync enabled.** 
 - Fixed RAID: World War II not working in DirectX 11 mode.
 - Fixed various Wo Long: Fallen Dynasty issues around video playback.
 - Fixed audio controls and spatialization in VRChat with AVPro.
