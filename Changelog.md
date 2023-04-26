@@ -1,11 +1,22 @@
-## Available in Proton Experimental (as of 2023/04/20):
+## Available in Proton Experimental (as of 2023/04/26):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-1.
-- Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles,
+- Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, **Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN.**
+- **Fixed Proton 8.0 regressions:**
+  * **Baldur's Gate 3 no longer launches to a black screen in Vulkan mode.**
+  * **Divinity: Original Sin: Enhanced Edition and Divinity Original Sin II: Definitive Edition no longer crash on resolution change.**
+  * **Path of Exile no longer crashes.**
+  * **GTA V no longer freezes after each key press.**
+- **Fixed Proton Experimental regression causing Payday 2 to crash on start.**
+- **Improved Elden Ring compatibility compared to Proton 8.0-1. It can still be a bit finicky.**
+- **Fixed memory leak in Trackmania and Ubisoft Connect overlay.**
+- **Added a temporary workaround for EA Launcher crashing. Steam Deck's on-screen keyboard may not pop up automatically while using it.**
+- **Fixed Madballs in Babo: Invasion claiming the game wasn't purchased.**
+- **Fixed PlanetSide 2 launcher.**
+- Fixed RAID: World War II not working in DirectX 11 mode.
 - Fixed various Wo Long: Fallen Dynasty issues around video playback.
-- Fixed game launcher DC Universe Online.
 - Fixed audio controls and spatialization in VRChat with AVPro.
 - Fixed the key presses registering weirdly in Wild Hearts.
 - Fixed video playback in Nioh: Complete Edition.
