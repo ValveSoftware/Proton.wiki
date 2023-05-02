@@ -2,7 +2,7 @@
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
-- All changes from Proton 8.0-1.
+- All changes from Proton 8.0-2.
 - Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, **Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN.**
 - **Fixed Proton Experimental regression causing Payday 2 to crash on start.**
 - **Improved Elden Ring compatibility compared to Proton 8.0-1. It can still be a bit finicky.**
