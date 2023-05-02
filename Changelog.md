@@ -4,11 +4,6 @@
 
 - All changes from Proton 8.0-1.
 - Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, **Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN.**
-- **Fixed Proton 8.0 regressions:**
-  * **Baldur's Gate 3 no longer launches to a black screen in Vulkan mode.**
-  * **Divinity: Original Sin: Enhanced Edition and Divinity Original Sin II: Definitive Edition no longer crash on resolution change.**
-  * **Path of Exile no longer crashes.**
-  * **GTA V no longer freezes after each key press.**
 - **Fixed Proton Experimental regression causing Payday 2 to crash on start.**
 - **Improved Elden Ring compatibility compared to Proton 8.0-1. It can still be a bit finicky.**
 - **Fixed memory leak in Trackmania and Ubisoft Connect overlay.**
@@ -37,6 +32,14 @@
 
 **Note: Proton 8.0 requires a GPU that supports Vulkan 1.3.**
 
+###### 8.0-2:
+- Fixed Baldur's Gate 3 getting stuck on a black screen in Vulkan mode.
+- Fixed Divinity: Original Sin: Enhanced Edition and Divinity Original Sin II: Definitive Edition crashing on launch.
+- Fixed Path of Exile crashing.
+- Fixed memory leak in Trackmania and Ubisoft Connect overlay.
+- Improved Elden Ring compatibility compared to Proton 8.0-1. It can still be finicky.
+- Fixed Red Dead Redemption 2 and other games not starting after switching from Proton Experimental to stable.
+- Added a temporary workaround for EA Launcher crashing. Steam Deck's on-screen keyboard may not pop up automatically while using it.
 ###### 8.0-1:
 - Now playable:
   - Forspoken
