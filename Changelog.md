@@ -14,6 +14,7 @@
 - **Fixed multiple Unity titles flickering on the Steam Deck when switching display window options.**
 - **Fixed The Elder Scrolls Online wrongly claiming not enough space.**
 - **Updated supported SteamWorks SDK version to 1.57.**
+- **Fixed The Elder Scrolls Online launcher showing blank window.**
 - Fixed Proton Experimental regression causing Payday 2 to crash on start.
 - Improved Elden Ring compatibility compared to Proton 8.0-1. It can still be a bit finicky.
 - Fixed memory leak in Trackmania and Ubisoft Connect overlay.
