@@ -4,7 +4,7 @@
 
 - All changes from Proton 8.0-2.
 - **Now playable:** Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN, **Gunfire: Reborn.**
-- **Enabled nvapi for many more games: Chernobylite Enhanced Edition, Dead Space (Remake), Forspoken, Forza Hrozion 5, Hi-Fi Rush, Marvel's Avengers, Monster Hunter Rise, Need For Speed Unbount, Nioh 2, Propnight, Redfall, Returnal, Sackboy: A Big Adventure, SCP: 5K, Scum, The Last Of Us Part I, Watch Dogs Legion.**
+- **Enabled nvapi for many more games: Chernobylite Enhanced Edition, Dead Space (Remake), Forspoken, Forza Horizon 5, Hi-Fi Rush, Marvel's Avengers, Monster Hunter Rise, Need For Speed Unbound, Nioh 2, Propnight, Redfall, Returnal, Sackboy: A Big Adventure, SCP: 5K, Scum, The Last Of Us Part I, Watch Dogs Legion.**
 - **Fixed Tales of Berseria suffering from screen tearing with vsync turned on while in fullscreen / borderless.**
 - **Improved Final Fantasy XIII loading times.**
 - **Fixed EA launcher crashing and removed the previous workaround.**
