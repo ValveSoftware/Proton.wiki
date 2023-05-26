@@ -1,13 +1,24 @@
-## Available in Proton Experimental (as of 2023/05/17):
+## Available in Proton Experimental (as of 2023/05/26):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-2.
-- **Now playable:** Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN, Gunfire: Reborn, **Super Bomberman R**.
-- **Fixed The Elder Scrolls Online displaying an empty/flickering launcher window.**
-- **Improved video playback in Roboquest.**
-- **Fixed a regression that made Portal RTX not playable.**
-- **Fixed various memory leaks during video playback that were affecting the last Street Fighter 6 beta.**
+- Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN, Gunfire: Reborn, Super Bomberman R.
+- **Fixed Last Labyrinth displaying only a black screen on the Steam Deck.**
+- **Fixed Creativerse not being able to connect to a local game with a VPN connection active.**
+- **Fixed The Incredible Adventures of Van Helsing not rendering text in Polish correctly.**
+- **Fixed Proton Experimental regression that made Portal with RTX not launch.**
+- **Fixed a few Proton 8.0 regressions:**
+  - **BeamNG.drive no longer crashes when a steering wheel is connected.**
+  - **Cafe Stella no longer crashes with 2 elements on the flowchart.**
+  - **Marvel’s Spider-Man Remastered no longer ignores controller input.**
+  - **Indiana Jones and The Emperor no longer crashes on the splash screen.**
+- **Fixed game looking dark and improved performance with Nosferatu: The Wrath of Malachi.**
+- **Fixed DXVK HUD not showing the correct git revision used.**
+- Fixed The Elder Scrolls Online displaying an empty/flickering launcher window.
+- Improved video playback in Roboquest.
+- Fixed a regression that made Portal RTX not playable.
+- Fixed various memory leaks during video playback that were affecting the last Street Fighter 6 beta.
 - Enabled nvapi for many more games: Chernobylite Enhanced Edition, Dead Space (Remake), Forspoken, Forza Horizon 5, Hi-Fi Rush, Marvel's Avengers, Monster Hunter Rise, Need For Speed Unbound, Nioh 2, Propnight, Redfall, Returnal, Sackboy: A Big Adventure, SCP: 5K, Scum, The Last Of Us Part I, Watch Dogs Legion.
 - Fixed Tales of Berseria suffering from screen tearing with vsync turned on while in fullscreen / borderless.
 - Improved Final Fantasy XIII loading times.
@@ -28,7 +39,6 @@
 - Fixed RAID: World War II not working in DirectX 11 mode.
 - Fixed various Wo Long: Fallen Dynasty issues around video playback.
 - Fixed audio controls and spatialization in VRChat with AVPro.
-- Fixed the key presses registering weirdly in Wild Hearts.
 - Fixed video playback in Nioh: Complete Edition.
 - Fixed Pentiment not being playable on desktop.
 - Improved cutscene desync in Immortals Fenyx Rising.
