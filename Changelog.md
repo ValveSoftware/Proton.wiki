@@ -7,7 +7,6 @@
 - **Fixed Last Labyrinth displaying only a black screen on the Steam Deck.**
 - **Fixed Creativerse not being able to connect to a local game with a VPN connection active.**
 - **Fixed The Incredible Adventures of Van Helsing not rendering text in Polish correctly.**
-- **Fixed Proton Experimental regression that made Portal with RTX not launch.**
 - **Fixed a few Proton 8.0 regressions:**
   - **BeamNG.drive no longer crashes when a steering wheel is connected.**
   - **Cafe Stella no longer crashes with 2 elements on the flowchart.**
