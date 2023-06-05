@@ -1,19 +1,25 @@
-## Available in Proton Experimental (as of 2023/05/31):
+## Available in Proton Experimental (as of 2023/06/06):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-2.
-- Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN, Gunfire: Reborn, Super Bomberman R.
-- **Updated DXVK to fix a recent regression that hit Blazblue Centralfication and Kung-Fu Strike - The Warriors Rise and many other games.**
-- Fixed a recent experimental regression that caused DirectX 12 games to not work on Intel GPUs.
-- Fixed Last Labyrinth displaying only a black screen on the Steam Deck.
-- Fixed Creativerse not being able to connect to a local game with a VPN connection active.
-- Fixed The Incredible Adventures of Van Helsing not rendering text in Polish correctly.
-- Fixed a few Proton 8.0 regressions:
+- Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN, Gunfire: Reborn, Super Bomberman R, **The Lord of the Rings: Gollum.**
+- **Fixed flipped videos in Secret of Mana and other titles.**
+- **Fixed Call of Duty 2 hanging when loading maps.**
+- **Fixed Creativerse hanging while exiting from a local game.**
+- **Fixed Ubisoft Connect intermittently having an invisible window.**
+- **Fixed a few Proton 8.0 regressions:**
+  - **DJMAX RESPECT V is playable again.**
+  - **Halo: The Master Chief Collection menus no longer are broken.**
   - BeamNG.drive no longer crashes when a steering wheel is connected.
   - Cafe Stella no longer crashes with 2 elements on the flowchart.
   - Marvel’s Spider-Man Remastered no longer ignores controller input.
   - Indiana Jones and The Emperor no longer crashes on the splash screen.
+- Udated DXVK to fix a recent regression that hit Blazblue Centralfication and Kung-Fu Strike - The Warriors Rise and many other games.
+- Fixed a recent experimental regression that caused DirectX 12 games to not work on Intel GPUs.
+- Fixed Last Labyrinth displaying only a black screen on the Steam Deck.
+- Fixed Creativerse not being able to connect to a local game with a VPN connection active.
+- Fixed The Incredible Adventures of Van Helsing not rendering text in Polish correctly.
 - Fixed game looking dark and improved performance with Nosferatu: The Wrath of Malachi.
 - Fixed DXVK HUD not showing the correct git revision used.
 - Fixed The Elder Scrolls Online displaying an empty/flickering launcher window.
