@@ -15,7 +15,7 @@
   - Cafe Stella no longer crashes with 2 elements on the flowchart.
   - Marvel’s Spider-Man Remastered no longer ignores controller input.
   - Indiana Jones and The Emperor no longer crashes on the splash screen.
-- Udated DXVK to fix a recent regression that hit Blazblue Centralfication and Kung-Fu Strike - The Warriors Rise and many other games.
+- Updated DXVK to fix a recent regression that hit BlazBlue: Central Fication and Kung-Fu Strike - The Warriors Rise and many other games.
 - Fixed a recent experimental regression that caused DirectX 12 games to not work on Intel GPUs.
 - Fixed Last Labyrinth displaying only a black screen on the Steam Deck.
 - Fixed Creativerse not being able to connect to a local game with a VPN connection active.
