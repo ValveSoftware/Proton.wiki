@@ -1,28 +1,32 @@
-## Available in Proton Experimental (as of 2023/06/24):
+## Available in Proton Experimental (as of 2023/06/27):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-2.
-- Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN, Gunfire: Reborn, Super Bomberman R, The Lord of the Rings: Gollum, **21st Century Basketball, Oddworld: Stranger's Wrath HD.**
-- **Fixed an issue with EA Desktop sometimes not launching after an update.**
-- **Fixed scrollbar in Final Fantasy XIV Online launcher.**
-- **Fixed Grounded not being playable on desktop.**
-- **Fixed The Witcher 3 showing the task bar after Alt+Tab on xfce with certain resolutions.**
-- **Fixed Dwarf Fortress SDL2 beta crashing on launch.**
-- **Fixed periodic stuttering in Street Fighter 6 when playing without internet for a longer time.**
+- Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN, Gunfire: Reborn, Super Bomberman R, The Lord of the Rings: Gollum, 21st Century Basketball, Oddworld: Stranger's Wrath HD.
+- **Fixed a few Proton Experimental regressions:**
+  - **Keyboard input works again in Football Manager 2023.**
+  - **Street Fighter 6 no longer errors between online matches.**
+  - **Grounded can host online games again.**
+- Fixed an issue with EA Desktop sometimes not launching after an update.
+- Fixed scrollbar in Final Fantasy XIV Online launcher.
+- Fixed Grounded not being playable on desktop.
+- Fixed The Witcher 3 showing the task bar after Alt+Tab on xfce with certain resolutions.
+- Fixed Dwarf Fortress SDL2 beta crashing on launch.
+- Fixed periodic stuttering in Street Fighter 6 when playing without internet for a longer time.
 - Fixed flipped videos in Secret of Mana and other titles.
 - Fixed Call of Duty 2 hanging when loading maps.
 - Fixed Creativerse hanging while exiting from a local game.
 - Fixed Ubisoft Connect intermittently having an invisible window.
-- **Fixed a few Proton 8.0 regressions:**
-  - **Debug console in Scrap Mechanic is no longer broken.**
+- Fixed a few Proton 8.0 regressions:
+  - Debug console in Scrap Mechanic is no longer broken.
   - DJMAX RESPECT V is playable again.
   - Halo: The Master Chief Collection menus no longer are broken.
   - BeamNG.drive no longer crashes when a steering wheel is connected.
   - Cafe Stella no longer crashes with 2 elements on the flowchart.
   - Marvel’s Spider-Man Remastered no longer ignores controller input.
   - Indiana Jones and The Emperor no longer crashes on the splash screen.
-- **Enabled nvapi for many more games:** Chernobylite Enhanced Edition, Dead Space (Remake), Forspoken, Forza Horizon 5, Hi-Fi Rush, Marvel's Avengers, Monster Hunter Rise, Need For Speed Unbound, Nioh 2, Propnight, Redfall, Returnal, Sackboy: A Big Adventure, SCP: 5K, Scum, The Last Of Us Part I, Watch Dogs Legion, **Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide.**
+- Enabled nvapi for many more games:** Chernobylite Enhanced Edition, Dead Space (Remake), Forspoken, Forza Horizon 5, Hi-Fi Rush, Marvel's Avengers, Monster Hunter Rise, Need For Speed Unbound, Nioh 2, Propnight, Redfall, Returnal, Sackboy: A Big Adventure, SCP: 5K, Scum, The Last Of Us Part I, Watch Dogs Legion, Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide.
 - Updated DXVK to fix a recent regression that hit BlazBlue: Central Fication and Kung-Fu Strike - The Warriors Rise and many other games.
 - Fixed a recent experimental regression that caused DirectX 12 games to not work on Intel GPUs.
 - Fixed Last Labyrinth displaying only a black screen on the Steam Deck.
