@@ -15,7 +15,7 @@
  - Fixed Microsoft Flight Simulator crashing in accessibility settings.
 - Fixed a few Proton 8.0 regressions:
   - Logging in online in Gears 5 works again.
-  - **Doom Eternal no longer crashes with ray-tracing enabled on AMDVLK / Nvidia.**
+  - Doom Eternal no longer crashes with ray-tracing enabled on AMDVLK / Nvidia.
   - Debug console in Scrap Mechanic is no longer broken.
   - DJMAX RESPECT V is playable again.
   - Halo: The Master Chief Collection menus no longer are broken.
