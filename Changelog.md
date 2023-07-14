@@ -1,18 +1,20 @@
-## Available in Proton Experimental (as of 2023/07/07):
+## Available in Proton Experimental (as of 2023/07/14):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-2.
 - Now playable: Propnight, Combat Mission Battle for Normandy, Bloodrayne Terminal Cut 1/2, Breakout 13, Murasaki Tsurugi, PooShooter: Toilet Invaders, Purgo Box, Olympia Rising, Summoners War: Chronicles, Tom Clancy's Ghost Recon Breakpoint, Minecraft Legends, Company of Heroes: Battle of Crete, STRANGER OF PARADISE FINAL FANTASY ORIGIN, Gunfire: Reborn, Super Bomberman R, The Lord of the Rings: Gollum, 21st Century Basketball, Oddworld: Stranger's Wrath HD.
- - **Fixed game stutter in Lara Croft and the Temple of Osiris.**
- - **Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.**
- - **Fixed Escape from Monkey Island getting minimized on a mouse click.**
- - **Fixed Overwatch 2 stopping to register controller inputs after an online match has started.**
- - **Implemented English speech recognition for Phasmophobia.**
- - **Fixed Age of Empires II: Definitive Edition failing to launch after a recent game update.**
- - **Fixed Microsoft Flight Simulator crashing in accessibility settings.**
-- **Fixed a few Proton 8.0 regressions:**
-  - **Logging in online in Gears 5 works again.**
+ - **Fixed New World not starting after a recent game update.**
+ - **Fixed Aura: Fate of the Ages missing some audio cues.**
+ - Fixed game stutter in Lara Croft and the Temple of Osiris.
+ - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
+ - Fixed Escape from Monkey Island getting minimized on a mouse click.
+ - Fixed Overwatch 2 stopping to register controller inputs after an online match has started.
+ - Implemented English speech recognition for Phasmophobia.
+ - Fixed Age of Empires II: Definitive Edition failing to launch after a recent game update.
+ - Fixed Microsoft Flight Simulator crashing in accessibility settings.
+- Fixed a few Proton 8.0 regressions:
+  - Logging in online in Gears 5 works again.
   - **Doom Eternal no longer crashes with ray-tracing enabled on AMDVLK / Nvidia.**
   - Debug console in Scrap Mechanic is no longer broken.
   - DJMAX RESPECT V is playable again.
