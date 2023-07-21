@@ -1,10 +1,14 @@
-## Available in Proton Experimental (as of 2023/07/14):
+## Available in Proton Experimental (as of 2023/07/21):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
 - Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD.
-- **Fixed Aura: Fate of the Ages missing some audio cues.**
+- **Fixed Battle.net always trying to update itself.**
+- Fixed a few Proton 8.0 regressions:
+  - **Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).**
+  - Debug console in Scrap Mechanic is no longer broken.
+- Fixed Aura: Fate of the Ages missing some audio cues.
 - Fixed game stutter in Lara Croft and the Temple of Osiris.
 - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
 - Fixed Escape from Monkey Island getting minimized on a mouse click.
@@ -12,8 +16,6 @@
 - Implemented English speech recognition for Phasmophobia.
 - Fixed Age of Empires II: Definitive Edition failing to launch after a recent game update.
 - Fixed Microsoft Flight Simulator crashing in accessibility settings.
-- Fixed a few Proton 8.0 regressions:
-  - Debug console in Scrap Mechanic is no longer broken.
 - Fixed an issue with EA Desktop sometimes not launching after an update.
 - Fixed The Witcher 3 showing the task bar after Alt+Tab on xfce with certain resolutions.
 - Fixed Dwarf Fortress SDL2 beta crashing on launch.
