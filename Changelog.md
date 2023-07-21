@@ -3,7 +3,7 @@
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
-- Now playable: The Lord of the Rings: Gollum, 21st Century Basketball, Oddworld: Stranger's Wrath HD.
+- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD.
 - **Fixed Aura: Fate of the Ages missing some audio cues.**
 - Fixed game stutter in Lara Croft and the Temple of Osiris.
 - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
