@@ -9,7 +9,6 @@
   - **Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).**
   - Debug console in Scrap Mechanic is no longer broken.
 - Fixed Aura: Fate of the Ages missing some audio cues.
-- Fixed game stutter in Lara Croft and the Temple of Osiris.
 - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
 - Fixed Escape from Monkey Island getting minimized on a mouse click.
 - Fixed Overwatch 2 stopping to register controller inputs after an online match has started.
@@ -23,11 +22,7 @@
 - Fixed flipped videos in Secret of Mana and other titles.
 - Enabled nvapi for many more games: Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide.
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
-- Fixed Proton Experimental regression causing Payday 2 to crash on start.
-- Fixed memory leak in Trackmania and Ubisoft Connect overlay.
-- Fixed RAID: World War II not working in DirectX 11 mode.
 - Fixed audio controls and spatialization in VRChat with AVPro.
-- Fixed intermittent hangs with Prototype. 
 - Updated file distribution method to save disk space.
 - Updated dxvk to include the latest development work.
 - Updated vkd3d-proton to include the latest development work.
@@ -155,6 +150,7 @@
 * Improved fullscreen support for The Last Blade 2.
 * Fixed regression: Minecraft Dungeons was hanging when disconnecting from multiplayer game.
 * Fixed Story Mode not working in Dead or Alive 6.
+* Fixed intermittent hangs with Prototype.
 * Enabled nvapi for many games.
 * Updated wine to 8.0.
 * Updated dxvk to v2.1-4-gcaf31033.
