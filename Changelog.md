@@ -1,12 +1,17 @@
-## Available in Proton Experimental (as of 2023/07/21):
+## Available in Proton Experimental (as of 2023/07/27):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
-- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD.
-- **Fixed Battle.net always trying to update itself.**
+- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, **CHAOS CODE -NEW SIGN OF CATSTROPHE-.**
+- **Fixed Street Fighter 6 claiming that Proton players are always connected via wired interface.**
+- **Fixed Dark Souls II, Aura: Fate of the Ages and Train Simulator not working on certain setups using very long library paths.**
+- **Fixed recent experimental regression which made turning camera in Star Wars: The Old Republic on XWayland buggy.**
+- **Fixed Final Fantasy XIII having broken input after main window loses focus.**
+- **Enabled nvapi for many more games:** Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide, **Alone in the Dark, Desordre, Doge Simulator, Lord of the Rings: Gollum, Portal Prelude RTX, Ratchet & Clank: Rift Apart, Remnant 2, Sherlock, Holmes: The Awakened, Spider-Man: Miles Morales, Trepang2.**
+- Fixed Battle.net always trying to update itself.
 - Fixed a few Proton 8.0 regressions:
-  - **Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).**
+  - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
   - Debug console in Scrap Mechanic is no longer broken.
 - Fixed Aura: Fate of the Ages missing some audio cues.
 - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
@@ -20,7 +25,6 @@
 - Fixed Dwarf Fortress SDL2 beta crashing on launch.
 - Fixed periodic stuttering in Street Fighter 6 when playing without internet for a longer time.
 - Fixed flipped videos in Secret of Mana and other titles.
-- Enabled nvapi for many more games: Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide.
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
 - Fixed audio controls and spatialization in VRChat with AVPro.
 - Updated file distribution method to save disk space.
