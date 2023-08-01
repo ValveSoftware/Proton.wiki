@@ -1,14 +1,15 @@
-## Available in Proton Experimental (as of 2023/07/27):
+## Available in Proton Experimental (as of 2023/08/01):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
-- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, **CHAOS CODE -NEW SIGN OF CATSTROPHE-.**
-- **Fixed Street Fighter 6 claiming that Proton players are always connected via wired interface.**
-- **Fixed Dark Souls II, Aura: Fate of the Ages and Train Simulator not working on certain setups using very long library paths.**
-- **Fixed recent experimental regression which made turning camera in Star Wars: The Old Republic on XWayland buggy.**
-- **Fixed Final Fantasy XIII having broken input after main window loses focus.**
-- **Enabled nvapi for many more games:** Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide, **Alone in the Dark, Desordre, Doge Simulator, Lord of the Rings: Gollum, Portal Prelude RTX, Ratchet & Clank: Rift Apart, Remnant 2, Sherlock, Holmes: The Awakened, Spider-Man: Miles Morales, Trepang2.**
+- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-.
+- **Fixed Ubisoft Connect not working after its recent update.**
+- Fixed Street Fighter 6 claiming that Proton players are always connected via wired interface.
+- Fixed Dark Souls II, Aura: Fate of the Ages and Train Simulator not working on certain setups using very long library paths.
+- Fixed recent experimental regression which made turning camera in Star Wars: The Old Republic on XWayland buggy.
+- Fixed Final Fantasy XIII having broken input after main window loses focus.
+- Enabled nvapi for many more games: Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide, Alone in the Dark, Desordre, Doge Simulator, Lord of the Rings: Gollum, Portal Prelude RTX, Ratchet & Clank: Rift Apart, Remnant 2, Sherlock, Holmes: The Awakened, Spider-Man: Miles Morales, Trepang2.
 - Fixed Battle.net always trying to update itself.
 - Fixed a few Proton 8.0 regressions:
   - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
