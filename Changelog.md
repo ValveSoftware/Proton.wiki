@@ -1,20 +1,21 @@
-## Available in Proton Experimental (as of 2023/08/09):
+## Available in Proton Experimental (as of 2023/08/10):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
-- **Now playable:** The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, **Arthurian Legends.**
-- **Fixed Garry's Mod not working on certain systems with very long Steam Library paths.**
-- **Fixed Baldur's Gate 3 launcher sometimes displaying dxdiag error dialog.**
-- **Fixed Locoland not allowing to select resolution on Steam Deck in desktop mode.**
-- **Fixed Age of Empires IV crashing when locale is set to Traditional/Simplified Chinese.**
-- **Fixed a race condition that caused controller hotplug not work in some rare cases.**
-- **Fixed some Unreal Engine 4 games (e.g. Stray, System Shock (2023), Dead By Daylight and Warhammer 40,000: Boltgun) crashing with Intel GPUs.**
-- **Fixed Age of Wonders 4's Paradox Launcher not working on Nvidia GPUs.**
-- **Fixed Ashes of the Singularity: Escalation DirectX 12 mode not working.**
-- **Improved video playback in Sea of Thieves and Romancelvania.**
-- **Fixed a few Proton 8.0 regressions:**
-  - **Have a Nice Death no longer crashes on launch.**
+- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends.
+- **Fixed Street Fighter 6 causing GPU hangs.**
+- Fixed Garry's Mod not working on certain systems with very long Steam Library paths.
+- Fixed Baldur's Gate 3 launcher sometimes displaying dxdiag error dialog.
+- Fixed Locoland not allowing to select resolution on Steam Deck in desktop mode.
+- Fixed Age of Empires IV crashing when locale is set to Traditional/Simplified Chinese.
+- Fixed a race condition that caused controller hotplug not work in some rare cases.
+- Fixed some Unreal Engine 4 games (e.g. Stray, System Shock (2023), Dead By Daylight and Warhammer 40,000: Boltgun) crashing with Intel GPUs.
+- Fixed Age of Wonders 4's Paradox Launcher not working on Nvidia GPUs.
+- Fixed Ashes of the Singularity: Escalation DirectX 12 mode not working.
+- Improved video playback in Sea of Thieves and Romancelvania.
+- Fixed a few Proton 8.0 regressions:
+  - Have a Nice Death no longer crashes on launch.
   - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
   - Debug console in Scrap Mechanic is no longer broken.
 - Fixed Ubisoft Connect not working after its recent update.
