@@ -4,6 +4,7 @@
 
 - All changes from Proton 8.0-3.
 - Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends.
+- **Disabled dxvk-nvapi for Rachet & Clank: Rift Apart to stop it from crashing on launch after a recent game update.**
 - **Fixed Street Fighter 6 causing GPU hangs.**
 - Fixed Garry's Mod not working on certain systems with very long Steam Library paths.
 - Fixed Baldur's Gate 3 launcher sometimes displaying dxdiag error dialog.
@@ -23,7 +24,7 @@
 - Fixed Dark Souls II, Aura: Fate of the Ages and Train Simulator not working on certain setups using very long library paths.
 - Fixed recent experimental regression which made turning camera in Star Wars: The Old Republic on XWayland buggy.
 - Fixed Final Fantasy XIII having broken input after main window loses focus.
-- Enabled nvapi for many more games: Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide, Alone in the Dark, Desordre, Doge Simulator, Lord of the Rings: Gollum, Portal Prelude RTX, Ratchet & Clank: Rift Apart, Remnant 2, Sherlock, Holmes: The Awakened, Spider-Man: Miles Morales, Trepang2.
+- Enabled nvapi for many more games: Atomic Heart, Baldur's Gate 3, Demonologist, Icarus, Layers of Fear, Severed Steel, Showgunners, Strayed Lights, Voidtrain, Warhammer 40,000: Darktide, Alone in the Dark, Desordre, Doge Simulator, Lord of the Rings: Gollum, Portal Prelude RTX, Remnant 2, Sherlock, Holmes: The Awakened, Spider-Man: Miles Morales, Trepang2.
 - Fixed Battle.net always trying to update itself.
 - Fixed Aura: Fate of the Ages missing some audio cues.
 - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
