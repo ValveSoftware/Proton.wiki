@@ -1,11 +1,18 @@
-## Available in Proton Experimental (as of 2023/08/10):
+## Available in Proton Experimental (as of 2023/08/18):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
 - Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends.
-- **Disabled dxvk-nvapi for Rachet & Clank: Rift Apart to stop it from crashing on launch after a recent game update.**
-- **Fixed Street Fighter 6 causing GPU hangs.**
+- **Re-enabled NVAPI for Rachet & Clank: Rift Apart after a recent game bugfix.**
+- **Fixed games crashing when dragging files / images over a game window.**
+- **Fixed Proton Experimental regression: WHITE ALBUM: Memories like Falling Snow and Forza Horizon 4 are playable again.**
+- **Fixed a few Proton 8.0 regressions:**
+  - **Makai Kingdom: Reclaimed and Rebound is playable again.**
+  - Have a Nice Death no longer crashes on launch.
+  - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
+  - Debug console in Scrap Mechanic is no longer broken.
+- Fixed Street Fighter 6 causing GPU hangs.
 - Fixed Garry's Mod not working on certain systems with very long Steam Library paths.
 - Fixed Baldur's Gate 3 launcher sometimes displaying dxdiag error dialog.
 - Fixed Locoland not allowing to select resolution on Steam Deck in desktop mode.
@@ -15,10 +22,6 @@
 - Fixed Age of Wonders 4's Paradox Launcher not working on Nvidia GPUs.
 - Fixed Ashes of the Singularity: Escalation DirectX 12 mode not working.
 - Improved video playback in Sea of Thieves and Romancelvania.
-- Fixed a few Proton 8.0 regressions:
-  - Have a Nice Death no longer crashes on launch.
-  - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
-  - Debug console in Scrap Mechanic is no longer broken.
 - Fixed Ubisoft Connect not working after its recent update.
 - Fixed Street Fighter 6 claiming that Proton players are always connected via wired interface.
 - Fixed Dark Souls II, Aura: Fate of the Ages and Train Simulator not working on certain setups using very long library paths.
