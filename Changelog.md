@@ -1,14 +1,20 @@
-## Available in Proton Experimental (as of 2023/08/18):
+## Available in Proton Experimental (as of 2023/08/23):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
 - Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends.
-- **Re-enabled NVAPI for Rachet & Clank: Rift Apart after a recent game bugfix.**
-- **Fixed games crashing when dragging files / images over a game window.**
-- **Fixed Proton Experimental regression: WHITE ALBUM: Memories like Falling Snow and Forza Horizon 4 are playable again.**
-- **Fixed a few Proton 8.0 regressions:**
-  - **Makai Kingdom: Reclaimed and Rebound is playable again.**
+- **Fixed Rainbow Six Extraction not working on the Steam Deck.**
+- **Fixed EA Desktop having a blank log-in window after its recent update.**
+- **Improved cutscene FPS in Immortals of Aveum.**
+- **Fixed Judgement causing GPU driver crashes at certain locations.**
+- **Fixed Meet Your Maker and possibly other Unreal Engine 5.1 games crashing displaying a winevulkan assertion.**
+- **Fixed Remnant 2 causing random GPU hangs.**
+- Re-enabled NVAPI for Rachet & Clank: Rift Apart after a recent game bugfix.
+- Fixed games crashing when dragging files / images over a game window.
+- Fixed Proton Experimental regression: WHITE ALBUM: Memories like Falling Snow and Forza Horizon 4 are playable again.
+- Fixed a few Proton 8.0 regressions:
+  - Makai Kingdom: Reclaimed and Rebound is playable again.
   - Have a Nice Death no longer crashes on launch.
   - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
   - Debug console in Scrap Mechanic is no longer broken.
