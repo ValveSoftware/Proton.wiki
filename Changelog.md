@@ -10,7 +10,7 @@
 - **Fixed Judgment causing GPU driver crashes at certain locations.**
 - **Fixed Meet Your Maker and possibly other Unreal Engine 5.1 games crashing displaying a winevulkan assertion.**
 - **Fixed Remnant 2 causing random GPU hangs.**
-- Re-enabled NVAPI for Rachet & Clank: Rift Apart after a recent game bugfix.
+- Re-enabled NVAPI for Ratchet & Clank: Rift Apart after a recent game bugfix.
 - Fixed games crashing when dragging files / images over a game window.
 - Fixed Proton Experimental regression: WHITE ALBUM: Memories like Falling Snow and Forza Horizon 4 are playable again.
 - Fixed a few Proton 8.0 regressions:
