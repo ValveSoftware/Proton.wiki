@@ -1,10 +1,20 @@
-## Available in Proton Experimental (as of 2023/08/31):
+## Available in Proton Experimental (as of 2023/09/07):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
-- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends, **STAR WARS Knights of the Old Republic II, Songs for a Hero - Definitive Edition**.
-- **Fixed Ship of Fools crashing when another player joins online session.**
+- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends, STAR WARS Knights of the Old Republic II, Songs for a Hero - Definitive Edition, **EverQuest 2, Soulworker, Welcome to Princeland.**
+- **Fixed not being able to interact with minimum requirements prompt in Metro Exodus Enhanced Edition.**
+- **Fixed videos in Empyrion - Galactic Survival and Sword Art Online: Integral Factor not working on certain setups.**
+- **Improved video playback in THE KING OF FIGHTERS XV.**
+- **Fixed a few Proton 8.0 regressions:**
+  - **Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.**
+  - **Echo (751320) works again on Steam Deck.**
+  - Makai Kingdom: Reclaimed and Rebound is playable again.
+  - Have a Nice Death no longer crashes on launch.
+  - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
+  - Debug console in Scrap Mechanic is no longer broken.
+- Fixed Ship of Fools crashing when another player joins online session.
 - Fixed Rainbow Six Extraction not working on the Steam Deck.
 - Fixed EA Desktop having a blank log-in window after its recent update.
 - Improved cutscene FPS in Immortals of Aveum.
@@ -14,11 +24,6 @@
 - Re-enabled NVAPI for Ratchet & Clank: Rift Apart after a recent game bugfix.
 - Fixed games crashing when dragging files / images over a game window.
 - Fixed Proton Experimental regression: WHITE ALBUM: Memories like Falling Snow and Forza Horizon 4 are playable again.
-- Fixed a few Proton 8.0 regressions:
-  - Makai Kingdom: Reclaimed and Rebound is playable again.
-  - Have a Nice Death no longer crashes on launch.
-  - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
-  - Debug console in Scrap Mechanic is no longer broken.
 - Fixed Street Fighter 6 causing GPU hangs.
 - Fixed Garry's Mod not working on certain systems with very long Steam Library paths.
 - Fixed Baldur's Gate 3 launcher sometimes displaying dxdiag error dialog.
