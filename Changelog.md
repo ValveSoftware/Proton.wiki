@@ -4,7 +4,7 @@
 
 - All changes from Proton 8.0-3.
 - Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends, STAR WARS Knights of the Old Republic II, Songs for a Hero - Definitive Edition, EverQuest 2, Soulworker, Welcome to Princeland, **Red Tie Runner**.
-- **Fixed crash in Remnant: From The Ashes and Deep Rock Galaxy and possibly other games with too many audio devices connected.**
+- **Fixed crash in Remnant: From The Ashes and Deep Rock Galactic and possibly other games with too many audio devices connected.**
 - **Fixed Hogwarts Legacy crashing on Intel GPUs.**
 - **Fixed Starfield not saving photos in photo mode.**
 - **Fixed Resident Evil 2 crashing for some users during gameplay.**
