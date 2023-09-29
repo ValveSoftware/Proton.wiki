@@ -1,15 +1,29 @@
-## Available in Proton Experimental (as of 2023/09/07):
+## Available in Proton Experimental (as of 2023/09/29):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-3.
-- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends, STAR WARS Knights of the Old Republic II, Songs for a Hero - Definitive Edition, **EverQuest 2, Soulworker, Welcome to Princeland.**
-- **Fixed not being able to interact with minimum requirements prompt in Metro Exodus Enhanced Edition.**
-- **Fixed videos in Empyrion - Galactic Survival and Sword Art Online: Integral Factor not working on certain setups.**
-- **Improved video playback in THE KING OF FIGHTERS XV.**
-- **Fixed a few Proton 8.0 regressions:**
-  - **Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.**
-  - **Echo (751320) works again on Steam Deck.**
+- Now playable: The Lord of the Rings: Gollum, Oddworld: Stranger's Wrath HD, CHAOS CODE -NEW SIGN OF CATSTROPHE-, Arthurian Legends, STAR WARS Knights of the Old Republic II, Songs for a Hero - Definitive Edition, EverQuest 2, Soulworker, Welcome to Princeland, **Red Tie Runner**.
+- **Fixed crash in Remnant: From The Ashes and Deep Rock Galaxy and possibly other games with too many audio devices connected.**
+- **Fixed Hogwarts Legacy crashing on Intel GPUs.**
+- **Fixed Starfield not saving photos in photo mode.**
+- **Fixed Resident Evil 2 crashing for some users during gameplay.**
+- **Fixed Crysis 3 being unable to launch properly due to failed authorization.**
+- **Fixed Crysis 3 Administrative Approval EA App Window being corrupted on Nvidia.**
+- **Fixed Crysis 2 Remastered showing only black screen for some users.**
+- **Fixed video playback in Out of Ore and Wayfinder.**
+- **Fixed Steam Workshop interface randomly not working in Trivia Tricks.**
+- **Fixed a memory leak when playing videos in VRchat using AVPro.**
+- **Fixed recent Proton Experimental regressions:**
+  - **Crysis 2 Remastered and Crysis 3 Remastered no longer hangs when going in game when raytracing is enabled.**
+  - **Mouse now works correctly in the main menu in Death Loop.**
+  - **MechWarrior Online camera no longer behaves weirdly in communication menu on KDE Wayland.**
+- Fixed not being able to interact with minimum requirements prompt in Metro Exodus Enhanced Edition.
+- Fixed videos in Empyrion - Galactic Survival and Sword Art Online: Integral Factor not working on certain setups.**
+- Improved video playback in THE KING OF FIGHTERS XV.**
+- Fixed a few Proton 8.0 regressions:
+  - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
+  - Echo (751320) works again on Steam Deck.**
   - Makai Kingdom: Reclaimed and Rebound is playable again.
   - Have a Nice Death no longer crashes on launch.
   - Using re4_tweaks no longer breaks mouse support in Resident Evil 4 (2005).
@@ -58,6 +72,7 @@
 - Updated file distribution method to save disk space.
 - Updated dxvk to include the latest development work.
 - Updated vkd3d-proton to include the latest development work.
+- **Implement SteamWorks SDK 1.58 support.**
 
 ## Available in Proton 8.0:
 
