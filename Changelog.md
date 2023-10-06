@@ -22,7 +22,6 @@
 - Fixed a few Proton 8.0 regressions:
   - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
 - Improved cutscene FPS in Immortals of Aveum.
-- Fixed Judgment causing GPU driver crashes at certain locations.
 - Fixed Meet Your Maker and possibly other Unreal Engine 5.1 games crashing displaying a winevulkan assertion.
 - Improved video playback in Sea of Thieves and Romancelvania.
 - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
