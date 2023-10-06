@@ -33,7 +33,6 @@
 - Fixed audio controls and spatialization in VRChat with AVPro.
 - Updated file distribution method to save disk space.
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
-- **Implement SteamWorks SDK 1.58 support.**
 
 ## Available in Proton 8.0:
 
