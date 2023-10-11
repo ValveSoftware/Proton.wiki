@@ -16,15 +16,15 @@
 - Fixed Starfield not saving photos in photo mode.
 - Fixed Resident Evil 2 crashing for some users during gameplay.
 - Fixed Crysis 3 being unable to launch properly due to failed authorization.
-- **Fixed Crysis 3 Administrative Approval EA App Window being corrupted on Nvidia.**
-- **Fixed Crysis 2 Remastered showing only black screen for some users.**
-- **Fixed video playback in Out of Ore and Wayfinder.**
-- **Fixed Steam Workshop interface randomly not working in Trivia Tricks.**
-- **Fixed a memory leak when playing videos in VRchat using AVPro.**
-- **Fixed recent Proton Experimental regressions:**
-  - **Crysis 2 Remastered and Crysis 3 Remastered no longer hangs when going in game when raytracing is enabled.**
-  - **Mouse now works correctly in the main menu in Death Loop.**
-  - **MechWarrior Online camera no longer behaves weirdly in communication menu on KDE Wayland.**
+- Fixed Crysis 3 Administrative Approval EA App Window being corrupted on Nvidia.
+- Fixed Crysis 2 Remastered showing only black screen for some users.
+- Fixed video playback in Out of Ore and Wayfinder.
+- Fixed Steam Workshop interface randomly not working in Trivia Tricks.
+- Fixed a memory leak when playing videos in VRchat using AVPro.
+- Fixed recent Proton Experimental regressions:
+  - Crysis 2 Remastered and Crysis 3 Remastered no longer hangs when going in game when raytracing is enabled.
+  - Mouse now works correctly in the main menu in Death Loop.
+  - MechWarrior Online camera no longer behaves weirdly in communication menu on KDE Wayland.
 - Improved video playback in THE KING OF FIGHTERS XV.
 - Fixed a few Proton 8.0 regressions:
   - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
