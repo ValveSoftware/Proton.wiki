@@ -3,7 +3,7 @@
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-4.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, **Evil Heroes**.
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, **Grotesque Tactics: Evil Heroes**.
 - **Fixed multiplayer in NASCAR Heat 5.**
 - **Fixed issues with connecting to online services in Tony Hawk's Pro Skater 1 + 2 (previously fixed in Proton Hotfix).**
 - **Fixed Resident Evil 4 Separate Ways crashing on AMD GPUs (previously fixed in Proton Hotfix).**
