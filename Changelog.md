@@ -1,16 +1,22 @@
-## Available in Proton Experimental (as of 2023/10/11):
+## Available in Proton Experimental (as of 2023/10/20):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-4.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, **Grotesque Tactics: Evil Heroes**.
-- **Fixed multiplayer in NASCAR Heat 5.**
-- **Fixed issues with connecting to online services in Tony Hawk's Pro Skater 1 + 2 (previously fixed in Proton Hotfix).**
-- **Fixed Resident Evil 4 Separate Ways crashing on AMD GPUs (previously fixed in Proton Hotfix).**
-- **Fixed Elite Dangerous crashing when opening external links.**
-- **Fixed audio issues when playing intro video in Airborne Kingdom.**
-- **Fixed Halo Infinite crashes on SteamOS Beta / Main.**
-- **Fixed wrong scaling in MareQuest: An Interactive Tail and Naruto Shippuden Ultimate Ninja Storm 4 on Steam Deck when set to fullscreen.**
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, **Burnout Paradise Remastered**.
+- **Fixed Mighty Switch Force! Collection crashing when no controllers are plugged in.**
+- **Fixed Forza Horizon 5 not working after a recent game update.**
+- **Support Virpil Constellation ALPHA-R and VKB Gladiator NXT EVO controllers when hidraw is accessible.**
+- **Fixed Cyberpunk 2077 crashing with DualSense plugged in after a recent game update.**
+- **Fixed fonts not rendering in the main menu of Aveyond 4: Shadow of the Mist.**
+- **Fixed Old School Runescape and other games on systems with 128+ virtual cores.**
+- Fixed multiplayer in NASCAR Heat 5.
+- Fixed issues with connecting to online services in Tony Hawk's Pro Skater 1 + 2 (previously fixed in Proton Hotfix).
+- Fixed Resident Evil 4 Separate Ways crashing on AMD GPUs (previously fixed in Proton Hotfix).
+- Fixed Elite Dangerous crashing when opening external links.
+- Fixed audio issues when playing intro video in Airborne Kingdom.
+- Fixed Halo Infinite crashes on SteamOS Beta / Main.
+- Fixed wrong scaling in MareQuest: An Interactive Tail and Naruto Shippuden Ultimate Ninja Storm 4 on Steam Deck when set to fullscreen.**
 - Fixed crash in Remnant: From The Ashes and Deep Rock Galactic and possibly other games with too many audio devices connected.
 - Fixed Hogwarts Legacy crashing on Intel GPUs.
 - Fixed Starfield not saving photos in photo mode.
@@ -25,9 +31,13 @@
   - Crysis 2 Remastered and Crysis 3 Remastered no longer hangs when going in game when raytracing is enabled.
   - Mouse now works correctly in the main menu in Death Loop.
   - MechWarrior Online camera no longer behaves weirdly in communication menu on KDE Wayland.
+  - **Second cursor is no longer showing in Deus EX: GOTY.**
+  - **Cursor is now more reliably released when focusing out of game.**
+  - **World of Warships is playable again.**
 - Improved video playback in THE KING OF FIGHTERS XV.
 - Fixed a few Proton 8.0 regressions:
   - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
+  - **Fix Witcher 3 and other games crashing when monitor is turned off and on again.**
 - Improved cutscene FPS in Immortals of Aveum.
 - Improved video playback in Sea of Thieves and Romancelvania.
 - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
