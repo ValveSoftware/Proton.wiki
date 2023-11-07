@@ -10,7 +10,7 @@
 - **Fixed The Binding of Isaac: Rebirth crashes that mostly happened when using bombs later in a run.**
 - **Fixed Aveyond 4: Shadow of the Mist crashing when clicking on Startegy Guide button.**
 - **Fixed METAL GEAR SOLID 3: Snake Eater - Master Collection Version crashing before the opening cutscene. There's still audio missing.**
-- **Fixed multiple memory lesak when playing videos in VRchat using AVPro.**
+- **Fixed multiple memory leaks when playing videos in VRchat using AVPro.**
 - **Fixed Proton 8.0-4 regression that was causing Midnight Club II to crash.**
 - Fixed Mighty Switch Force! Collection crashing when no controllers are plugged in.
 - Fixed Forza Horizon 5 not working after a recent game update.
