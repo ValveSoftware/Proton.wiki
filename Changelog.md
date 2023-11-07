@@ -12,6 +12,7 @@
 - **Fixed METAL GEAR SOLID 3: Snake Eater - Master Collection Version crashing before the opening cutscene. There's still audio missing.**
 - **Fixed multiple memory leaks when playing videos in VRchat using AVPro.**
 - **Fixed Proton 8.0-4 regression that was causing Midnight Club II to crash.**
+- **Fixed Ratchet&Clank: Rift Apart raytracing settings not being exposed on desktops with AMD GPUs.**
 - Fixed Mighty Switch Force! Collection crashing when no controllers are plugged in.
 - Fixed Forza Horizon 5 not working after a recent game update.
 - Support Virpil Constellation ALPHA-R and VKB Gladiator NXT EVO controllers when hidraw is accessible.
