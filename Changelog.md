@@ -8,7 +8,7 @@
 - **Fixed Final Fantasy X/X-2 HD Remaster crashing after Steam Cloud save updates sets resolution to Non-Deck-Native.**
 - **Fixed Final Fantasy X/X-2 HD Remaster crashing during combat.**
 - **Fixed The Binding of Isaac: Rebirth crashes that mostly happened when using bombs later in a run.**
-- **Fixed Aveyond 4: Shadow of the Mist crashing when clicking on Startegy Guide button.**
+- **Fixed Aveyond 4: Shadow of the Mist crashing when clicking on Strategy Guide button.**
 - **Fixed METAL GEAR SOLID 3: Snake Eater - Master Collection Version crashing before the opening cutscene. There's still audio missing.**
 - **Fixed multiple memory leaks when playing videos in VRchat using AVPro.**
 - **Fixed Proton 8.0-4 regression that was causing Midnight Club II to crash.**
