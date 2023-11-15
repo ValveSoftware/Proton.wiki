@@ -1,18 +1,25 @@
-## Available in Proton Experimental (as of 2023/11/07):
+## Available in Proton Experimental (as of 2023/11/15):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-4.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, **Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition**.
-- **Fixed audio in in Final Fantasy VIII.**
-- **Fixed Final Fantasy X/X-2 HD Remaster crashing after Steam Cloud save updates sets resolution to Non-Deck-Native.**
-- **Fixed Final Fantasy X/X-2 HD Remaster crashing during combat.**
-- **Fixed The Binding of Isaac: Rebirth crashes that mostly happened when using bombs later in a run.**
-- **Fixed Aveyond 4: Shadow of the Mist crashing when clicking on Strategy Guide button.**
-- **Fixed METAL GEAR SOLID 3: Snake Eater - Master Collection Version crashing before the opening cutscene. There's still audio missing.**
-- **Fixed multiple memory leaks when playing videos in VRchat using AVPro.**
-- **Fixed Proton 8.0-4 regression that was causing Midnight Club II to crash.**
-- **Fixed Ratchet&Clank: Rift Apart raytracing settings not being exposed on desktops with AMD GPUs.**
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition, **Assassin's Creed Mirage, Tenioha! feat. Mami, Killsquad.**
+- **Fixed swapped start / select buttons on controllers in Starfield and other games using Windows.Gaming.Input.**
+- **Fixed triple monitor handling in Project Cars 3 and  Project Cars 2.**
+- **Fixed load / save dialogs not working in Idle Spiral on Steam Deck.**
+- Fixed a few Proton 8.0 regressions:
+  - **Games should be able to switch monitors in fullscreen mode on Cinnamon DE again.**
+  - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
+  - Fix Witcher 3 and other games crashing when monitor is turned off and on again.
+- Fixed audio in in Final Fantasy VIII.
+- Fixed Final Fantasy X/X-2 HD Remaster crashing after Steam Cloud save updates sets resolution to Non-Deck-Native.
+- Fixed Final Fantasy X/X-2 HD Remaster crashing during combat.
+- Fixed The Binding of Isaac: Rebirth crashes that mostly happened when using bombs later in a run.
+- Fixed Aveyond 4: Shadow of the Mist crashing when clicking on Strategy Guide button.
+- Fixed METAL GEAR SOLID 3: Snake Eater - Master Collection Version crashing before the opening cutscene. There's still audio missing.
+- Fixed multiple memory leaks when playing videos in VRchat using AVPro.
+- Fixed Proton 8.0-4 regression that was causing Midnight Club II to crash.
+- Fixed Ratchet&Clank: Rift Apart raytracing settings not being exposed on desktops with AMD GPUs.
 - Fixed Mighty Switch Force! Collection crashing when no controllers are plugged in.
 - Fixed Forza Horizon 5 not working after a recent game update.
 - Support Virpil Constellation ALPHA-R and VKB Gladiator NXT EVO controllers when hidraw is accessible.
@@ -43,9 +50,6 @@
   - Cursor is now more reliably released when focusing out of game.
   - World of Warships is playable again.
 - Improved video playback in THE KING OF FIGHTERS XV.
-- Fixed a few Proton 8.0 regressions:
-  - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
-  - Fix Witcher 3 and other games crashing when monitor is turned off and on again.
 - Improved cutscene FPS in Immortals of Aveum.
 - Improved video playback in Sea of Thieves and Romancelvania.
 - Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
