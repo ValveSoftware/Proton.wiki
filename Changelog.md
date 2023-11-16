@@ -3,7 +3,7 @@
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-4.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition, **Assassin's Creed Mirage, Tenioha! feat. Mami, Killsquad.**
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition, **Assassin's Creed Mirage, Killsquad.**
 - **Fixed swapped start / select buttons on controllers in Starfield and other games using Windows.Gaming.Input.**
 - **Fixed triple monitor handling in Project Cars 3 and  Project Cars 2.**
 - **Fixed load / save dialogs not working in Idle Spiral on Steam Deck.**
