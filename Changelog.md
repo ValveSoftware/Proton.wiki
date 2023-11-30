@@ -1,14 +1,19 @@
-## Available in Proton Experimental (as of 2023/11/15):
+## Available in Proton Experimental (as of 2023/11/30):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-4.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition, **Assassin's Creed Mirage, Killsquad.**
-- **Fixed swapped start / select buttons on controllers in Starfield and other games using Windows.Gaming.Input.**
-- **Fixed triple monitor handling in Project Cars 3 and  Project Cars 2.**
-- **Fixed load / save dialogs not working in Idle Spiral on Steam Deck.**
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition, Assassin's Creed Mirage, Killsquad, **Nonagram Nights.**
+- **Previously in Proton Hotfix: Fixed Baldur's Gate 3 not starting after a recent game update.**
+- **Applied Immortals of Aveum framerate fixes to the recently released demo of the game.**
+- **Fixed font rendering in save / load dialog in Idle Spiral.**
+- **Fixed periodic frame rate drops in Nickelodeon All-Star Brawl 2.**
+- Fixed swapped start / select buttons on controllers in Starfield and other games using Windows.Gaming.Input.
+- Fixed triple monitor handling in Project Cars 3 and  Project Cars 2.
+- Fixed load / save dialogs not working in Idle Spiral on Steam Deck.
 - Fixed a few Proton 8.0 regressions:
-  - **Games should be able to switch monitors in fullscreen mode on Cinnamon DE again.**
+  - **Improved load times in LIGHTNING RETURNS: FINAL FANTASY XIII.**
+  - Games should be able to switch monitors in fullscreen mode on Cinnamon DE again.
   - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
   - Fix Witcher 3 and other games crashing when monitor is turned off and on again.
 - Fixed audio in in Final Fantasy VIII.
@@ -43,6 +48,7 @@
 - Fixed video playback in Out of Ore and Wayfinder.
 - Fixed Steam Workshop interface randomly not working in Trivia Tricks.
 - Fixed recent Proton Experimental regressions:
+  - **I Expect You To Die 2 renders correctly in right eye.**
   - Crysis 2 Remastered and Crysis 3 Remastered no longer hangs when going in game when raytracing is enabled.
   - Mouse now works correctly in the main menu in Death Loop.
   - MechWarrior Online camera no longer behaves weirdly in communication menu on KDE Wayland.
@@ -58,6 +64,8 @@
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
 - Fixed audio controls and spatialization in VRChat with AVPro.
 - Updated file distribution method to save disk space.
+- Enabled nvapi for the following titles:
+  - **Satisfactory**
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
 
 ## Available in Proton 8.0:
