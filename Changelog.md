@@ -8,7 +8,7 @@
 - **Added hack to allow Steam Overlay to function with EAC EOS games.**
 - **Improved video playback in BIOMUTANT.**
 - Fixed multiplayer in DiRT Rally.
-- Made HDR options available in Mass Effect Legendary Edition, Injustice 2, **Tony Hawk's Pro Skater 1 + 2, and Devil May Cry 5** on capable hardware including Steam Deck OLED.
+- Made HDR options available on compatible hardware (including Steam Deck OLED) in the following games: Resident Evil 2, Resident Evil 3, Resident Evil 7 Biohazard, Resident Evil Village, Hogwarts Legacy, Mass Effect Legendary Edition, Injustice 2, Alan Wake 2, **Devil May Cry 5, Tony Hawk's Pro Skater 1 + 2.**
 - Fixed experimental regression causing Melty Blood: Type Lumina multiplayer to crash.
 - Fixed VRAM reporting and outdated graphics driver message in The Last Of Us Part I.
 - Fixed VR compatibility with L.A. Noire: The VR Case Files and GTA V R.E.A.L. mod.
