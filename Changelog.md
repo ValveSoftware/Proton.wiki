@@ -68,7 +68,7 @@
   - Cursor is now more reliably released when focusing out of game.
   - World of Warships is playable again.
   - **Fixed crash with Space Engineers multiplayer/server options.**
-  - **Fixed intermittent crash in Beat Saber.**
+  - **Fixed intermittent crash in Beat Saber (legacy branch).**
   - **Improved Final Fantasy X/X-2 HD Remaster hack to avoid running out of address space while also not crashing during combat.**
   - **Secret of Mana videos now play correctly again.**
   - **Able to interact with menus again in Racket NX.**
