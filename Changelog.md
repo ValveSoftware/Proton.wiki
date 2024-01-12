@@ -1,14 +1,20 @@
-## Available in Proton Experimental (as of 2023/12/20):
+## Available in Proton Experimental (as of 2023/01/12):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-4.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition, Assassin's Creed Mirage, Killsquad, Nonagram Nights, **WITCH ON THE HOLY NIGHT**.
-- **Fixed crash in Microsoft Flight Simulator when live weather is enabled.**
-- **Added hack to allow Steam Overlay to function with EAC EOS games.**
-- **Improved video playback in BIOMUTANT.**
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition, Assassin's Creed Mirage, Killsquad, Nonagram Nights, WITCH ON THE HOLY NIGHT, **True Reporter. Mystery of Mistwood, George McGeehan Gamer Hero, Road to Vostok Demo.**
+- **Fixed Bayonetta crashing on certain systems.**
+- **Fixed TouHou Makuka Sai ~ Fantastic Danmaku Festival Part I and II crashing during boss fights**
+- **Fixed crash in Disaster Report 4: Summer Memories epilogue.**
+- **Fixed recent Proton Experimental regressions:**
+  - **Networking in Ground Branch's community test update works again.**
+  - **RoBoRumble now launche fine on new prefixes.**
+- Fixed crash in Microsoft Flight Simulator when live weather is enabled.
+- Added hack to allow Steam Overlay to function with EAC EOS games.
+- Improved video playback in BIOMUTANT.
 - Fixed multiplayer in DiRT Rally.
-- Made HDR options available on compatible hardware (including Steam Deck OLED) in the following games: Resident Evil 2, Resident Evil 3, Resident Evil 7 Biohazard, Resident Evil Village, Hogwarts Legacy, Mass Effect Legendary Edition, Injustice 2, Alan Wake 2, **Devil May Cry 5, Tony Hawk's Pro Skater 1 + 2.**
+- Made HDR options available on compatible hardware (including Steam Deck OLED) in the following games: Resident Evil 2, Resident Evil 3, Resident Evil 7 Biohazard, Resident Evil Village, Hogwarts Legacy, Mass Effect Legendary Edition, Injustice 2, Alan Wake 2, Devil May Cry 5, Tony Hawk's Pro Skater 1 + 2.
 - Fixed experimental regression causing Melty Blood: Type Lumina multiplayer to crash.
 - Fixed VRAM reporting and outdated graphics driver message in The Last Of Us Part I.
 - Fixed VR compatibility with L.A. Noire: The VR Case Files and GTA V R.E.A.L. mod.
@@ -20,7 +26,7 @@
   - Games should be able to switch monitors in fullscreen mode on Cinnamon DE again.
   - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
   - Fix Witcher 3 and other games crashing when monitor is turned off and on again.
-  - **Savant - Ascent REMIX no longer hitches during certain animations.**
+  - Savant - Ascent REMIX no longer hitches during certain animations.
 - Previously in Proton Hotfix: Fixed Baldur's Gate 3 not starting after a recent game update.
 - Applied Immortals of Aveum framerate fixes to the recently released demo of the game.
 - Fixed font rendering in save / load dialog in Idle Spiral.
@@ -59,19 +65,6 @@
 - Fixed Crysis 2 Remastered showing only black screen for some users.
 - Fixed video playback in Out of Ore and Wayfinder.
 - Fixed Steam Workshop interface randomly not working in Trivia Tricks.
-- Fixed recent Proton Experimental regressions:
-  - I Expect You To Die 2 renders correctly in right eye.
-  - Crysis 2 Remastered and Crysis 3 Remastered no longer hangs when going in game when raytracing is enabled.
-  - Mouse now works correctly in the main menu in Death Loop.
-  - MechWarrior Online camera no longer behaves weirdly in communication menu on KDE Wayland.
-  - Second cursor is no longer showing in Deus EX: GOTY.
-  - Cursor is now more reliably released when focusing out of game.
-  - World of Warships is playable again.
-  - **Fixed crash with Space Engineers multiplayer/server options.**
-  - **Fixed intermittent crash in Beat Saber (legacy branch).**
-  - **Improved Final Fantasy X/X-2 HD Remaster hack to avoid running out of address space while also not crashing during combat.**
-  - **Secret of Mana videos now play correctly again.**
-  - **Able to interact with menus again in Racket NX.**
 - Improved video playback in THE KING OF FIGHTERS XV.
 - Improved cutscene FPS in Immortals of Aveum.
 - Improved video playback in Sea of Thieves and Romancelvania.
