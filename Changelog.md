@@ -3,7 +3,7 @@
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-5.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Burnout Paradise Remastered, Killsquad, Nonagram Nights, WITCH ON THE HOLY NIGHT, **True Reporter. Mystery of Mistwood, George McGeehan Gamer Hero, Road to Vostok Demo.**
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Burnout Paradise Remastered, Killsquad, WITCH ON THE HOLY NIGHT, **True Reporter. Mystery of Mistwood, George McGeehan Gamer Hero, Road to Vostok Demo.**
 - **Fixed Bayonetta crashing on certain systems.**
 - **Fixed TouHou Makuka Sai ~ Fantastic Danmaku Festival Part I and II crashing during boss fights**
 - **Fixed crash in Disaster Report 4: Summer Memories epilogue.**
