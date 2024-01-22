@@ -2,8 +2,8 @@
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
-- All changes from Proton 8.0-4.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Welcome to Princeland, Red Tie Runner, Grotesque Tactics: Evil Heroes, Burnout Paradise Remastered, Freefall 3050AD, Simon the Sorcerer: 25th Anniversary Edition, Assassin's Creed Mirage, Killsquad, Nonagram Nights, WITCH ON THE HOLY NIGHT, **True Reporter. Mystery of Mistwood, George McGeehan Gamer Hero, Road to Vostok Demo.**
+- All changes from Proton 8.0-5.
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Burnout Paradise Remastered, Freefall 3050AD, Killsquad, Nonagram Nights, WITCH ON THE HOLY NIGHT, **True Reporter. Mystery of Mistwood, George McGeehan Gamer Hero, Road to Vostok Demo.**
 - **Fixed Bayonetta crashing on certain systems.**
 - **Fixed TouHou Makuka Sai ~ Fantastic Danmaku Festival Part I and II crashing during boss fights**
 - **Fixed crash in Disaster Report 4: Summer Memories epilogue.**
@@ -13,58 +13,20 @@
 - Fixed crash in Microsoft Flight Simulator when live weather is enabled.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
 - Improved video playback in BIOMUTANT.
-- Fixed multiplayer in DiRT Rally.
-- Made HDR options available on compatible hardware (including Steam Deck OLED) in the following games: Resident Evil 2, Resident Evil 3, Resident Evil 7 Biohazard, Resident Evil Village, Hogwarts Legacy, Mass Effect Legendary Edition, Injustice 2, Alan Wake 2, Devil May Cry 5, Tony Hawk's Pro Skater 1 + 2.
+- Made HDR options available on compatible hardware (including Steam Deck OLED) in the following games: Tony Hawk's Pro Skater 1 + 2.
 - Fixed experimental regression causing Melty Blood: Type Lumina multiplayer to crash.
-- Fixed VRAM reporting and outdated graphics driver message in The Last Of Us Part I.
 - Fixed VR compatibility with L.A. Noire: The VR Case Files and GTA V R.E.A.L. mod.
 - Fixed experimental regression causing Injustice 2 to render as incorrect size.
 - Fixed more memory leaks with Final Fantasy XIV launcher.
 - Fixed a few Proton 8.0 regressions:
-  - The Binding of Isaac cursor no longer desyncs when toggling fullscreen.
-  - Improved load times in LIGHTNING RETURNS: FINAL FANTASY XIII and FINAL FANTASY XIII-2.
-  - Games should be able to switch monitors in fullscreen mode on Cinnamon DE again.
-  - Witcher 3 is able to switch between windowed and fullscreen correctly on XFCE again.
-  - Fix Witcher 3 and other games crashing when monitor is turned off and on again.
   - Savant - Ascent REMIX no longer hitches during certain animations.
-- Previously in Proton Hotfix: Fixed Baldur's Gate 3 not starting after a recent game update.
 - Applied Immortals of Aveum framerate fixes to the recently released demo of the game.
-- Fixed font rendering in save / load dialog in Idle Spiral.
-- Fixed periodic frame rate drops in Nickelodeon All-Star Brawl 2.
-- Fixed swapped start / select buttons on controllers in Starfield and other games using Windows.Gaming.Input.
-- Fixed triple monitor handling in Project Cars 3 and  Project Cars 2.
-- Fixed load / save dialogs not working in Idle Spiral on Steam Deck.
-- Fixed audio in in Final Fantasy VIII.
-- Fixed Final Fantasy X/X-2 HD Remaster crashing after Steam Cloud save updates sets resolution to Non-Deck-Native.
-- Fixed Final Fantasy X/X-2 HD Remaster crashing during combat.
-- Fixed The Binding of Isaac: Rebirth crashes that mostly happened when using bombs later in a run.
-- Fixed Aveyond 4: Shadow of the Mist crashing when clicking on Strategy Guide button.
 - Fixed METAL GEAR SOLID 3: Snake Eater - Master Collection Version crashing before the opening cutscene. There's still audio missing.
-- Fixed multiple memory leaks when playing videos in VRchat using AVPro.
 - Fixed Proton 8.0-4 regression that was causing Midnight Club II to crash.
 - Fixed Ratchet&Clank: Rift Apart raytracing settings not being exposed on desktops with AMD GPUs.
-- Fixed Mighty Switch Force! Collection crashing when no controllers are plugged in.
-- Fixed Forza Horizon 5 not working after a recent game update.
-- Support Virpil Constellation ALPHA-R and VKB Gladiator NXT EVO controllers when hidraw is accessible.
-- Fixed Cyberpunk 2077 crashing with DualSense plugged in after a recent game update.
-- Fixed fonts not rendering in the main menu of Aveyond 4: Shadow of the Mist.
 - Fixed Old School Runescape and other games on systems with 128+ virtual cores.
-- Fixed multiplayer in NASCAR Heat 5.
-- Fixed issues with connecting to online services in Tony Hawk's Pro Skater 1 + 2 (previously fixed in Proton Hotfix).
 - Fixed Resident Evil 4 Separate Ways crashing on AMD GPUs (previously fixed in Proton Hotfix).
-- Fixed Elite Dangerous crashing when opening external links.
 - Fixed audio issues when playing intro video in Airborne Kingdom.
-- Fixed Halo Infinite crashes on SteamOS Beta / Main.
-- Fixed wrong scaling in MareQuest: An Interactive Tail and Naruto Shippuden Ultimate Ninja Storm 4 on Steam Deck when set to fullscreen.
-- Fixed crash in Remnant: From The Ashes and Deep Rock Galactic and possibly other games with too many audio devices connected.
-- Fixed Hogwarts Legacy crashing on Intel GPUs.
-- Fixed Starfield not saving photos in photo mode.
-- Fixed Resident Evil 2 crashing for some users during gameplay.
-- Fixed Crysis 3 being unable to launch properly due to failed authorization.
-- Fixed Crysis 3 Administrative Approval EA App Window being corrupted on Nvidia.
-- Fixed Crysis 2 Remastered showing only black screen for some users.
-- Fixed video playback in Out of Ore and Wayfinder.
-- Fixed Steam Workshop interface randomly not working in Trivia Tricks.
 - Improved video playback in THE KING OF FIGHTERS XV.
 - Improved cutscene FPS in Immortals of Aveum.
 - Improved video playback in Sea of Thieves and Romancelvania.
@@ -74,8 +36,6 @@
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
 - Fixed audio controls and spatialization in VRChat with AVPro.
 - Updated file distribution method to save disk space.
-- Enabled nvapi for the following titles:
-  - Satisfactory
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
 
 ## Available in Proton 8.0:
