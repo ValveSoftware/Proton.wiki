@@ -9,7 +9,7 @@
 - **Fixed crash in Disaster Report 4: Summer Memories epilogue.**
 - **Fixed recent Proton Experimental regressions:**
   - **Networking in Ground Branch's community test update works again.**
-  - **RoBoRumble now launche fine on new prefixes.**
+  - **RoBoRumble now launches fine on new prefixes.**
 - Fixed crash in Microsoft Flight Simulator when live weather is enabled.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
 - Improved video playback in BIOMUTANT.
