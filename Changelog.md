@@ -1,15 +1,22 @@
-## Available in Proton Experimental (as of 2023/01/12):
+## Available in Proton Experimental (as of 2023/02/07):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-5.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Burnout Paradise Remastered, Killsquad, WITCH ON THE HOLY NIGHT, **True Reporter. Mystery of Mistwood, George McGeehan Gamer Hero, Road to Vostok Demo.**
-- **Fixed Bayonetta crashing on certain systems.**
-- **Fixed TouHou Makuka Sai ~ Fantastic Danmaku Festival Part I and II crashing during boss fights**
-- **Fixed crash in Disaster Report 4: Summer Memories epilogue.**
-- **Fixed recent Proton Experimental regressions:**
-  - **Networking in Ground Branch's community test update works again.**
-  - **RoBoRumble now launches fine on new prefixes.**
+- Now playable: The Lord of the Rings: Gollum, Soulworker, Burnout Paradise Remastered, Killsquad, WITCH ON THE HOLY NIGHT, True Reporter. Mystery of Mistwood, George McGeehan Gamer Hero, Road to Vostok Demo, **Black Desert Online**.
+- **Fixed games previously playable only via Proton Hotfix:**
+  - **The Finals**
+  - **Tekken 8**
+- **Improved compatibility with OpenComposite.**
+- **Fixed Proton Experimental regressions**:
+  - **Space Enginners is again able to connect to a server.**
+  - **Diablo IV no longer has window focus issues after opening a browser on a Steam Deck.**
+  - **Disgaea 5 no longer crashes during intro cinematic if MovieType was set to 2.**
+  - **Resident Evil 2 no longer behaves weirdly when the window dragged around in windowed mode.**
+- **Improved support for input devices with 8+ axes.**
+- Fixed Bayonetta crashing on certain systems.
+- Fixed TouHou Makuka Sai ~ Fantastic Danmaku Festival Part I and II crashing during boss fights.
+- Fixed crash in Disaster Report 4: Summer Memories epilogue.
 - Fixed crash in Microsoft Flight Simulator when live weather is enabled.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
 - Improved video playback in BIOMUTANT.
