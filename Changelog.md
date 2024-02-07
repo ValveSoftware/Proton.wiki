@@ -9,7 +9,7 @@
   - **Tekken 8**
 - **Improved compatibility with OpenComposite.**
 - **Fixed Proton Experimental regressions**:
-  - **Space Enginners is again able to connect to a server.**
+  - **Space Engineers is again able to connect to a server.**
   - **Diablo IV no longer has window focus issues after opening a browser on a Steam Deck.**
   - **Disgaea 5 no longer crashes during intro cinematic if MovieType was set to 2.**
   - **Resident Evil 2 no longer behaves weirdly when the window dragged around in windowed mode.**
