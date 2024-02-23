@@ -38,7 +38,7 @@
 
 ## Available in Proton 9.0
 
-### 9.0-beta11:
+###### 9.0-beta11:
 - Now playable:
   - Dinogen Online
   - Photography Simulator Demo
