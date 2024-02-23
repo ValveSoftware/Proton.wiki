@@ -3,9 +3,8 @@
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 8.0-5.
-- Now playable: The Lord of the Rings: Gollum, Soulworker, Burnout Paradise Remastered, Killsquad, WITCH ON THE HOLY NIGHT, True Reporter. Mystery of Mistwood, George McGeehan Gamer Hero, Road to Vostok Demo, **Black Desert Online**.
+- Now playable: Black Desert Online.
 - **Fixed games previously playable only via Proton Hotfix:**
-  - **The Finals**
   - **Tekken 8**
 - **Improved compatibility with OpenComposite.**
 - **Fixed Proton Experimental regressions**:
@@ -13,32 +12,15 @@
   - **Diablo IV no longer has window focus issues after opening a browser on a Steam Deck.**
   - **Disgaea 5 no longer crashes during intro cinematic if MovieType was set to 2.**
   - **Resident Evil 2 no longer behaves weirdly when the window dragged around in windowed mode.**
-- **Improved support for input devices with 8+ axes.**
-- Fixed Bayonetta crashing on certain systems.
-- Fixed TouHou Makuka Sai ~ Fantastic Danmaku Festival Part I and II crashing during boss fights.
-- Fixed crash in Disaster Report 4: Summer Memories epilogue.
-- Fixed crash in Microsoft Flight Simulator when live weather is enabled.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
-- Improved video playback in BIOMUTANT.
-- Made HDR options available on compatible hardware (including Steam Deck OLED) in the following games: Tony Hawk's Pro Skater 1 + 2.
-- Fixed VR compatibility with L.A. Noire: The VR Case Files and GTA V R.E.A.L. mod.
-- Fixed a few Proton 8.0 regressions:
-  - Savant - Ascent REMIX no longer hitches during certain animations.
-- Fixed METAL GEAR SOLID 3: Snake Eater - Master Collection Version crashing before the opening cutscene. There's still audio missing.
-- Fixed audio issues when playing intro video in Airborne Kingdom.
-- Improved video playback in THE KING OF FIGHTERS XV.
-- Improved video playback in Sea of Thieves and Romancelvania.
-- Fixed keyboard input registering with a delay and getting stuck in Wild Hearts.
-- Fixed Escape from Monkey Island getting minimized on a mouse click.
 - Implemented English speech recognition for Phasmophobia.
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
-- Fixed audio controls and spatialization in VRChat with AVPro.
-- Updated file distribution method to save disk space.
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
 
 ## Available in Proton 9.0
 
 ###### 9.0-beta11:
+**Note: This is a public beta release and will be updated more regularly with regression fixes prior to the Proton 9.0-1 release.**
 - Now playable:
   - Dinogen Online
   - Photography Simulator Demo
