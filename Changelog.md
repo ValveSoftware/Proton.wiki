@@ -36,6 +36,44 @@
 - Updated file distribution method to save disk space.
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
 
+## Available in Proton 9.0
+
+### 9.0-beta11:
+- Now playable:
+  - Dinogen Online
+  - Photography Simulator Demo
+- Previously playable on Proton Experimetnal:
+  - George McGeehan Gamer Hero
+  - The Finals
+  - True Reporter. Mystery of Mistwood
+  - Road to Vostok Demo
+  - WITCH ON THE HOLY NIGHT
+  - Lord of the Rings: Gollum 
+- Fixed Brawhalla showing a security certificate warning.
+- Started ignoring system mouse acceleration when using raw input API.
+- Fixed TouHou Makuka Sai ~ Fantastic Danmaku Festival Part I and II crashing during boss fights.
+- Fixed crash in Disaster Report 4: Summer Memories epilogue.
+- Improved video playback in BIOMUTANT.
+- Fixed Imperiums: Greek Wars launcher.
+- Fixed memory leaks that caused Final Fantasy XIV Online launcher crash over long time.
+- Fixed crash in Microsoft Flight Simulator when live weather is enabled.
+- Improved support for input devices with 8+ axes.
+- Fixed Savant - Ascent REMIX hitching during certain animations.
+- Fixed Super Robot Wars 30 crashing with languages other than English.
+- Fixed Doom Eternal audio crackling on certain setups.
+- Fixed Lethal Company, Phasmophobia and other Unity games crashing when a controller with a hat switch is plugged in.
+- Improved video playback for the following titles: Lords of the Fallen, Harvestella, and Wayfinder, Sea of Thieves, KING OF FIGHTERS XV.
+- Default scaling fixed for The Last Game on Steam Deck 
+- Fixed audio issues when playing intro video in Airborne Kingdom.
+- Fixed Bayonetta crashing on certain systems.
+- Fixed Escape from Monkey Island getting minimized on a mouse click.
+- Fixed audio controls and spatialization in VRChat with AVPro.
+- Updated file distribution method to save disk space.
+- Rebased on top of upstream Wine 9.0.
+- Updated vkd3d-proton to [v2.11.1](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.11.1)-49-[g32ff676b](https://github.com/HansKristian-Work/vkd3d-proton/commit/32ff676b9994de05b973e2b12063afbbfcb6cd38).
+- Updated dxvk to [v2.3](https://github.com/doitsujin/dxvk/releases/tag/v2.3)-47-[ge2a46a34](https://github.com/doitsujin/dxvk/commit/e2a46a347d7193ee853bd8c75cbca5939f10a987).
+- Updated dxvk-nvapi to [v0.6.4](https://github.com/jp7677/dxvk-nvapi/releases/v0.6.4)-48-[g0951afb](https://github.com/jp7677/dxvk-nvapi/commit/0951afbe7e2bc72c671c1073b76abacfc3b4ae98).
+
 ## Available in Proton 8.0:
 
 **Note: Proton 8.0 requires a GPU that supports Vulkan 1.3.**
