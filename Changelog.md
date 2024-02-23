@@ -24,7 +24,7 @@
 - Now playable:
   - Dinogen Online
   - Photography Simulator Demo
-- Previously playable on Proton Experimetnal:
+- Previously playable on Proton Experimental:
   - George McGeehan Gamer Hero
   - The Finals
   - True Reporter. Mystery of Mistwood
