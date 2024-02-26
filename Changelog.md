@@ -1,21 +1,22 @@
-## Available in Proton Experimental (as of 2023/02/07):
+## Available in Proton Experimental (as of 2024/02/26):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
-- All changes from Proton 8.0-5.
-- Now playable: Black Desert Online.
-- **Fixed games previously playable only via Proton Hotfix:**
-  - **Tekken 8**
-- **Improved compatibility with OpenComposite.**
-- **Fixed Proton Experimental regressions**:
-  - **Space Engineers is again able to connect to a server.**
-  - **Diablo IV no longer has window focus issues after opening a browser on a Steam Deck.**
-  - **Disgaea 5 no longer crashes during intro cinematic if MovieType was set to 2.**
-  - **Resident Evil 2 no longer behaves weirdly when the window dragged around in windowed mode.**
+- All changes from Proton 9.0.
+- **Now playable:** Black Desert Online, **Hero's Land, Onimusha: Warlords.**
+- **Made Helldivers 2 work more reliably on different setups.**
+- **Fixed Halo Infinite somtimes crashing during "initalizing data".**
+- **Fixed Russian language rendering in Brothers: A Tale of Two Sons launcher.**
+- **Fixed green stripe in Greedfall video playback.**
+- **Fixed launch failure with STORY OF SEASONS: A Wonderful Life configuration tool.**
+- Fixed games previously playable only via Proton Hotfix:
+  - Tekken 8
+- Improved compatibility with OpenComposite.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
 - Implemented English speech recognition for Phasmophobia.
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
+- **Updated Wine-Mono to [9.0.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.0.0).**
 
 ## Available in Proton 9.0
 
