@@ -7,7 +7,7 @@
 - **Made Helldivers 2 work more reliably on different setups.**
 - **Fixed Halo Infinite somtimes crashing during "initalizing data".**
 - **Fixed Russian language rendering in Brothers: A Tale of Two Sons launcher.**
-- **Fixed green stripe in Greedfall video playback.**
+- **Fixed green stripe in GreedFall video playback.**
 - **Fixed launch failure with STORY OF SEASONS: A Wonderful Life configuration tool.**
 - Fixed games previously playable only via Proton Hotfix:
   - Tekken 8
