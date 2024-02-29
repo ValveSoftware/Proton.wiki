@@ -1,14 +1,25 @@
-## Available in Proton Experimental (as of 2024/02/26):
+## Available in Proton Experimental (as of 2024/02/29):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 9.0.
-- **Now playable:** Black Desert Online, **Hero's Land, Onimusha: Warlords.**
-- **Made Helldivers 2 work more reliably on different setups.**
-- **Fixed Halo Infinite somtimes crashing during "initalizing data".**
-- **Fixed Russian language rendering in Brothers: A Tale of Two Sons launcher.**
-- **Fixed green stripe in GreedFall video playback.**
-- **Fixed launch failure with STORY OF SEASONS: A Wonderful Life configuration tool.**
+- Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords.
+- **Fixed audio stutter in Viking: Battle for Asgard.**
+- **Fixed main menu not looping correctly in Call of Cthulhu.**
+- **Fixed Wine's virtual desktop mode not working.**
+- **Enabled nvapi for THE FINALS.**
+- **Fixed a few 9.0 regressions and the following games playable again:**
+  - **Tom Clancy's The Division**
+  - **Warframe**
+- **Fixed Tekken 8 reporting wrong connection type if both WiFi and Ethernet are present.**
+- **Fixed font rendering in Cosmoteer on Steam Deck.**
+- **Fixed random crashes in Cosmoteer.**
+- **Fixed Russian and Hebrew font rendering in Simon the Sorcerer: 25th Anniversary Edition.**
+- Made Helldivers 2 work more reliably on different setups.
+- Fixed Halo Infinite somtimes crashing during "initalizing data".
+- Fixed Russian language rendering in Brothers: A Tale of Two Sons launcher.
+- Fixed green stripe in GreedFall video playback.
+- Fixed launch failure with STORY OF SEASONS: A Wonderful Life configuration tool.
 - Fixed games previously playable only via Proton Hotfix:
   - Tekken 8
 - Improved compatibility with OpenComposite.
@@ -16,7 +27,7 @@
 - Implemented English speech recognition for Phasmophobia.
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
-- **Updated Wine-Mono to [9.0.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.0.0).**
+- Updated Wine-Mono to [9.0.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.0.0).
 
 ## Available in Proton 9.0
 
