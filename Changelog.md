@@ -8,7 +8,7 @@
 - **Fixed main menu not looping correctly in Call of Cthulhu.**
 - **Fixed Wine's virtual desktop mode not working.**
 - **Enabled nvapi for THE FINALS.**
-- **Fixed a few 9.0 regressions and the following games playable again:**
+- **Fixed a few 9.0 regressions and the following games are playable again:**
   - **Tom Clancy's The Division**
   - **Warframe**
 - **Fixed Tekken 8 reporting wrong connection type if both WiFi and Ethernet are present.**
