@@ -16,7 +16,7 @@
 - **Fixed random crashes in Cosmoteer.**
 - **Fixed Russian and Hebrew font rendering in Simon the Sorcerer: 25th Anniversary Edition.**
 - Made Helldivers 2 work more reliably on different setups.
-- Fixed Halo Infinite somtimes crashing during "initalizing data".
+- Fixed Halo Infinite sometimes crashing during "initializing data".
 - Fixed Russian language rendering in Brothers: A Tale of Two Sons launcher.
 - Fixed green stripe in GreedFall video playback.
 - Fixed launch failure with STORY OF SEASONS: A Wonderful Life configuration tool.
