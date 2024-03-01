@@ -1,20 +1,21 @@
-## Available in Proton Experimental (as of 2024/02/29):
+## Available in Proton Experimental (as of 2024/03/01):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 9.0.
 - Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords.
-- **Fixed audio stutter in Viking: Battle for Asgard.**
-- **Fixed main menu not looping correctly in Call of Cthulhu.**
-- **Fixed Wine's virtual desktop mode not working.**
-- **Enabled nvapi for THE FINALS.**
 - **Fixed a few 9.0 regressions and the following games are playable again:**
-  - **Tom Clancy's The Division**
-  - **Warframe**
-- **Fixed Tekken 8 reporting wrong connection type if both WiFi and Ethernet are present.**
-- **Fixed font rendering in Cosmoteer on Steam Deck.**
-- **Fixed random crashes in Cosmoteer.**
-- **Fixed Russian and Hebrew font rendering in Simon the Sorcerer: 25th Anniversary Edition.**
+  - **Steep**
+  - Tom Clancy's The Division
+  - Warframe
+- Fixed audio stutter in Viking: Battle for Asgard.
+- Fixed main menu not looping correctly in Call of Cthulhu.
+- Fixed Wine's virtual desktop mode not working.
+- Enabled nvapi for THE FINALS.
+- Fixed Tekken 8 reporting wrong connection type if both WiFi and Ethernet are present.
+- Fixed font rendering in Cosmoteer on Steam Deck.
+- Fixed random crashes in Cosmoteer.
+- Fixed Russian and Hebrew font rendering in Simon the Sorcerer: 25th Anniversary Edition.
 - Made Helldivers 2 work more reliably on different setups.
 - Fixed Halo Infinite sometimes crashing during "initializing data".
 - Fixed Russian language rendering in Brothers: A Tale of Two Sons launcher.
