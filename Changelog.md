@@ -1,13 +1,14 @@
-## Available in Proton Experimental (as of 2024/03/01):
+## Available in Proton Experimental (as of 2024/03/08):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from Proton 9.0.
-- Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords.
-- **Fixed a few 9.0 regressions and the following games are playable again:**
-  - **Steep**
-  - Tom Clancy's The Division
-  - Warframe
+- Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords, **Warlords Battlecry III**.
+- **Fixed a few 9.0 regressions:**
+  - **Epic Game Store is able to launch again.**
+  - **Gungrave G.O.R.E no longer has hitching video playback.**
+- **Fixed Apex Legends hanging on a black screen after a recent game update.**
+- **Fixed Descent 3 not being playable on system using long Steam Library paths.**
 - Fixed audio stutter in Viking: Battle for Asgard.
 - Fixed main menu not looping correctly in Call of Cthulhu.
 - Fixed Wine's virtual desktop mode not working.
