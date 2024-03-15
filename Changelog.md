@@ -1,14 +1,19 @@
-## Available in Proton Experimental (as of 2024/03/08):
+## Available in Proton Experimental (as of 2024/03/15):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
-- All changes from Proton 9.0.
-- Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords, **Warlords Battlecry III**.
+- All changes from [Proton 9.0 (Beta15)](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-beta15).
+- Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III.
+- **Fixed Cities: Skylines not being playable on Intel GPUs.**
+- **Fixed GRIS showing error window when exiting the game.**
 - **Fixed a few 9.0 regressions:**
-  - **Epic Game Store is able to launch again.**
-  - **Gungrave G.O.R.E no longer has hitching video playback.**
-- **Fixed Apex Legends hanging on a black screen after a recent game update.**
-- **Fixed Descent 3 not being playable on system using long Steam Library paths.**
+  - **ETHER VAPOR Remaster is playable again.**
+  - **Fixed Risk of Rain 2 being unable to start a multiplayer lobby.**
+  - **Trove no longer crashes when going through inventory.**
+  - **The Last Of Us Part I no longer drops FPS when moving mouse.**
+  - **DayZ is able to connect to servers again.**
+  - Gungrave G.O.R.E no longer has hitching video playback.
+- Fixed Apex Legends hanging on a black screen after a recent game update.
 - Fixed audio stutter in Viking: Battle for Asgard.
 - Fixed main menu not looping correctly in Call of Cthulhu.
 - Fixed Wine's virtual desktop mode not working.
