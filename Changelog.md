@@ -1,18 +1,22 @@
-## Available in Proton Experimental (as of 2024/03/15):
+## Available in Proton Experimental (as of 2024/03/20):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0 (Beta15)](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-beta15).
-- Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III.
-- **Fixed Cities: Skylines not being playable on Intel GPUs.**
-- **Fixed GRIS showing error window when exiting the game.**
+- Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, **SimCity 3000 Unlimited, Command & Conquer: Red Alert 2 and Yuri’s Revenge, Command & Conquer Tiberian Sun and Firestorm.**
+- **Fixed Proton Experimental regression that made Total War: Three Kingdoms unplayable.**
+- **Fixed new prefix failing to initialize on filesystem that do not support copy_file_range systemcall.**
+- **Added support for Steamworks SDK 1.59.**
 - **Fixed a few 9.0 regressions:**
-  - **ETHER VAPOR Remaster is playable again.**
-  - **Fixed Risk of Rain 2 being unable to start a multiplayer lobby.**
-  - **Trove no longer crashes when going through inventory.**
-  - **The Last Of Us Part I no longer drops FPS when moving mouse.**
-  - **DayZ is able to connect to servers again.**
+  - **Carmageddon: Max Damage is playable again.**
+  - ETHER VAPOR Remaster is playable again.
+  - Fixed Risk of Rain 2 being unable to start a multiplayer lobby.
+  - Trove no longer crashes when going through inventory.
+  - The Last Of Us Part I no longer drops FPS when moving mouse.
+  - DayZ is able to connect to servers again.
   - Gungrave G.O.R.E no longer has hitching video playback.
+- Fixed Cities: Skylines not being playable on Intel GPUs.
+- Fixed GRIS showing error window when exiting the game.
 - Fixed Apex Legends hanging on a black screen after a recent game update.
 - Fixed audio stutter in Viking: Battle for Asgard.
 - Fixed main menu not looping correctly in Call of Cthulhu.
