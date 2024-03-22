@@ -9,7 +9,6 @@
 - **Added support for Steamworks SDK 1.59.**
 - **Fixed a few 9.0 regressions:**
   - **Carmageddon: Max Damage is playable again.**
-  - ETHER VAPOR Remaster is playable again.
   - Fixed Risk of Rain 2 being unable to start a multiplayer lobby.
   - Trove no longer crashes when going through inventory.
   - The Last Of Us Part I no longer drops FPS when moving mouse.
