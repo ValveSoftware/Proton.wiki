@@ -1,19 +1,29 @@
-## Available in Proton Experimental (as of 2024/03/20):
+## Available in Proton Experimental (as of 2024/03/29):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
-- All changes from [Proton 9.0 (Beta15)](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-beta15).
-- Now playable: Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, **SimCity 3000 Unlimited, Command & Conquer: Red Alert 2 and Yuri’s Revenge, Command & Conquer Tiberian Sun and Firestorm.**
-- **Fixed Proton Experimental regression that made Total War: Three Kingdoms unplayable.**
-- **Fixed new prefix failing to initialize on filesystem that do not support copy_file_range systemcall.**
-- **Added support for Steamworks SDK 1.59.**
-- **Fixed a few 9.0 regressions:**
-  - **Carmageddon: Max Damage is playable again.**
-  - Fixed Risk of Rain 2 being unable to start a multiplayer lobby.
-  - Trove no longer crashes when going through inventory.
-  - The Last Of Us Part I no longer drops FPS when moving mouse.
-  - DayZ is able to connect to servers again.
-  - Gungrave G.O.R.E no longer has hitching video playback.
+- All changes from [Proton 9.0 (Beta16)](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-beta16).
+- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Command & Conquer: Red Alert 2 and Yuri’s Revenge, Command & Conquer Tiberian Sun and Firestorm, **Aisling and the Tavern of Elves, Snares of Ruin 2, Iragon.**
+- **Fixed The Finals not working on machines supporting AVX512 without `clearcpuid=304` in the kernel command line.**
+- **Fixed garbled videos in The Finals.**
+- **Enabled nvapi for Horizon Forbidden West.**
+- **Fixed Mars First Logistics not being able to upload to Steam Workshop.**
+- **Fixed Command & Conquer: Red Alert 2 crashing intermittently when switching between menu options.**
+- **Fixed Joe Danger and Joe Danger 2: The Movie crashing on AMD GPUs.**
+- **Limited number of cores seen by the following games making them playable on a high core count CPUs:**
+    - **Far Cry 2**
+    - **Far Cry 4**
+    - **The Witcher 2: Assassins of Kings Enchanced Edition**
+    - **Lara Croft and the Guardian of Light**
+    - **Warhammer 40,000: Space Marine**
+    - **Warhammer 40,000: Dawn of War II**
+    - **Warhammer 40,000: Dawn of War II - Chaos Rising**
+    - **Warhammer 40,000: Dawn of War II - Retribution**
+    - **Outcast - Second Contact**
+    - **Prototype**
+- **Fixed a few Proton 9.0 regressions:**
+    - **Sea of Thieves is able to play videos on Steam Deck.**
+    - **Borderlands GOTY Enhanced is playable again.**
 - Fixed Cities: Skylines not being playable on Intel GPUs.
 - Fixed GRIS showing error window when exiting the game.
 - Fixed Apex Legends hanging on a black screen after a recent game update.
@@ -30,8 +40,6 @@
 - Fixed Russian language rendering in Brothers: A Tale of Two Sons launcher.
 - Fixed green stripe in GreedFall video playback.
 - Fixed launch failure with STORY OF SEASONS: A Wonderful Life configuration tool.
-- Fixed games previously playable only via Proton Hotfix:
-  - Tekken 8
 - Improved compatibility with OpenComposite.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
 - Implemented English speech recognition for Phasmophobia.
