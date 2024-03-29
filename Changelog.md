@@ -13,7 +13,7 @@
 - **Limited number of cores seen by the following games making them playable on a high core count CPUs:**
     - **Far Cry 2**
     - **Far Cry 4**
-    - **The Witcher 2: Assassins of Kings Enchanced Edition**
+    - **The Witcher 2: Assassins of Kings Enhanced Edition**
     - **Lara Croft and the Guardian of Light**
     - **Warhammer 40,000: Space Marine**
     - **Warhammer 40,000: Dawn of War II**
