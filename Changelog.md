@@ -4,7 +4,7 @@
 
 - All changes from [Proton 9.0 (Beta16)](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-beta16).
 - Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Command & Conquer: Red Alert 2 and Yuri’s Revenge, Command & Conquer Tiberian Sun and Firestorm, Aisling and the Tavern of Elves, Snares of Ruin 2, Iragon, **Insanity's Blade, Bloody Walls.**
-- **Enable controller support in the launcher of Red Faction, The Elder Scrolls V: Skyrim, Clustertruck, Mugsters via [Xalia](https://github.com/madewokherd/xalia/tree/main).**
+- **Enable controller support in the launcher of Red Faction, The Elder Scrolls V: Skyrim (72850), Clustertruck, Mugsters via [Xalia](https://github.com/madewokherd/xalia/tree/main).**
 - **Fix rendering of Japanese characters in the launcher of Granado Espada Japan.**
 - **Fixed Proton 9.0 regressions:**
   - **Call to Arms - Gates of Hell: Ostfront no longer closes itself when you start a skirmish.**
