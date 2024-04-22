@@ -9,7 +9,7 @@
 - **Updated Wine Mono to [9.1.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.1.0).**
 - **Fixed Proton 9.0 regressions:**
   - **Overwatch 2 no longer randomly crashes.**
-  - **Video playaback in Age of Empires II: Definitive Edition works again.**
+  - **Video playback in Age of Empires II: Definitive Edition works again.**
   - Call to Arms - Gates of Hell: Ostfront no longer closes itself when you start a skirmish.
   - Total War: WARHAMMER II no longer has clicking audio while playing videos.
   - Call of Juarez: Gunslinger no longer crashes on start.
