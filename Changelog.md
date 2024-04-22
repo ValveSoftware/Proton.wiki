@@ -1,23 +1,28 @@
-## Available in Proton Experimental (as of 2024/04/12):
+## Available in Proton Experimental (as of 2024/04/22):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0 (Beta16)](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-beta16).
-- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Command & Conquer: Red Alert 2 and Yuri’s Revenge, Command & Conquer Tiberian Sun and Firestorm, Aisling and the Tavern of Elves, Snares of Ruin 2, Iragon, **Insanity's Blade, Bloody Walls.**
-- **Enable controller support in the launcher of Red Faction, The Elder Scrolls V: Skyrim (72850), Clustertruck, Mugsters via [Xalia](https://github.com/madewokherd/xalia/tree/main).**
-- **Fix rendering of Japanese characters in the launcher of Granado Espada Japan.**
+- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Command & Conquer: Red Alert 2 and Yuri’s Revenge, Command & Conquer Tiberian Sun and Firestorm, Aisling and the Tavern of Elves, Snares of Ruin 2, Iragon, Insanity's Blade, Bloody Walls, **Sonic Colors: Ultimate.**
+- **Initial d3d12 support for OpenVR (e.g.: Battlezone Gold Edition in DX12 mode).**
+- **Horizon Forbidden West no longer displays warning about outdated drivers with Nvidia GPUs.**
+- **Updated Wine Mono to [9.1.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.1.0).**
 - **Fixed Proton 9.0 regressions:**
-  - **Call to Arms - Gates of Hell: Ostfront no longer closes itself when you start a skirmish.**
-  - **Total War: WARHAMMER II no longer has clicking audio while playing videos.**
-  - **Call of Juarez: Gunslinger no longer crashes on start.**
+  - **Overwatch 2 no longer randomly crashes.**
+  - **Video playaback in Age of Empires II: Definitive Edition works again.**
+  - Call to Arms - Gates of Hell: Ostfront no longer closes itself when you start a skirmish.
+  - Total War: WARHAMMER II no longer has clicking audio while playing videos.
+  - Call of Juarez: Gunslinger no longer crashes on start.
   - Sea of Thieves is able to play videos on Steam Deck.
   - Borderlands GOTY Enhanced is playable again.
-- **Fixed Summer Islands not exitting cleanly with AMD GPUs.**
-- **Fixed audio in BOOMEROAD, DORONKO WANKO, NOTTOLOT.**
-- **Fixed Nightingale not being able to authenticate with Steam on desktop.**
-- **Fixed Shatterline freezing on loading screen when trying to join a second online match in a session.**
-- **Fixed Call of Juarez: Bound in Blood failing to launch on a fresh prefix.**
-- **Improved performance in We Love Katamari REROLL+ Royal Reverie.**
+- Enable controller support in the launcher of Red Faction, The Elder Scrolls V: Skyrim (72850), Clustertruck, Mugsters via [Xalia](https://github.com/madewokherd/xalia/tree/main).
+- Fix rendering of Japanese characters in the launcher of Granado Espada Japan.
+- Fixed Summer Islands not exitting cleanly with AMD GPUs.
+- Fixed audio in BOOMEROAD, DORONKO WANKO, NOTTOLOT.
+- Fixed Nightingale not being able to authenticate with Steam on desktop.
+- Fixed Shatterline freezing on loading screen when trying to join a second online match in a session.
+- Fixed Call of Juarez: Bound in Blood failing to launch on a fresh prefix.
+- Improved performance in We Love Katamari REROLL+ Royal Reverie.
 - Fixed The Finals not working on machines supporting AVX512 without `clearcpuid=304` in the kernel command line.
 - Fixed garbled videos in The Finals.
 - Enabled nvapi for Horizon Forbidden West.
@@ -56,7 +61,6 @@
 - Implemented English speech recognition for Phasmophobia.
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
-- Updated Wine-Mono to [9.0.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.0.0).
 
 ## Available in Proton 9.0
 
