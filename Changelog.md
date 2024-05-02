@@ -2,23 +2,14 @@
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
-- All changes from [Proton 9.0 (Beta16)](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-beta16).
-- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Command & Conquer: Red Alert 2 and Yuri’s Revenge, Command & Conquer Tiberian Sun and Firestorm, Aisling and the Tavern of Elves, Snares of Ruin 2, Iragon, Insanity's Blade, Bloody Walls, **Sonic Colors: Ultimate.**
+- All changes from [Proton 9.0-1](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-1).
+- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Iragon.
 - **Initial d3d12 support for OpenVR (e.g.: Battlezone Gold Edition in DX12 mode).**
 - **Horizon Forbidden West no longer displays warning about outdated drivers with Nvidia GPUs.**
 - **Updated Wine Mono to [9.1.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.1.0).**
-- **Fixed Proton 9.0 regressions:**
-  - **Overwatch 2 no longer randomly crashes.**
-  - **Video playback in Age of Empires II: Definitive Edition works again.**
-  - Call to Arms - Gates of Hell: Ostfront no longer closes itself when you start a skirmish.
-  - Total War: WARHAMMER II no longer has clicking audio while playing videos.
-  - Call of Juarez: Gunslinger no longer crashes on start.
-  - Sea of Thieves is able to play videos on Steam Deck.
-  - Borderlands GOTY Enhanced is playable again.
 - Enable controller support in the launcher of Red Faction, The Elder Scrolls V: Skyrim (72850), Clustertruck, Mugsters via [Xalia](https://github.com/madewokherd/xalia/tree/main).
 - Fix rendering of Japanese characters in the launcher of Granado Espada Japan.
-- Fixed Summer Islands not exitting cleanly with AMD GPUs.
-- Fixed audio in BOOMEROAD, DORONKO WANKO, NOTTOLOT.
+- Fixed Summer Islands not exiting cleanly with AMD GPUs.
 - Fixed Nightingale not being able to authenticate with Steam on desktop.
 - Fixed Shatterline freezing on loading screen when trying to join a second online match in a session.
 - Fixed Call of Juarez: Bound in Blood failing to launch on a fresh prefix.
@@ -29,17 +20,6 @@
 - Fixed Mars First Logistics not being able to upload to Steam Workshop.
 - Fixed Command & Conquer: Red Alert 2 crashing intermittently when switching between menu options.
 - Fixed Joe Danger and Joe Danger 2: The Movie crashing on AMD GPUs.
-- Limited number of cores seen by the following games making them playable on a high core count CPUs:
-    - Far Cry 2
-    - Far Cry 4
-    - The Witcher 2: Assassins of Kings Enhanced Edition
-    - Lara Croft and the Guardian of Light
-    - Warhammer 40,000: Space Marine
-    - Warhammer 40,000: Dawn of War II
-    - Warhammer 40,000: Dawn of War II - Chaos Rising
-    - Warhammer 40,000: Dawn of War II - Retribution
-    - Outcast - Second Contact
-    - Prototype
 - Fixed Cities: Skylines not being playable on Intel GPUs.
 - Fixed GRIS showing error window when exiting the game.
 - Fixed Apex Legends hanging on a black screen after a recent game update.
