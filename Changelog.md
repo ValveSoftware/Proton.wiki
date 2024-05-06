@@ -6,7 +6,7 @@
 - Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Iragon, **FreestyleFootball R.**
 - **Fixed scaling in The Desolate Hope when playing on desktop.**
 - **Added support for OpenXR 1.1.36.**
-- **Fixed Marvel vs Capcom crashing when creating multiplayer lobby.**
+- **Fixed Marvel vs Capcom Infinite crashing when creating multiplayer lobby.**
 - **Fixed Age of Empires II: Definitive Edition crashing when skipping intro videos.**
 - **Fixed Beat Saber not being playable on Nvidia GPUs without using the legacy branch.**
 - **Limited number of cores seen by the following games making them playable on a high core count CPUs:**
