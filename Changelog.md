@@ -1,20 +1,27 @@
-## Available in Proton Experimental (as of 2024/05/06):
+## Available in Proton Experimental (as of 2024/05/10):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-1](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-1).
-- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Iragon, **FreestyleFootball R.**
-- **Fixed scaling in The Desolate Hope when playing on desktop.**
-- **Added support for OpenXR 1.1.36.**
-- **Fixed Marvel vs Capcom Infinite crashing when creating multiplayer lobby.**
-- **Fixed Age of Empires II: Definitive Edition crashing when skipping intro videos.**
-- **Fixed Beat Saber not being playable on Nvidia GPUs without using the legacy branch.**
-- **Limited number of cores seen by the following games making them playable on a high core count CPUs:**
-  - **Command & Conquer and The Covert Operations.**
+- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Iragon, FreestyleFootball R, **Alpha League**.
+- **Fixed Apex Legends not starting after a recent game update (previously in Proton Hotfix).**
+- **Fix The Finals wrongly detecting button mashing (previously in Proton Hotfix).**
+- **Added raw HID support for VKB Gunfighter SCG.**
+- **Improved font rendering in Alien Swarm: Reactive Drop.**
+- **Fixed video playback in Twisted Sails.**
+- **Made Xalia hidden when no controller is plugged in.**
+- **Improved controller input support for Tower Princess.**
+- Enable controller support in the launchers of The Elder Scrolls V: Skyrim (72850), Clustertruck, Mugsters, **Tomb Raider: Legend, Tomb Raider: Anniversary, Fallout 4, The Elder Scrolls V: Skyrim Special Edition, and partial support of Fallout 3 (standard and GOTY edition)** via [Xalia](https://github.com/madewokherd/xalia/tree/main).
+- Fixed scaling in The Desolate Hope when playing on desktop.
+- Added support for OpenXR 1.1.36.
+- Fixed Marvel vs Capcom Infinite crashing when creating multiplayer lobby.
+- Fixed Age of Empires II: Definitive Edition crashing when skipping intro videos.
+- Fixed Beat Saber not being playable on Nvidia GPUs without using the legacy branch.*
+- Limited number of cores seen by the following games making them playable on a high core count CPUs:
+  - Command & Conquer and The Covert Operations.
 - Initial d3d12 support for OpenVR (e.g.: Battlezone Gold Edition in DX12 mode).
 - Horizon Forbidden West no longer displays warning about outdated drivers with Nvidia GPUs.
 - Updated Wine Mono to [9.1.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.1.0).
-- Enable controller support in the launcher of Red Faction, The Elder Scrolls V: Skyrim (72850), Clustertruck, Mugsters via [Xalia](https://github.com/madewokherd/xalia/tree/main).
 - Fix rendering of Japanese characters in the launcher of Granado Espada Japan.
 - Fixed Summer Islands not exiting cleanly with AMD GPUs.
 - Fixed Nightingale not being able to authenticate with Steam on desktop.
