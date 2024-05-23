@@ -1,16 +1,22 @@
-## Available in Proton Experimental (as of 2024/05/17):
+## Available in Proton Experimental (as of 2024/05/23):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-1](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-1).
-- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Iragon, FreestyleFootball R, Alpha League, **Planet of the Apes: Last Frontier**.
-- **Improved Chinese font rendering in Cosmoteer Starship Architect & Commander.**
-- **Improved font rendering in Alien Swarm: Reactive Drop on Steam Deck.**
-- **Fixed Descent 3 not working in GL mode.**
-- **Fixed Bloons Monkey City thinking it's offline with IPv6 support disabled.**
-- **Fixed Halo Infinite rendering using a weird resolution on a Steam Deck.**
+- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Iragon, FreestyleFootball R, Alpha League, Planet of the Apes: Last Frontier, **KinitoPET**.
+- **Previously in Proton Hotfix: Fixed The Finals crashing on launch after a recent game update.**
+- **Fixed hosting multiplayer games in Foundry.**
+- **Fixed Ubisoft Launcher not starting games with a fresh Proton prefix.**
+- **Fixed outdated Nvidia driver warning in Ghost of Tsushima.**
+- **Fixed issue causing no audio being played while Microsoft Flight Simulator displays developers logos.**
+- **Added support for D3D12 in OpenXR.**
+- Improved Chinese font rendering in Cosmoteer Starship Architect & Commander.
+- Improved font rendering in Alien Swarm: Reactive Drop on Steam Deck.
+- Fixed Descent 3 not working in GL mode.
+- Fixed Bloons Monkey City thinking it's offline with IPv6 support disabled.
+- Fixed Halo Infinite rendering using a weird resolution on a Steam Deck.
 - Limited number of cores seen by the following games making them playable on a high core count CPUs:
-  - **Call of Juarez: Gunslinger**
+  - Call of Juarez: Gunslinger
   - Command & Conquer and The Covert Operations.
 - Fixed Apex Legends not starting after a recent game update (previously in Proton Hotfix).
 - Fix The Finals wrongly detecting button mashing (previously in Proton Hotfix).
@@ -25,7 +31,6 @@
 - Fixed Marvel vs Capcom Infinite crashing when creating multiplayer lobby.
 - Fixed Age of Empires II: Definitive Edition crashing when skipping intro videos.
 - Fixed Beat Saber not being playable on Nvidia GPUs without using the legacy branch.
-- Initial d3d12 support for OpenVR (e.g.: Battlezone Gold Edition in DX12 mode).
 - Horizon Forbidden West no longer displays warning about outdated drivers with Nvidia GPUs.
 - Updated Wine Mono to [9.1.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.1.0).
 - Fix rendering of Japanese characters in the launcher of Granado Espada Japan.
