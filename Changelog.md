@@ -10,6 +10,7 @@
 - **Fixed outdated Nvidia driver warning in Ghost of Tsushima.**
 - **Fixed issue causing no audio being played while Microsoft Flight Simulator displays developers logos.**
 - **Added support for D3D12 in OpenXR.**
+- **Fixed Ubisoft Launcher asking for serial number on first launch of Ghost Recon: Future Soldier.**
 - Improved Chinese font rendering in Cosmoteer Starship Architect & Commander.
 - Improved font rendering in Alien Swarm: Reactive Drop on Steam Deck.
 - Fixed Descent 3 not working in GL mode.
