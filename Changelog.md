@@ -1,16 +1,20 @@
-## Available in Proton Experimental (as of 2024/05/23):
+## Available in Proton Experimental (as of 2024/06/07):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-1](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-1).
-- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Iragon, FreestyleFootball R, Alpha League, Planet of the Apes: Last Frontier, **KinitoPET**.
-- **Previously in Proton Hotfix: Fixed The Finals crashing on launch after a recent game update.**
-- **Fixed hosting multiplayer games in Foundry.**
-- **Fixed Ubisoft Launcher not starting games with a fresh Proton prefix.**
-- **Fixed outdated Nvidia driver warning in Ghost of Tsushima.**
-- **Fixed issue causing no audio being played while Microsoft Flight Simulator displays developers logos.**
-- **Added support for D3D12 in OpenXR.**
-- **Fixed Ubisoft Launcher asking for serial number on first launch of Ghost Recon: Future Soldier.**
+- Now playable: Tekken 8, Black Desert Online, Hero's Land, Onimusha: Warlords, Warlords Battlecry III, SimCity 3000 Unlimited, Iragon, FreestyleFootball R, Alpha League, Planet of the Apes: Last Frontier, KinitoPET, **Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition**.
+- **Improved support for workshop levels in Zeepkist.**
+- **Fixed Yakuza Kiwami not working on certain setups using very long library paths.**
+- **Improved microphone support with Squad.**
+- **Improved language support for Guild Wars 2.**
+- Fixed The Finals crashing on launch after a recent game update.
+- Fixed hosting multiplayer games in Foundry.
+- Fixed Ubisoft Launcher not starting games with a fresh Proton prefix.
+- Fixed outdated Nvidia driver warning in Ghost of Tsushima.
+- Fixed issue causing no audio being played while Microsoft Flight Simulator displays developers logos.
+- Added support for D3D12 in OpenXR.
+- Fixed Ubisoft Launcher asking for serial number on first launch of Ghost Recon: Future Soldier.
 - Improved Chinese font rendering in Cosmoteer Starship Architect & Commander.
 - Improved font rendering in Alien Swarm: Reactive Drop on Steam Deck.
 - Fixed Descent 3 not working in GL mode.
@@ -26,7 +30,7 @@
 - Fixed video playback in Twisted Sails.
 - Made Xalia hidden when no controller is plugged in.
 - Improved controller input support for Tower Princess.
-- Enable controller support in the launchers of The Elder Scrolls V: Skyrim (72850), Clustertruck, Mugsters, Tomb Raider: Legend, Tomb Raider: Anniversary, Fallout 4, The Elder Scrolls V: Skyrim Special Edition, and partial support of Fallout 3 (standard and GOTY edition) via [Xalia](https://github.com/madewokherd/xalia/tree/main).
+- Enable controller support in the launchers of The Elder Scrolls V: Skyrim (72850), Clustertruck, Mugsters, Tomb Raider: Legend, Tomb Raider: Anniversary, Fallout 4, The Elder Scrolls V: Skyrim Special Edition, and Fallout 3 (standard and GOTY edition) via [Xalia](https://github.com/madewokherd/xalia/tree/main).
 - Fixed scaling in The Desolate Hope when playing on desktop.
 - Added support for OpenXR 1.1.36.
 - Fixed Marvel vs Capcom Infinite crashing when creating multiplayer lobby.
