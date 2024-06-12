@@ -85,7 +85,7 @@
 - Updated support for OpenXR to version [1.1.36](https://github.com/KhronosGroup/OpenXR-Docs/releases).
 - Updated OpenVR support to [v2.2.3](https://github.com/ValveSoftware/openvr/releases/tag/v2.2.3).
 - Updated vkd3d-proton to [v2.12](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.12)-58-[gf6d39052afb1](https://github.com/HansKristian-Work/vkd3d-proton/commit/f6d39052afb1fbc490b711769a0dd91c12340251).
-- Updated dxvk to [v2.3.1](https://github.com/doitsujin/dxvk/releases/tag/v2.3.1)-64-[g889802887fa5](https://github.com/doitsujin/dxvk/commit/889802887fa58cece6b95b9da80058e5781b7a21).
+- Updated dxvk to [v2.3.1](https://github.com/doitsujin/dxvk/releases/tag/v2.3.1)-64-[g60cfafe](https://github.com/doitsujin/dxvk/commit/60cfafe).
 - Updated dxvk-nvapi to [v0.7.0](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.7.0)-7-[gaae4902b6ff7](https://github.com/jp7677/dxvk-nvapi/commit/aae4902b6ff7038fd1bd34d33f019397018f195c).
 - Updated Wine Mono to version [9.1.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.1.0).
 
