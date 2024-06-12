@@ -59,7 +59,7 @@
 - Fixed Beat Saber not being playable on Nvidia GPUs without using the legacy branch.
 - Fixed Marvel vs Capcom: Infinite crashing when creating multiplayer lobby.
 - Fixed hosting multiplayer games in Foundry.
-- Fix rendering of Japanese characters in the launcher of Granado Espada Japan.
+- Fixed rendering of Japanese characters in the launcher of Granado Espada Japan.
 - Fixed Nightingale not being able to authenticate with Steam on desktop.
 - Fixed Bloons Monkey City thinking it's offline with IPv6 support disabled.
 - Fixed Ubisoft Launcher asking for serial number on the first launch of Tom Clancy's Ghost Recon: Future Soldier.
