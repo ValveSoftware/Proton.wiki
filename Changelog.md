@@ -74,6 +74,73 @@
 
 ## Available in Proton 9.0
 
+###### 9.0-2:
+
+- Previously playable only with Proton Experimental:
+  - Alpha League
+  - Battlezone Gold Edition in VR mode
+  - Black Desert Online
+  - FreestyleFootball R
+  - Helldivers 2
+  - Hero's Land
+  - Iragon
+  - SimCity 3000 Unlimited
+  - Warlords Battlecry III
+- Enabled controller support via [Xalia](https://github.com/madewokherd/xalia/tree/main) in the launchers of:
+   - Clustertruck
+   - Fallout 3 (standard and GOTY edition) - partial support only
+   - Fallout 4
+   - Mugsters
+   - The Elder Scrolls V: Skyrim (72850)
+   - The Elder Scrolls V: Skyrim Special Edition
+   - Tomb Raider: Anniversary
+   - Tomb Raider: Legend
+- Limited number of cores seen by the following games making them playable on a high core count CPUs:
+  - Call of Juarez: Gunslinger
+  - Command & Conquer and The Covert Operations
+- Fixed Ghost of Tsushima and Horizon Forbidden West displaying a warning about outdated drivers with Nvidia GPUs.
+- Fixed The Finals crashing on launch after a recent game update.
+- Fixed The Finals wrongly detecting button mashing.
+- Fixed The Finals not working on machines supporting AVX512 without `clearcpuid=304` in the kernel command line.
+- Fixed Apex Legends not starting after a recent game update.
+- Fixed Tekken 8 reporting wrong connection type if both WiFi and Ethernet are present.
+- Fixed Ubisoft Launcher not starting games with a fresh Proton prefix.
+- Fixed Halo Infinite crashing randomly during "initializing data".
+- Fixed Beat Saber not being playable on Nvidia GPUs without using the legacy branch.
+- Fixed Marvel vs Capcom: Infinite crashing when creating multiplayer lobby.
+- Fixed hosting multiplayer games in Foundry.
+- Fix rendering of Japanese characters in the launcher of Granado Espada Japan.
+- Fixed Nightingale not being able to authenticate with Steam on desktop.
+- Fixed Bloons Monkey City thinking it's offline with IPv6 support disabled.
+- Fixed Ubisoft Launcher asking for serial number on the first launch of Tom Clancy's Ghost Recon: Future Soldier.
+- Fixed Descent 3 not working in GL mode.
+- Fixed Shatterline freezing on loading screen when trying to join a second online match in a session.
+- Fixed Call of Juarez: Bound in Blood failing to launch on a fresh prefix and failing on NVIDIA GPUs.
+- Fixed audio stutter in Viking: Battle for Asgard.
+- Fixed Russian language rendering in Brothers: A Tale of Two Sons launcher.
+- Fixed scaling in The Desolate Hope when playing on desktop.
+- Improved controller input support for Tower Princess.
+- Improved performance in We Love Katamari REROLL+ Royal Reverie.
+- Fixed GRIS showing error window when exiting the game.
+- Fixed issues with transparency in Akka Arrh.
+- Fixed load / save dialogs not working in Idle Spiral on Steam Deck.
+- Added raw HID support for VKB Gunfighter SCG.
+- Fixed random crashes in Cosmoteer Starship Architect & Commander.
+- Fixed font rendering in Cosmoteer Starship Architect & Commander on Steam Deck.
+- Improved Chinese font rendering in Cosmoteer Starship Architect & Commander.
+- Fixed Russian and Hebrew font rendering in Simon the Sorcerer: 25th Anniversary Edition.
+- Improved font rendering in Alien Swarm: Reactive Drop on Steam Deck.
+- Fixed Cities: Skylines not being playable on Intel GPUs.
+- Improved compatibility with OpenComposite.
+- Updated support for OpenXR to version [1.1.36](https://github.com/KhronosGroup/OpenXR-Docs/releases).
+- Updated OpenVR support to [v2.2.3](https://github.com/ValveSoftware/openvr/releases/tag/v2.2.3).
+- Updated vkd3d-proton to [v2.12](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.12)-58-[gf6d39052afb1](https://github.com/HansKristian-Work/vkd3d-proton/commit/f6d39052afb1fbc490b711769a0dd91c12340251).
+- Updated dxvk to [v2.3.1](https://github.com/doitsujin/dxvk/releases/tag/v2.3.1)-64-[g889802887fa5](https://github.com/doitsujin/dxvk/commit/889802887fa58cece6b95b9da80058e5781b7a21).
+- Updated dxvk-nvapi to [v0.7.0](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.7.0)-7-[gaae4902b6ff7](https://github.com/jp7677/dxvk-nvapi/commit/aae4902b6ff7038fd1bd34d33f019397018f195c).
+- Updated Wine Mono to version [9.1.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.1.0).
+
+
+
 ###### 9.0-1:
 - Previously playable only with Proton Experimental:
   - Dinogen Online
