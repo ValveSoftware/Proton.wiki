@@ -1,13 +1,21 @@
-## Available in Proton Experimental (as of 2024/06/07):
+## Available in Proton Experimental (as of 2024/06/20):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-2](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-2).
-- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, **Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition**.
-- **Improved support for workshop levels in Zeepkist.**
-- **Fixed Yakuza Kiwami not working on certain setups using very long library paths.**
-- **Improved microphone support with Squad.**
-- **Improved language support for Guild Wars 2.**
+- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, **Unity of Command II**.
+- **Fixed 9.0 regressions:**
+  - **Battlefield 1 is no longer failing to launch with Nvidia GPUs.**
+- **Fixed FINAL FANTASY XII THE ZODIAC AGE displaying white screen on launch on Steam Deck OLED.**
+- **Fixed microphone not working with Helldivers 2 after a recent game update.**
+- **Improved loading time of Arcanum.**
+- **Updated dxvk-nvapi to help with Ghost of Tsushima performance on 4000 series Nvidia GPUs.**
+- **Fixed License Agreement not displaying correctly in Romance of the Three Kingdoms [JP].**
+- **Fixed Antenna, A Raven Monologue, YUT YUT freezing on OLED Decks.**
+- Improved support for workshop levels in Zeepkist.
+- Fixed Yakuza Kiwami not working on certain setups using very long library paths.
+- Improved microphone support with Squad.
+- Improved language support for Guild Wars 2.
 - Fixed issue causing no audio being played while Microsoft Flight Simulator displays developers logos.
 - Added support for D3D12 in OpenXR.
 - Fixed Halo Infinite rendering using a weird resolution on a Steam Deck.
