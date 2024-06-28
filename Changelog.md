@@ -1,17 +1,22 @@
-## Available in Proton Experimental (as of 2024/06/20):
+## Available in Proton Experimental (as of 2024/06/28):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-2](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-2).
-- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, **Unity of Command II**.
+- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, Unity of Command II, **Avatar: Frontiers of Pandora (desktop only)**.
+- **Fixed SCP Secret Laboratory crashing after a recent game update.**
+- **Fixed Dinogen Online crashing randomly on start.**
+- **Added support for Steamworks SDK 1.60.**
+- **Enabled Xalia for MultiVersus - prerequisite installation can now be done with a controller.**
 - **Fixed 9.0 regressions:**
-  - **Battlefield 1 is no longer failing to launch with Nvidia GPUs.**
-- **Fixed FINAL FANTASY XII THE ZODIAC AGE displaying white screen on launch on Steam Deck OLED.**
-- **Fixed microphone not working with Helldivers 2 after a recent game update.**
-- **Improved loading time of Arcanum.**
-- **Updated dxvk-nvapi to help with Ghost of Tsushima performance on 4000 series Nvidia GPUs.**
-- **Fixed License Agreement not displaying correctly in Romance of the Three Kingdoms [JP].**
-- **Fixed Antenna, A Raven Monologue, YUT YUT freezing on OLED Decks.**
+  - **Noita mods no longer fail to update.**
+  - Battlefield 1 is no longer failing to launch with Nvidia GPUs.
+- Fixed FINAL FANTASY XII THE ZODIAC AGE displaying white screen on launch on Steam Deck OLED.
+- Fixed microphone not working with Helldivers 2 after a recent game update.
+- Improved loading time of Arcanum.
+- Updated dxvk-nvapi to help with Ghost of Tsushima performance on 4000 series Nvidia GPUs.
+- Fixed License Agreement not displaying correctly in Romance of the Three Kingdoms [JP].
+- Fixed Antenna, A Raven Monologue, YUT YUT freezing on OLED Decks.
 - Improved support for workshop levels in Zeepkist.
 - Fixed Yakuza Kiwami not working on certain setups using very long library paths.
 - Improved microphone support with Squad.
