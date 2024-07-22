@@ -10,7 +10,7 @@
 - **Fixed Burnout Paradise Remastered crashing when an input video device is plugged in.**
 - **Fixed Knowledge, or know Lady crashing about 10 minutes after launch.**
 - **Fixed Once Human crashing when trying to join a server or opening the EULA on fresh Proton prefixes.**
-- **Fixed Ubisoft Connect requiring a manual log in with a new prefix for games that support this feature.**
+- **Fixed Ubisoft Connect requiring a manual log in with a new prefix with Far Cry 3 Blood Dragon (some other games may still suffer from that similarly as on Windows with a clean Ubisoft Connect install).**
 - **Fixed text not being displayed during the installation of EA Desktop launcher.**
 - **Fixed 9.0-2 regreesion: Warhammer 40,000: Darktide no longer freezes randomly when processing shaders for the cache.**
 - **Fixed 9.0 regressions:**
