@@ -14,7 +14,7 @@
 - **Fixed text not being displayed during the installation of EA Desktop launcher.**
 - **Fixed Warhammer 40,000: Darktide freezing randomly when processing shaders for the cache.**
 - **Fixed 9.0 regressions:**
-  - Alan Wake's American Nightmare's DLC is playable again.
+  - **Alan Wake's American Nightmare's DLC is playable again.**
   - Bionic Commando is playable again.
   - Noita mods no longer fail to update.
   - Battlefield 1 is no longer failing to launch with Nvidia GPUs.
