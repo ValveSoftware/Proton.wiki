@@ -1,21 +1,31 @@
-## Available in Proton Experimental (as of 2024/07/05):
+## Available in Proton Experimental (as of 2024/07/22):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-2](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-2).
-- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, Unity of Command II, Avatar: Frontiers of Pandora (desktop only), **Farlight 84, THE KING OF FIGHTERS XIII STEAM EDITION, Super, Ball at Work: The Ultimate Speedrun Platformer!.**
-- **Fixed extras video playback in Shadow Warrior 2.**
-- **Fixed freezes in Dinogen Online.**
-- **Improved memory usage when playing videos in 32bit games.**
-- **Fixed missing cursor in IL-2 Sturmovik: Cliffs of Dover Blitz Edition.**
-- **Improved memory usage of Burnout Paradise Remastered and lowered the chances of crashing.**
-- **Fixed video playback in One Finger Death Punch.**
-- **Fixed Hell Yeah! Wrath of the Dead Rabbit crashing when reaching first boss.**
-- **Updated Wine Mono to [9.2.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.2.0)**
+- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, Unity of Command II, Avatar: Frontiers of Pandora (desktop only), Farlight 84, THE KING OF FIGHTERS XIII STEAM EDITION, Super, Ball at Work: The Ultimate Speedrun Platformer!.
+- **Fixed AVPro playback in VRChat.**
+- **Fixed cutscene playback in Iragon games.**
+- **Fixed font rendering in Insanely Twisted Shadow Planet.**
+- **Fixed Burnout Paradise Remastered crashing when an input video device is plugged in.**
+- **Fixed Knowledge, or know Lady crashing about 10 minutes after launch.**
+- **Fixed Once Human crashing when trying to join a server or opening the EULA on fresh Proton prefixes.**
+- **Fixed Ubisoft Connect requiring a manual log in with a new prefix.**
+- **Fixed text not being displayed during the installation of EA Desktop launcher.**
+- **Fixed Warhammer 40,000: Darktide freezing randomly when processing shaders for the cache.**
 - **Fixed 9.0 regressions:**
-  - **Bionic Commando is playable again.**
+  - Alan Wake's American Nightmare's DLC is playable again.
+  - Bionic Commando is playable again.
   - Noita mods no longer fail to update.
   - Battlefield 1 is no longer failing to launch with Nvidia GPUs.
+- Fixed extras video playback in Shadow Warrior 2.
+- Fixed freezes in Dinogen Online.
+- Improved memory usage when playing videos in 32bit games.
+- Fixed missing cursor in IL-2 Sturmovik: Cliffs of Dover Blitz Edition.
+- Improved memory usage of Burnout Paradise Remastered and lowered the chances of crashing.
+- Fixed video playback in One Finger Death Punch.
+- Fixed Hell Yeah! Wrath of the Dead Rabbit crashing when reaching first boss.
+- Updated Wine Mono to [9.2.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.2.0)
 - Fixed SCP Secret Laboratory crashing after a recent game update.
 - Fixed Dinogen Online crashing randomly on start.
 - Added support for Steamworks SDK 1.60.
