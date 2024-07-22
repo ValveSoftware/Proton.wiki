@@ -10,9 +10,9 @@
 - **Fixed Burnout Paradise Remastered crashing when an input video device is plugged in.**
 - **Fixed Knowledge, or know Lady crashing about 10 minutes after launch.**
 - **Fixed Once Human crashing when trying to join a server or opening the EULA on fresh Proton prefixes.**
-- **Fixed Ubisoft Connect requiring a manual log in with a new prefix.**
+- **Fixed Ubisoft Connect requiring a manual log in with a new prefix for games that support this feature.**
 - **Fixed text not being displayed during the installation of EA Desktop launcher.**
-- **Fixed Warhammer 40,000: Darktide freezing randomly when processing shaders for the cache.**
+- **Fixed 9.0-2 regreesion: Warhammer 40,000: Darktide no longer freezes randomly when processing shaders for the cache.**
 - **Fixed 9.0 regressions:**
   - **Alan Wake's American Nightmare's DLC is playable again.**
   - Bionic Commando is playable again.
