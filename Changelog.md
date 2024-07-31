@@ -13,10 +13,10 @@
 - **Fixed video quality of live streamed episodes in Quantum Break.**
 - **Fixed artifacts in Yakuza 4 Remastered opening video.**
 - **Updated vkd3d-shader to [vkd3d-1.12](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-1.12)-89-[g68b7f9df](https://github.com/ValveSoftware/vkd3d/commits/68b7f9df310a27fb8e4ebac48a1452570263ac08/) making the following games playable: Metal Slug, Zombie Gunship Survival, Gods Will Be Watching, The Last Blade.**
+- **Fixed Proton Experimental regression that caused Mafia II to crash on launch.**
 - **Fixed 9.0 regressions:**
   - **Controllers work again in Sonic Forces.**
   - **GRID Autosport and GRID 2 are playable again.**
-  - **Mafia II no longer crashes on launch.**
   - Alan Wake's American Nightmare's DLC is playable again.
   - Bionic Commando is playable again.
   - Noita mods no longer fail to update.
