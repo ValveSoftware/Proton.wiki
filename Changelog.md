@@ -4,7 +4,7 @@
 
 - All changes from [Proton 9.0-2](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-2).
 - Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, Unity of Command II, Avatar: Frontiers of Pandora (desktop only), Farlight 84, THE KING OF FIGHTERS XIII STEAM EDITION, Super, Ball at Work: The Ultimate Speedrun Platformer!.
-- **Fixed connecting with Unreal Insight to games running under Proton.**
+- **Fixed connecting with Unreal Insights to games running under Proton.**
 - **Fixed video playback in Spirit Hunter: NG.**
 - **Fixed "Customize Setup" not working during EA Launcher installation.**
 - **Fixed The Finals not being playable after a recent game update.**
