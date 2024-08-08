@@ -1,22 +1,27 @@
-## Available in Proton Experimental (as of 2024/07/31):
+## Available in Proton Experimental (as of 2024/08/08):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-2](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-2).
-- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, Unity of Command II, Avatar: Frontiers of Pandora (desktop only), Farlight 84, THE KING OF FIGHTERS XIII STEAM EDITION, Super, Ball at Work: The Ultimate Speedrun Platformer!.
-- **Fixed connecting with Unreal Insights to games running under Proton.**
-- **Fixed video playback in Spirit Hunter: NG.**
-- **Fixed "Customize Setup" not working during EA Launcher installation.**
-- **Fixed The Finals not being playable after a recent game update.**
-- **Fixed font rendering in Shady Brook - A Dark Mystery Text Adventure.**
-- **Fixed a crash in Starfield: Creation Kit.**
-- **Fixed video quality of live streamed episodes in Quantum Break.**
-- **Fixed artifacts in Yakuza 4 Remastered opening video.**
-- **Updated vkd3d-shader to [vkd3d-1.12](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-1.12)-89-[g68b7f9df](https://github.com/ValveSoftware/vkd3d/commits/68b7f9df310a27fb8e4ebac48a1452570263ac08/) making the following games playable: Metal Slug, Zombie Gunship Survival, Gods Will Be Watching, The Last Blade.**
-- **Fixed Proton Experimental regression that caused Mafia II to crash on launch.**
-- **Fixed 9.0 regressions:**
-  - **Controllers work again in Sonic Forces.**
-  - **GRID Autosport and GRID 2 are playable again.**
+- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, Unity of Command II, Avatar: Frontiers of Pandora (desktop only), Farlight 84, THE KING OF FIGHTERS XIII STEAM EDITION, Super, Ball at Work: The Ultimate Speedrun Platformer!, **Flatout 3, Banyu Lintar Angin, Owl Observatory Demo, Dinner with an Owl, Sword of Convallaria.**
+- **Added a warning that appears in Proton Log for systems that have low file descriptor limit (e.g. non-systemd distributions).**
+- **Fixed RAID: World War II randomly hanging on start.**
+- **Fixed Strip Fighter ZERO not starting on some setups.**
+- **Fixed Undecember not being playable after a recent game update.**
+- **Fixed Proton Experimental regression that caused Space Engineers to display black screen instead of the into video.**
+- Fixed connecting with Unreal Insights to games running under Proton.
+- Fixed video playback in Spirit Hunter: NG.
+- Fixed "Customize Setup" not working during EA Launcher installation.
+- Fixed The Finals not being playable after a recent game update.
+- Fixed font rendering in Shady Brook - A Dark Mystery Text Adventure.
+- Fixed a crash in Starfield: Creation Kit.
+- Fixed video quality of live streamed episodes in Quantum Break.
+- Fixed artifacts in Yakuza 4 Remastered opening video.
+- Updated vkd3d-shader to [vkd3d-1.12](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-1.12)-89-[g68b7f9df](https://github.com/ValveSoftware/vkd3d/commits/68b7f9df310a27fb8e4ebac48a1452570263ac08/) making the following games playable: Metal Slug, Zombie Gunship Survival, Gods Will Be Watching, The Last Blade.
+- Fixed Proton Experimental regression that caused Mafia II to crash on launch.
+- Fixed 9.0 regressions:**
+  - Controllers work again in Sonic Forces.**
+  - GRID Autosport and GRID 2 are playable again.**
   - Alan Wake's American Nightmare's DLC is playable again.
   - Bionic Commando is playable again.
   - Noita mods no longer fail to update.
