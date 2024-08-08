@@ -8,7 +8,7 @@
 - **Fixed RAID: World War II randomly hanging on start.**
 - **Fixed Strip Fighter ZERO not starting on some setups.**
 - **Fixed Undecember not being playable after a recent game update.**
-- **Fixed Proton Experimental regression that caused Space Engineers to display black screen instead of the into video.**
+- **Fixed Proton Experimental regression that caused Space Engineers to display black screen instead of the intro video.**
 - Fixed connecting with Unreal Insights to games running under Proton.
 - Fixed video playback in Spirit Hunter: NG.
 - Fixed "Customize Setup" not working during EA Launcher installation.
@@ -19,9 +19,9 @@
 - Fixed artifacts in Yakuza 4 Remastered opening video.
 - Updated vkd3d-shader to [vkd3d-1.12](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-1.12)-89-[g68b7f9df](https://github.com/ValveSoftware/vkd3d/commits/68b7f9df310a27fb8e4ebac48a1452570263ac08/) making the following games playable: Metal Slug, Zombie Gunship Survival, Gods Will Be Watching, The Last Blade.
 - Fixed Proton Experimental regression that caused Mafia II to crash on launch.
-- Fixed 9.0 regressions:**
-  - Controllers work again in Sonic Forces.**
-  - GRID Autosport and GRID 2 are playable again.**
+- Fixed 9.0 regressions:
+  - Controllers work again in Sonic Forces.
+  - GRID Autosport and GRID 2 are playable again.
   - Alan Wake's American Nightmare's DLC is playable again.
   - Bionic Commando is playable again.
   - Noita mods no longer fail to update.
