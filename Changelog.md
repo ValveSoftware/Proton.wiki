@@ -8,7 +8,7 @@
 - **Fixed full screen in Dog Brew on Steam Deck.**
 - **Fixed support for BattleServer in Age of Empires II: Definitive Edition.**
 - **Fixed controller support in Clash for Crust.**
-- **Fixed Traditional Chinse font rendering in Mashiroiro Symphony HD -Sana Edition-.**
+- **Fixed Traditional Chinese font rendering in Mashiroiro Symphony HD -Sana Edition-.**
 - **Improved loading times in Pharaoh Rebirth+.**
 - **Fixed newer Unreal Engine games trying to install redistributables on each launch.**
 - **Fixed voice chat in For Honor and UNO.**
