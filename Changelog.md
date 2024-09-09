@@ -15,7 +15,7 @@
 - **Fixed recent experimental regression that caused replugging to not work in Resident Evil 2 and many other games.**
 - **Added a warning in Proton logs when running on system with low [max_map_count](https://github.com/ValveSoftware/Proton/wiki/Requirements#increasing-the-maximum-number-of-memory-map-areas-a-process-may-have).**
 - **Fixed Yakuza 3 and Yakuza 4 not being playable on some setups.**
-- **Fixed Proton 9.0 regression:**
+- **Fixed Proton 9.0 regressions:**
   - **B-17 Flying Fortress is playable again.**
   - **Multiplayer works again in Hotshot Racing.**
   - Controllers work again in Sonic Forces.
