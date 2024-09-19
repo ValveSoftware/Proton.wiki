@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2024/09/09):
+## Available in Proton Experimental (as of 2024/09/19):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
