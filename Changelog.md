@@ -3,7 +3,7 @@
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-2](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-2).
-- Now playable: Onimusha: Warlords, Planet of the Apes: Last Frontier, KinitoPET, Syberia, Zaccaria Pinball, Sleeping Dogs: Definitive Edition, Unity of Command II, Avatar: Frontiers of Pandora (desktop only), Farlight 84, THE KING OF FIGHTERS XIII STEAM EDITION, Super, Ball at Work: The Ultimate Speedrun Platformer!, Flatout 3, Banyu Lintar Angin, Owl Observatory Demo, Dinner with an Owl, Sword of Convallaria, **APB Reloaded.**
+- Now playable: Onimusha: Warlords, **APB Reloaded.**
 - **Fixed Hunt: Showdown 1896 failing to start after a recent game update.**
 - **Fixed full screen in Dog Brew on Steam Deck.**
 - **Fixed support for BattleServer in Age of Empires II: Definitive Edition.**
@@ -18,70 +18,19 @@
 - **Fixed Proton 9.0 regressions:**
   - **B-17 Flying Fortress is playable again.**
   - **Multiplayer works again in Hotshot Racing.**
-  - Controllers work again in Sonic Forces.
-  - GRID Autosport and GRID 2 are playable again.
-  - Alan Wake's American Nightmare's DLC is playable again.
-  - Bionic Commando is playable again.
-  - Noita mods no longer fail to update.
-  - Battlefield 1 is no longer failing to launch with Nvidia GPUs.
-- Added a warning that appears in Proton Log for systems that have low file descriptor limit (e.g. non-systemd distributions).
-- Fixed RAID: World War II randomly hanging on start.
-- Fixed Strip Fighter ZERO not starting on some setups.
-- Fixed Undecember not being playable after a recent game update.
-- Fixed Proton Experimental regression that caused Space Engineers to display black screen instead of the intro video.
-- Fixed connecting with Unreal Insights to games running under Proton.
-- Fixed video playback in Spirit Hunter: NG.
-- Fixed "Customize Setup" not working during EA Launcher installation.
-- Fixed The Finals not being playable after a recent game update.
-- Fixed font rendering in Shady Brook - A Dark Mystery Text Adventure.
-- Fixed a crash in Starfield: Creation Kit.
-- Fixed video quality of live streamed episodes in Quantum Break.
-- Fixed artifacts in Yakuza 4 Remastered opening video.
-- Updated vkd3d-shader to [vkd3d-1.12](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-1.12)-89-[g68b7f9df](https://github.com/ValveSoftware/vkd3d/commits/68b7f9df310a27fb8e4ebac48a1452570263ac08/) making the following games playable: Metal Slug, Zombie Gunship Survival, Gods Will Be Watching, The Last Blade.
-- Fixed Proton Experimental regression that caused Mafia II to crash on launch.
-- Fixed AVPro playback in VRChat.
-- Fixed cutscene playback in Iragon games.
-- Fixed font rendering in Insanely Twisted Shadow Planet.
-- Fixed Burnout Paradise Remastered crashing when an input video device is plugged in.
-- Fixed Knowledge, or know Lady crashing about 10 minutes after launch.
-- Fixed Once Human crashing when trying to join a server or opening the EULA on fresh Proton prefixes.
-- Fixed Ubisoft Connect requiring a manual log in with a new prefix with Far Cry 3 Blood Dragon (some other games may still suffer from that similarly as on Windows with a clean Ubisoft Connect install).
-- Fixed text not being displayed during the installation of EA Desktop launcher.
-- Fixed 9.0-2 regreesion: Warhammer 40,000: Darktide no longer freezes randomly when processing shaders for the cache.
-- Fixed extras video playback in Shadow Warrior 2.
-- Fixed freezes in Dinogen Online.
-- Improved memory usage when playing videos in 32bit games.
-- Fixed missing cursor in IL-2 Sturmovik: Cliffs of Dover Blitz Edition.
-- Improved memory usage of Burnout Paradise Remastered and lowered the chances of crashing.
-- Fixed video playback in One Finger Death Punch.
-- Fixed Hell Yeah! Wrath of the Dead Rabbit crashing when reaching first boss.
-- Updated Wine Mono to [9.2.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.2.0)
-- Fixed SCP Secret Laboratory crashing after a recent game update.
-- Fixed Dinogen Online crashing randomly on start.
-- Added support for Steamworks SDK 1.60.
-- Enabled Xalia for MultiVersus - prerequisite installation can now be done with a controller.
-- Fixed FINAL FANTASY XII THE ZODIAC AGE displaying white screen on launch on Steam Deck OLED.
-- Fixed microphone not working with Helldivers 2 after a recent game update.
-- Improved loading time of Arcanum.
-- Updated dxvk-nvapi to help with Ghost of Tsushima performance on 4000 series Nvidia GPUs.
-- Fixed License Agreement not displaying correctly in Romance of the Three Kingdoms [JP].
-- Fixed Antenna, A Raven Monologue, YUT YUT freezing on OLED Decks.
-- Improved support for workshop levels in Zeepkist.
-- Fixed Yakuza Kiwami not working on certain setups using very long library paths.
-- Improved microphone support with Squad.
-- Improved language support for Guild Wars 2.
+- Added a warning in Proton logs when running on system with low max_map_count.
+- Fixed Yakuza 3 and Yakuza 4 not being playable on some setups.
+- Added hack to allow Steam Overlay to function with EAC EOS games.
 - Fixed issue causing no audio being played while Microsoft Flight Simulator displays developers logos.
-- Added support for D3D12 in OpenXR.
-- Fixed Halo Infinite rendering using a weird resolution on a Steam Deck.
-- Added raw HID support for VKB Gunfighter SCG.
+- Enabled Xalia for MultiVersus - prerequisite installation can now be done with a controller.
 - Fixed video playback in Twisted Sails.
-- Enable controller support in the launchers of Fallout 3 (standard and GOTY edition) via [Xalia](https://github.com/madewokherd/xalia/tree/main).
-- Fixed garbled videos in The Finals.
-- Fixed main menu not looping correctly in Call of Cthulhu.
+- Fixed extras video playback in Shadow Warrior 2.
 - Fixed green stripe in GreedFall video playback.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
-- Implemented English speech recognition for Phasmophobia.
 - Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
+- Fixed garbled videos in The Finals.
+- Fixed Knowledge, or know Lady crashing about 10 minutes after launch.
+- Implemented English speech recognition for Phasmophobia.
 - Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
 
 ## Available in Proton 9.0
