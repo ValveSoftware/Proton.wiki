@@ -2,7 +2,7 @@
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
-- All changes from [Proton 9.0-2](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-2).
+- All changes from [Proton 9.0-3](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-3).
 - Now playable: Onimusha: Warlords, **APB Reloaded.**
 - **Fixed Hunt: Showdown 1896 failing to start after a recent game update.**
 - **Fixed full screen in Dog Brew on Steam Deck.**
