@@ -1,15 +1,26 @@
-## Available in Proton Experimental (as of 2024/09/19):
+## Available in Proton Experimental (as of 2024-10-07):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-3](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-3).
-- Now playable: Onimusha: Warlords, APB Reloaded, **Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only).**
-- **Fixed multiplayer in SpellForce 3: Versus Edition.**
-- **Fixed font rendering in SpellForce 3: Versus Edition.**
-- **Fixed mod support in DOOM Eternal.**
-- **Fixed Yakuza 6 crash when trying playing Puyo Puyo mini-game.**
-- **Improved video playback in March of Empires and Devil May Cry 3 Special Edition.**
-- **Updated Wine Mono to [9.3.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.3.0).**
+- Now playable: Onimusha: Warlords, APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), **Test Drive Unlimited Solar Crown**.
+- **Updated Xalia to [0.4.4](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.4) and enabled it for Trackmania United Forever, Trackmania Nations Forever, Oddworld: Stranger's Wrath HD, Fallout: New Vegas, and WARRIORS ALL-STARS.**
+- **Fixed Proton Experimental regressions:**
+  - **Shadow of the Tomb Raider is playable again in DX12 mode.**
+- **Fixed Final Fantasy XVI having low FPS due to excessive DLL lookup.**
+- **Fixed Final Fantasy XVI not showing displays in settings.**
+- **Fixed Mary Skelter 2 stuttering on launch.**
+- **Fixed Unreal Engine Crash Report Client not launching properly.**
+- **Fixed Proton 9.0 regressions:**
+  - **Fablecraft is playable again.**
+  - B-17 Flying Fortress is playable again.
+  - Multiplayer works again in Hotshot Racing.
+- Fixed multiplayer in SpellForce 3: Versus Edition.
+- Fixed font rendering in SpellForce 3: Versus Edition.
+- Fixed mod support in DOOM Eternal.
+- Fixed Yakuza 6 crash when trying playing Puyo Puyo mini-game.
+- Improved video playback in March of Empires and Devil May Cry 3 Special Edition.
+- Updated Wine Mono to [9.3.0](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.3.0).
 - Fixed Hunt: Showdown 1896 failing to start after a recent game update.
 - Fixed full screen in Dog Brew on Steam Deck.
 - Fixed support for BattleServer in Age of Empires II: Definitive Edition.
@@ -21,9 +32,6 @@
 - Fixed recent experimental regression that caused replugging to not work in Resident Evil 2 and many other games.
 - Added a warning in Proton logs when running on system with low [max_map_count](https://github.com/ValveSoftware/Proton/wiki/Requirements#increasing-the-maximum-number-of-memory-map-areas-a-process-may-have).
 - Fixed Yakuza 3 and Yakuza 4 not being playable on some setups.
-- Fixed Proton 9.0 regressions:
-  - B-17 Flying Fortress is playable again.
-  - Multiplayer works again in Hotshot Racing.
 - Added a warning in Proton logs when running on system with low max_map_count.
 - Fixed Yakuza 3 and Yakuza 4 not being playable on some setups.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
