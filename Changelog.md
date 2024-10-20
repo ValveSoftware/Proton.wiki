@@ -36,9 +36,6 @@
 - Fixed recent experimental regression that caused replugging to not work in Resident Evil 2 and many other games.
 - Added a warning in Proton logs when running on system with low [max_map_count](https://github.com/ValveSoftware/Proton/wiki/Requirements#increasing-the-maximum-number-of-memory-map-areas-a-process-may-have).
 - Fixed Yakuza 3 and Yakuza 4 not being playable on some setups.
-- Added a warning in Proton logs when running on system with low max_map_count.
-- Fixed Yakuza 3 and Yakuza 4 not being playable on some setups.
-- Added hack to allow Steam Overlay to function with EAC EOS games.
 - Fixed issue causing no audio being played while Microsoft Flight Simulator displays developers logos.
 - Enabled Xalia for MultiVersus - prerequisite installation can now be done with a controller.
 - Fixed video playback in Twisted Sails.
