@@ -40,9 +40,7 @@
 - Enabled Xalia for MultiVersus - prerequisite installation can now be done with a controller.
 - Fixed video playback in Twisted Sails.
 - Fixed extras video playback in Shadow Warrior 2.
-- Fixed green stripe in GreedFall video playback.
 - Added hack to allow Steam Overlay to function with EAC EOS games.
-- Fixed cutscenes freezing in Bloodstained: Ritual of the Night.
 - Fixed garbled videos in The Finals.
 - Fixed Knowledge, or know Lady crashing about 10 minutes after launch.
 - Implemented English speech recognition for Phasmophobia.
