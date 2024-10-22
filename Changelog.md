@@ -3,7 +3,7 @@
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-3](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-3).
-- Now playable: Onimusha: Warlords, APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, **Hard Chip Demo, Conqueror's Blade**.
+- Now playable: APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, **Hard Chip Demo, Conqueror's Blade**.
 - **Fixed playback of videos in The Curse of Brotherhood.**
 - **Fixed FPS drops in Red Dead Redemption 2 when keys are pressed.**
 - **Fixed Korean input in Diablo IV.**
