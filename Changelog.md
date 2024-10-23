@@ -1,13 +1,24 @@
-## Available in Proton Experimental (as of 2024-10-18):
+## Available in Proton Experimental (as of 2024-10-23):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-3](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-3).
-- Now playable: APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, **Hard Chip Demo, Conqueror's Blade**.
-- **Fixed playback of videos in The Curse of Brotherhood.**
-- **Fixed FPS drops in Red Dead Redemption 2 when keys are pressed.**
-- **Fixed Korean input in Diablo IV.**
-- **Fixed EA Desktop App setup not being configurable.**
+- Now playable: APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, Hard Chip Demo, Conqueror's Blade.
+- **Switched to a new media source implementations ([see this for details/issues](https://github.com/ValveSoftware/Proton/issues/8186)) that fixes or improves video playback in:**
+   - **Gal\*Gun 2**
+   - **SOULCALIBUR VI**
+   - **Call of Cthulhu**
+   - **All-Star Fruit Racing**
+   - **Greedfall**
+   - **Onimusha: Warlords**
+   - **Bloodstained: Ritual of the Night**
+   - **Indigo Park: Chapter 1**
+   - **Agony Unrated**
+   - **TELEFORUM**
+- Fixed playback of videos in The Curse of Brotherhood.
+- Fixed FPS drops in Red Dead Redemption 2 when keys are pressed.
+- Fixed Korean input in Diablo IV.
+- Fixed EA Desktop App setup not being configurable.
 - Updated Xalia to [0.4.4](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.4) and enabled it for Trackmania United Forever, Trackmania Nations Forever, Oddworld: Stranger's Wrath HD, Fallout: New Vegas, and WARRIORS ALL-STARS.**
 - Fixed Proton Experimental regressions:**
   - Shadow of the Tomb Raider is playable again in DX12 mode.
