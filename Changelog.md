@@ -1,35 +1,46 @@
-## Available in Proton Experimental (as of 2024-10-23):
+## Available in Proton Experimental (as of 2024-11-12):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-3](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-3).
-- Now playable: APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, Hard Chip Demo, Conqueror's Blade.
-- **Switched to a new media source implementations ([see this for details/issues](https://github.com/ValveSoftware/Proton/issues/8186)) that fixes or improves video playback in:**
-   - **Gal\*Gun 2**
-   - **SOULCALIBUR VI**
-   - **Call of Cthulhu**
-   - **All-Star Fruit Racing**
-   - **Greedfall**
-   - **Onimusha: Warlords**
-   - **Bloodstained: Ritual of the Night**
-   - **Indigo Park: Chapter 1**
-   - **Agony Unrated**
-   - **TELEFORUM**
+- Now playable: APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, Hard Chip Demo, Conqueror's Blade, **ScarQuest.**
+- **Fixed single player game not working in Star Wars - Jedi Knight II: Jedi Outcast.**
+- **Fixed Hard Reset Redux crashing with AMD GPUs.**
+- **Fixed Dragon Age: The Veilguard displaying a warning about being installed on a spinning drive.**
+- **Added support for NVIDIA Optical Flow API and DLSS 3 Frame Generation.**
+- **Fixed Astral Ascent hanging when unplugging a controller.**
+- **Fixed keyboard input in Rivals of Aether II.**
+- **Fixed Proton not setting priorities correctly for new threads.**
+- **Fixed Dark and Darker not being playable after a game update.**
+- **Fixed Skull and Bones not exiting cleanly on systems with a Nvidia GPU.**
+- **Fixed Proton Experimental regressions:**
+   - **Moero Chronicle is playable again.**
+- **Fixed Proton 9.0 regressions:**
+   - **I Expect You To Die is playable again.**
+   - **Star Wars: Knights of the Old Republic no longer launches to a black screen when in fullscreen mode.**
+  - Fablecraft is playable again.
+  - B-17 Flying Fortress is playable again.
+  - Multiplayer works again in Hotshot Racing.
+- Switched to a new media source implementations ([see this for details/issues](https://github.com/ValveSoftware/Proton/issues/8186)) that fixes or improves video playback in:
+   - Gal\*Gun 2
+   - SOULCALIBUR VI
+   - Call of Cthulhu
+   - All-Star Fruit Racing
+   - Greedfall
+   - Onimusha: Warlords
+   - Bloodstained: Ritual of the Night
+   - Indigo Park: Chapter 1
+   - Agony Unrated
+   - TELEFORUM
 - Fixed playback of videos in The Curse of Brotherhood.
 - Fixed FPS drops in Red Dead Redemption 2 when keys are pressed.
 - Fixed Korean input in Diablo IV.
 - Fixed EA Desktop App setup not being configurable.
 - Updated Xalia to [0.4.4](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.4) and enabled it for Trackmania United Forever, Trackmania Nations Forever, Oddworld: Stranger's Wrath HD, Fallout: New Vegas, and WARRIORS ALL-STARS.**
-- Fixed Proton Experimental regressions:**
-  - Shadow of the Tomb Raider is playable again in DX12 mode.
 - Fixed Final Fantasy XVI having low FPS due to excessive DLL lookup.
 - Fixed Final Fantasy XVI not showing displays in settings.
 - Fixed Mary Skelter 2 stuttering on launch.
 - Fixed Unreal Engine Crash Report Client not launching properly.
-- Fixed Proton 9.0 regressions:
-  - Fablecraft is playable again.
-  - B-17 Flying Fortress is playable again.
-  - Multiplayer works again in Hotshot Racing.
 - Fixed multiplayer in SpellForce 3: Versus Edition.
 - Fixed font rendering in SpellForce 3: Versus Edition.
 - Fixed mod support in DOOM Eternal.
