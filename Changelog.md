@@ -4,7 +4,7 @@
 
 - All changes from [Proton 9.0-3](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-3).
 - Now playable: APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, Hard Chip Demo, Conqueror's Blade, ScarQuest, Disgaea 4 Complete+, Soul Interface, **VIDEO GAME (924310).**
-- **Included initial work on speech synthesis - requires manual installation of [Proton Voice Files](steam://install/3086180), confirmed to work with Infinite Stars - The Visual Novel.**
+- **Included initial work on speech synthesis - requires manual installation of Proton Voice Files (<steam://install/3086180>), confirmed to work with Infinite Stars - The Visual Novel.**
 - **Fixed Star Wars Outlaws not being playable on some setups.**
 - **Fixed Hell Let Loose crashing when joining a server after a recent game update.**
 - **Fixed Rivals of Aether II crashing with Intel GPUs.**
