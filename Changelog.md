@@ -1,20 +1,31 @@
-## Available in Proton Experimental (as of 2024-11-25):
+## Available in Proton Experimental (as of 2024-12-09):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-3](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-3).
-- Now playable: APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, Hard Chip Demo, Conqueror's Blade, ScarQuest, **Disgaea 4 Complete+, Soul Interface.**
-- **Fixed Shadow Warrior crashing with AMD GPUs.**
-- **Fixed recent experimental regressions:**
-   - **Fall Guys is playable again.**
-   - **It's possible to interact with The Elder Scrolls IV: Oblivion and Fallout: New Vegas launchers using mouse.**
-   - **Videos play correctly again in Resident Evil 7 Biohazard and Resident Evil Village.**
-- **Fixed various crashes affecting Final Fantasy XIV launcher.**
-- **Fixed broken account creation in Final Fantasy XIV.**
-- **Fixed Chromacell not being playable on AMD GPUs.**
-- **Fixed trigger buttons not registering in I Expect You To Die.**
-- **Fixed Proton 9.0 regressions:**
-   - **Games now launch on the correct screen on setups with multiple monitors connected to multiple GPUs.**
+- Now playable: APB Reloaded, Total War: SHOGUN 2, Welcome to Dustown, Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay), Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only), Test Drive Unlimited Solar Crown, Hard Chip Demo, Conqueror's Blade, ScarQuest, Disgaea 4 Complete+, Soul Interface, **VIDEO GAME (924310).**
+- **Included initial work on speech synthesis - requires manual installation of [Proton Voice Files](steam://install/3086180), confirmed to work with Infinite Stars - The Visual Novel.**
+- **Fixed Star Wars Outlaws not being playable on some setups.**
+- **Fixed Hell Let Loose crashing when joining a server after a recent game update.**
+- **Fixed Rivals of Aether II crashing with Intel GPUs.**
+- **Fixed fullscreen mode in The Bright Star Of Seraph-Katis.**
+- **Improved video playback in Max: The Curse of Brotherhood.**
+- **Fixed Dread X Collection 3 Bete Grise minigame.**
+- **Fixed Proton Experimental regressions:**
+   - **Progressbar95 no longer has crackling audio when using mouse.**
+   - **Hell Let Loose again plays audio when showing developer logos.**
+   - **Sakuna: Of Rice and Ruin no longer requries constant mouse movement to progress.**
+   - **Fixed Ghostbusters: The Video Game Remastered crashing when playing some of the HD bonus videos.**
+- **Fixed CPU topology override issues on machines with more than 32 logical cores.**
+- **Added support for game mods that load via custom dinput8.dll.**
+- **Fixed Space Engineers not registering trigger input with controllers.**
+- Fixed Shadow Warrior crashing with AMD GPUs.
+- Fixed various crashes affecting Final Fantasy XIV launcher.
+- Fixed broken account creation in Final Fantasy XIV.
+- Fixed Chromacell not being playable on AMD GPUs.
+- Fixed trigger buttons not registering in I Expect You To Die.
+- **Fixed Proton 9.0 regressions:
+   - Games now launch on the correct screen on setups with multiple monitors connected to multiple GPUs.
    - I Expect You To Die is playable again.
    - Star Wars: Knights of the Old Republic no longer launches to a black screen when in fullscreen mode.
    - Fablecraft is playable again.
