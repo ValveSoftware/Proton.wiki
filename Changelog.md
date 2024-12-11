@@ -89,6 +89,77 @@
 
 ## Available in Proton 9.0
 
+###### 9.0-4:
+
+- Now playable:
+  - APB Reloaded
+  - Conqueror's Blade
+  - Cube Hero Odyssey
+  - Disgaea 4 Complete+
+  - Hard Chip Demo
+  - ScarQuest
+  - Sniper Elite: Nazi Zombie Army 2 (AMD GPUs only)
+  - Test Drive Unlimited Solar Crown
+  - Total War: SHOGUN 2
+  - Warhammer 40k: Space Marine 2 (requires disabled Steam Overlay)
+  - Welcome to Dustown
+- Fixed Hell Let Loose crashing when joining a server after a recent game update.
+- Fixed Final Fantasy XVI having low FPS due to excessive DLL lookup.
+- Fixed Final Fantasy XVI not showing displays in settings.
+- Fixed keyboard input in Rivals of Aether II.
+- Fixed Chromacell crashing on launch on AMD GPUs.
+- Added support for NVIDIA Optical Flow API and DLSS 3 Frame Generation.
+- Fixed Dragon Age: The Veilguard displaying a warning about being installed on a spinning drive.
+- Fixed Crazy Taxi randomly crashing when starting a game.
+- Added a warning in Proton logs when running on system with low [max_map_count](https://github.com/ValveSoftware/Proton/wiki/Requirements#increasing-the-maximum-number-of-memory-map-areas-a-process-may-have).
+- Fixed single player game not working in Star Wars - Jedi Knight II: Jedi Outcast.
+- Fixed Hard Reset Redux and Shadow Warrior crashing with AMD GPUs.
+- Fixed Skull and Bones not exiting cleanly on systems with Nvidia GPUs.
+- Fixed Dark and Darker not being playable after a game update.
+- Fixed EA Desktop App setup not being configurable.
+- Improved video playback in March of Empires and Devil May Cry 3 Special Edition.
+- Fixed trigger buttons not registering in I Expect You To Die.
+- Fixed Proton 9.0 regressions:
+  - Multiplayer works again in Hotshot Racing.
+  - Fablecraft is playable again.
+  - I Expect You To Die is playable again.
+  - Star Wars: Knights of the Old Republic no longer launches to a black screen when in fullscreen mode.
+  - Marlow Briggs and the Mask of Death is playable again.
+  - B-17 Flying Fortress - The Mighty 8th: Redux is playable again.
+  - Games now launch on the correct screen on setups with multiple monitors connected to multiple GPUs.
+- Fixed Yakuza 3 Remastered and Yakuza 4 Remastered not being playable on some setups.
+- Fixed Yakuza 6 crash when trying playing Puyo Puyo mini-game.
+- Fixed Knowledge, or know Lady crashing about 10 minutes after launch.
+- Fixed multiplayer in SpellForce 3: Versus Edition.
+- Fixed font rendering in SpellForce 3: Versus Edition.
+- Fixed mod support in DOOM Eternal.
+- Fixed Mary Skelter 2 stuttering on launch.
+- Fixed The Finals not starting with non-English locale.
+- Fixed Traditional Chinese font rendering in Mashiroiro Symphony HD -Sana Edition-.
+- Fixed Korean input in Diablo IV.
+- Fixed newer Unreal Engine games trying to install redistributables on each launch.
+- Fixed Astral Ascent hanging when unplugging a controller.
+- Fixed playback of videos in Max: The Curse of Brotherhood.
+- Fixed controller support in Clash for Crust.
+- Fixed FPS drops in Red Dead Redemption 2 when keys are pressed.
+- Fixed Hunt: Showdown 1896 failing to start after a recent game update.
+- Fixed full screen in Dog Brew on Steam Deck.
+- Fixed support for BattleServer in Age of Empires II: Definitive Edition.
+- Fixed voice chat in For Honor and UNO.
+- Fixed Proton not setting priorities correctly for new threads.
+- Fixed Unreal Engine Crash Report Client not launching properly.
+- Improved loading times in Pharaoh Rebirth+.
+- Fixed missing icons in Age of Mythology: Retold.
+- Fixed video playback in March of Empires.
+- Improved performance in Blood Strike.
+- Enabled Xalia for MultiVersus - prerequisite installation can now be done with a controller.
+- Updated Xalia to [0.4.4](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.4) and enabled it for Trackmania United Forever, Trackmania Nations Forever, Oddworld: Stranger's Wrath HD, Fallout: New Vegas, and WARRIORS ALL-STARS.
+- Updated Wine Mono to [9.3.1](https://github.com/madewokherd/wine-mono/releases/tag/wine-mono-9.3.1).
+- Updated dxvk to [v2.5.1](https://github.com/doitsujin/dxvk/releases/tag/v2.5.1) + [a regression fix](https://github.com/doitsujin/dxvk/commit/d96fa54080320e9b63227e76124ffa50a927ced2).
+- Updated dxvk-nvapi to [v0.7.1](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.7.1)-94-g[afb59a8e841b](https://github.com/jp7677/dxvk-nvapi/commits/afb59a8e841b0ad561250327eb6a370b925c5f03/).
+- Updated vkd3d-proton to [v2.13-241](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.13)-g[4fd7d3ab3d35](https://github.com/HansKristian-Work/vkd3d-proton/commits/4fd7d3ab3d35/).
+- Updated vkd3d-shader to [vkd3d-1.14](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-1.14) + [a hack](https://github.com/ValveSoftware/vkd3d/commit/function-overload-hack-2024-11-21).
+
 ###### 9.0-3:
 
 - Now playable:
