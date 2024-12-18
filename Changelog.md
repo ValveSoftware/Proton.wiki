@@ -1,24 +1,23 @@
-## Available in Proton Experimental (as of 2024-12-09):
+## Available in Proton Experimental (as of 2024-12-18):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-4](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-4).
-- Now playable: Soul Interface, **VIDEO GAME (924310).**
-- **Included initial work on speech synthesis - requires manual installation of Proton Voice Files (<steam://install/3086180>), confirmed to work with Infinite Stars - The Visual Novel.**
-- **Fixed Star Wars Outlaws not being playable on some setups.**
-- **Fixed Hell Let Loose crashing when joining a server after a recent game update.**
-- **Fixed Rivals of Aether II crashing with Intel GPUs.**
-- **Fixed fullscreen mode in The Bright Star Of Seraph-Katis.**
-- **Improved video playback in Max: The Curse of Brotherhood.**
-- **Fixed Dread X Collection 3 Bete Grise minigame.**
-- **Fixed Proton Experimental regressions:**
-   - **Progressbar95 no longer has crackling audio when using mouse.**
-   - **Hell Let Loose again plays audio when showing developer logos.**
-   - **Sakuna: Of Rice and Ruin no longer requries constant mouse movement to progress.**
-   - **Fixed Ghostbusters: The Video Game Remastered crashing when playing some of the HD bonus videos.**
-- **Fixed CPU topology override issues on machines with more than 32 logical cores.**
-- **Added support for game mods that load via custom dinput8.dll.**
-- **Fixed Space Engineers not registering trigger input with controllers.**
+- Now playable: Soul Interface, VIDEO GAME (924310), **Willful, X Rebirth VR Edition.**
+- **Fixed VR mode in Evochron Legacy SE.**
+- **Fixed Nioh: Complete Edition hanging on a black screen when skipping videos.**
+- **Improved situation with Final Fantasy XIV launcher randomly erroring out during game download.**
+- **Fixed video playback in ATRI - My Dear Moments-.**
+- Included initial work on speech synthesis - requires manual installation of Proton Voice Files (<steam://install/3086180>), confirmed to work with Infinite Stars - The Visual Novel.
+- Fixed Star Wars Outlaws not being playable on some setups.
+- Fixed Hell Let Loose crashing when joining a server after a recent game update.
+- Fixed Rivals of Aether II crashing with Intel GPUs.
+- Fixed fullscreen mode in The Bright Star Of Seraph-Katis.
+- Improved video playback in Max: The Curse of Brotherhood.
+- Fixed Dread X Collection 3 Bete Grise minigame.
+- Fixed CPU topology override issues on machines with more than 32 logical cores.
+- Added support for game mods that load via custom dinput8.dll.
+- Fixed Space Engineers not registering trigger input with controllers.
 - Fixed various crashes affecting Final Fantasy XIV launcher.
 - Fixed broken account creation in Final Fantasy XIV.
 - Switched to a new media source implementations ([see this for details/issues](https://github.com/ValveSoftware/Proton/issues/8186)) that fixes or improves video playback in:
