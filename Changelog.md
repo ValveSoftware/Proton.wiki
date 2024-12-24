@@ -1,13 +1,20 @@
-## Available in Proton Experimental (as of 2024-12-18):
+## Available in Proton Experimental (as of 2024-12-24):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-4](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-4).
-- Now playable: Soul Interface, VIDEO GAME (924310), **Willful, X Rebirth VR Edition.**
-- **Fixed VR mode in Evochron Legacy SE.**
-- **Fixed Nioh: Complete Edition hanging on a black screen when skipping videos.**
-- **Improved situation with Final Fantasy XIV launcher randomly erroring out during game download.**
-- **Fixed video playback in ATRI - My Dear Moments-.**
+- Now playable: Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, **Black Ink, Factorio.**
+- **Improved rendering of Marvel Rivals launcher.**
+- **Fixed Experimental regressions causing a black screen when using CRT shader in Eastward.**
+- **Fixed Marvel Rivals displaying OS/drivers out of date warning.**
+- **Fixed graphics scaling in Master Magistrate (Proton 9.0-2 regression).**
+- **Fixed Simulakros and Assassin's Creed Syndicate not launching on AMD systems due to NVAPI presence.**
+- **Enabled [Xalia](https://github.com/madewokherd/xalia/) for Overlord, The TakeOver, Floppy Heroes, Whiskered Away, Himno, Survirus, The Adventure of Ninomae Ina'nis.**
+- **Updated Xalia to [0.4.5](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.5).**
+- Fixed VR mode in Evochron Legacy SE.
+- Fixed Nioh: Complete Edition hanging on a black screen when skipping videos.
+- Improved situation with Final Fantasy XIV launcher randomly erroring out during game download.
+- Fixed video playback in ATRI - My Dear Moments-.
 - Included initial work on speech synthesis - requires manual installation of Proton Voice Files (<steam://install/3086180>), confirmed to work with Infinite Stars - The Visual Novel.
 - Fixed Star Wars Outlaws not being playable on some setups.
 - Fixed Hell Let Loose crashing when joining a server after a recent game update.
