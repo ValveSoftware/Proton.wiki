@@ -1,15 +1,18 @@
-## Available in Proton Experimental (as of 2025-01-15):
+## Available in Proton Experimental (as of 2025-01-22):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-4](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-4).
-- Now playable: Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, Black Ink, Factorio.
-- **Fixed Stalker 2, The Axis Unseen, Beyond Handwell, Marvel Rivals, The Finals, Creatures of Ava crashing with Intel GPUs.**
-- **Fixed Marvel Rivals crashing on non-Steam Deck devices after a recent game update.**
-- **Fixed Sea of Thieves Xbox login window not working.**
-- **Fixed interface elements in Disney Epic Mickey 2: The Power of Two showing as solid green color.**
+- Now playable: Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, Black Ink, Factorio, **Stronghold Crusader: Definitive Edition Demo, Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator**.
+- **Fixed non-Steam battle.net installations.**
+- **Fixed desync issue with 60FPS AVPro videos in VRChat.**
+- Fixed Stalker 2, The Axis Unseen, Beyond Handwell, Marvel Rivals, The Finals, Creatures of Ava crashing with Intel GPUs.
+- Fixed Marvel Rivals crashing on non-Steam Deck devices after a recent game update.
+- Fixed Sea of Thieves Xbox login window not working.
+- Fixed interface elements in Disney Epic Mickey 2: The Power of Two showing as solid green color.
 - **Fixed Proton 9 regressions:**
-    - **Overcooked! All You Can Eat works with more than one controller again.**
+    - Overcooked! All You Can Eat works with more than one controller again.
+    - **Fixed performance degradation in Dirt Rally 2.**
 - Fixed Killsquad freezing on character selection screen.
 - Improved rendering of Marvel Rivals launcher.
 - Fixed Experimental regressions causing a black screen when using CRT shader in Eastward.
