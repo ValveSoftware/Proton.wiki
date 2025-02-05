@@ -13,11 +13,9 @@
 - Fixed Sea of Thieves Xbox login window not working.
 - Fixed interface elements in Disney Epic Mickey 2: The Power of Two showing as solid green color.
 - Fixed Proton 9 regressions:
-    - Overcooked! All You Can Eat works with more than one controller again.
     - Fixed performance degradation in Dirt Rally 2.
 - Fixed Killsquad freezing on character selection screen.
 - Improved rendering of Marvel Rivals launcher.
-- Fixed Experimental regressions causing a black screen when using CRT shader in Eastward.
 - Fixed Marvel Rivals displaying OS/drivers out of date warning.
 - Fixed graphics scaling in Master Magistrate (Proton 9.0-2 regression).
 - Fixed Simulakros and Assassin's Creed Syndicate not launching on AMD systems due to NVAPI presence.
@@ -28,7 +26,6 @@
 - Improved situation with Final Fantasy XIV launcher randomly erroring out during game download.
 - Fixed video playback in ATRI - My Dear Moments-.
 - Included initial work on speech synthesis - requires manual installation of Proton Voice Files (<steam://install/3086180>), confirmed to work with Infinite Stars - The Visual Novel.
-- Fixed Star Wars Outlaws not being playable on some setups.
 - Fixed Hell Let Loose crashing when joining a server after a recent game update.
 - Fixed Rivals of Aether II crashing with Intel GPUs.
 - Fixed fullscreen mode in The Bright Star Of Seraph-Katis.
