@@ -3,7 +3,7 @@
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-4](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-4).
-- **Now playable:** Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, Black Ink, Factorio, Stronghold Crusader: Definitive Edition Demo, Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator, Sniper Elite: Nazi Zombie Army.
+- Now playable: Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, Black Ink, Factorio, Stronghold Crusader: Definitive Edition Demo, Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator, Sniper Elite: Nazi Zombie Army.
 - **Renabled nvapi for Neverwinter, Star Trek Online and Champions Online.**
 - **Fixed Deviator crashing with AMD GPUs shortly after launching.**
 - **Fixed Supermarket Together not detecting DLC on some systems.**
