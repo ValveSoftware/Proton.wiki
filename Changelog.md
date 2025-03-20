@@ -1,14 +1,18 @@
-## Available in Proton Experimental (as of 2025-03-06):
+## Available in Proton Experimental (as of 2025-03-20):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-4](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-4).
 - Now playable: Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, Black Ink, Factorio, Stronghold Crusader: Definitive Edition Demo, Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator, Sniper Elite: Nazi Zombie Army.
-- **Renabled nvapi for Neverwinter, Star Trek Online and Champions Online.**
-- **Fixed Deviator crashing with AMD GPUs shortly after launching.**
-- **Fixed Supermarket Together not detecting DLC on some systems.**
-- **Fixed Proton sometimes creating an empty window when running via XWayland.**
-- **Fixed touch not working correctly in menus of No Man's Sky.**
+- **Fixed Grand Theft Auto V Enhanced crashing on launch.**
+- **Fixed The Finals crashing after a recent game update. (previously in Proton Hotfix)**
+- **Fixed Warhammer: Vermintide 2 showing prerequsite installer on every launch.**
+- **Added Steamworks SDK 1.62 support.**
+- Renabled nvapi for Neverwinter, Star Trek Online and Champions Online.
+- Fixed Deviator crashing with AMD GPUs shortly after launching.
+- Fixed Supermarket Together not detecting DLC on some systems.
+- Fixed Proton sometimes creating an empty window when running via XWayland.
+- Fixed touch not working correctly in menus of No Man's Sky.
 - Fixed input not working with Studio System : Guardian Angel. (previously in Proton Hotfix)
 - Fixed The Finals crashing after a recent game update. (previously in Proton Hotfix)
 - Fixed Proton 9 regressions:
