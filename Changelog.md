@@ -1,13 +1,25 @@
-## Available in Proton Experimental (as of 2025-03-20):
+## Available in Proton Experimental (as of 2025-04-04):
 
 **Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
 
 - All changes from [Proton 9.0-4](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-4).
-- Now playable: Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, Black Ink, Factorio, Stronghold Crusader: Definitive Edition Demo, Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator, Sniper Elite: Nazi Zombie Army.
-- **Fixed Grand Theft Auto V Enhanced crashing on launch.**
-- **Fixed The Finals crashing after a recent game update. (previously in Proton Hotfix)**
-- **Fixed Warhammer: Vermintide 2 showing prerequsite installer on every launch.**
-- **Added Steamworks SDK 1.62 support.**
+- Now playable: Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, Black Ink, Factorio, Stronghold Crusader: Definitive Edition Demo, Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator, Sniper Elite: Nazi Zombie Army, **MySims Kingdom, STAR OCEAN THE DIVINE FORCE.**
+- **Reinstated hack from Proton 7 that helped with SpellForce: Platinum Edition, NieR: Automata, Sekiro: Shadows Die Twice and DARK SOULS III crashing with monitors exposing too many possible resolutions.**
+- **Fixed XCOM 2 erroring out when trying to connect to my2K.**
+- **Fixed network issues in Hunt: Showdown 1896 after a recent game update.**
+- **Fixed Grand Theft Auto V Enhanced launcher hang.**
+- **Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs.**
+- **Fixed Grand Theft Auto V Enhanced not being able to be uninstalled via Steam.**
+- **Fixed cursor not working in the menu of Amerzone: The Explorer's Legacy (1999).**
+- **Fixed The Last Of US 2 Remastered PC crashing with Nvidia GPUs.**
+- **Fixed Proton 9.0 regression:**
+    - **Stardust Skate is playable again.**
+    - Rising Storm 2: Vietnam is playable again.
+    - Fixed performance degradation in Dirt Rally 2.
+- Fixed Grand Theft Auto V Enhanced crashing on launch.
+- Fixed The Finals crashing after a recent game update. (previously in Proton Hotfix)
+- Fixed Warhammer: Vermintide 2 showing prerequsite installer on every launch.
+- Added Steamworks SDK 1.62 support.
 - Renabled nvapi for Neverwinter, Star Trek Online and Champions Online.
 - Fixed Deviator crashing with AMD GPUs shortly after launching.
 - Fixed Supermarket Together not detecting DLC on some systems.
@@ -15,9 +27,6 @@
 - Fixed touch not working correctly in menus of No Man's Sky.
 - Fixed input not working with Studio System : Guardian Angel. (previously in Proton Hotfix)
 - Fixed The Finals crashing after a recent game update. (previously in Proton Hotfix)
-- Fixed Proton 9 regressions:
-    - Rising Storm 2: Vietnam is playable again.
-    - Fixed performance degradation in Dirt Rally 2.
 - Fixed The Finals crashing after a recent game update.
 - Fixed No Man's Sky failing to boot in VR mode after a recent game update.
 - Fixed non-Steam battle.net installations.
