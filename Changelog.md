@@ -1,23 +1,23 @@
 ## Available in Proton Experimental (as of 2025-05-01):
 
 - All changes from Proton 10.0-1.
-- Now playable: Stardust Skate (#25104), STAR OCEAN THE DIVINE FORCE (#25138), Champions of Anteria (#25197).
+- Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria.
 - Fixed transfer account option in The Eminence in Shadow: Master of Garden.
-- Fixed querying graphics settings in Marvel Rivals. (#25276)
-- Mitigated OpenSSL-related issues with Claybook, Gravel, SMITE that happen on newer Intel CPUs. (#25283)
-- Fixed The Elden Scrolls IV: Oblivion Remastered sometimes wrongly claiming that it's not installed on an SSD. (#25277)
-- Fixed Jusant crashing with Intel GPUs. (#25295)
-- Fixed Ghostbusters: The Video Game Remastered showing green line at the bottom of video in the main menu. (#24253)
-- Fixed Planet of the Apes: Last Frontier beginning of the game being a black screen. (#24657)
-- Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs. (#25127)
-- Fixed Space Engineers not registering trigger input with controllers. (#24406)
-- Fixed controller support in MySims Kingdom. (#25141)
-- Fixed touch input not working correctly in menus of No Man's Sky. (#24947)
-- Fixed Defiance failing to connect. (#25304)
+- Fixed querying graphics settings in Marvel Rivals.
+- Mitigated OpenSSL-related issues with Claybook, Gravel, SMITE that happen on newer Intel CPUs.
+- Fixed The Elden Scrolls IV: Oblivion Remastered sometimes wrongly claiming that it's not installed on an SSD.
+- Fixed Jusant crashing with Intel GPUs.
+- Fixed Ghostbusters: The Video Game Remastered showing green line at the bottom of video in the main menu.
+- Fixed Planet of the Apes: Last Frontier beginning of the game being a black screen.
+- Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs.
+- Fixed Space Engineers not registering trigger input with controllers.
+- Fixed controller support in MySims Kingdom.
+- Fixed touch input not working correctly in menus of No Man's Sky.
+- Fixed Defiance failing to connect.
 - Fixed the new Final Fantasy XIV Online launcher not working.
 - Fixed Proton 10 regressions:
-    - Fixed scaling in Imperiums: Greek Wars in fullscreen mode. (#24774)
-    - Fixed VRChat crashing on some setups when h264 playback is attempted. (#25294)
+    - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
+    - Fixed VRChat crashing on some setups when h264 playback is attempted.
 - Update Wine-Mono to [10.0.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.0.0).
 - Update Xalia to [0.4.6](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.6).
 - Updated dxvk, dxvk-nvapi and vkd3d-proton and vkd3d-shader to include the latest development work.
