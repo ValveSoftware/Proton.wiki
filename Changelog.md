@@ -1,79 +1,27 @@
-## Available in Proton Experimental (as of 2025-04-04):
+## Available in Proton Experimental (as of 2025-05-01):
 
-**Note: Proton Experimental requires a GPU that supports Vulkan 1.3.**
+- All changes from Proton 10.0-1.
+- Now playable: Stardust Skate (#25104), STAR OCEAN THE DIVINE FORCE (#25138), Champions of Anteria (#25197).
+- Fixed transfer account option in The Eminence in Shadow: Master of Garden.
+- Fixed querying graphics settings in Marvel Rivals. (#25276)
+- Mitigated OpenSSL-related issues with Claybook, Gravel, SMITE that happen on newer Intel CPUs. (#25283)
+- Fixed The Elden Scrolls IV: Oblivion Remastered sometimes wrongly claiming that it's not installed on an SSD. (#25277)
+- Fixed Jusant crashing with Intel GPUs. (#25295)
+- Fixed Ghostbusters: The Video Game Remastered showing green line at the bottom of video in the main menu. (#24253)
+- Fixed Planet of the Apes: Last Frontier beginning of the game being a black screen. (#24657)
+- Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs. (#25127)
+- Fixed Space Engineers not registering trigger input with controllers. (#24406)
+- Fixed controller support in MySims Kingdom. (#25141)
+- Fixed touch input not working correctly in menus of No Man's Sky. (#24947)
+- Fixed Defiance failing to connect. (#25304)
+- Fixed the new Final Fantasy XIV Online launcher not working.
+- Fixed Proton 10 regressions:
+    - Fixed scaling in Imperiums: Greek Wars in fullscreen mode. (#24774)
+    - Fixed VRChat crashing on some setups when h264 playback is attempted. (#25294)
+- Update Wine-Mono to [10.0.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.0.0).
+- Update Xalia to [0.4.6](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.6).
+- Updated dxvk, dxvk-nvapi and vkd3d-proton and vkd3d-shader to include the latest development work.
 
-- All changes from [Proton 9.0-4](https://github.com/ValveSoftware/Proton/releases/tag/proton-9.0-4).
-- Now playable: Soul Interface, VIDEO GAME (924310), Willful, X Rebirth VR Edition, Black Ink, Factorio, Stronghold Crusader: Definitive Edition Demo, Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator, Sniper Elite: Nazi Zombie Army, **MySims Kingdom, STAR OCEAN THE DIVINE FORCE.**
-- **Reinstated hack from Proton 7 that helped with SpellForce: Platinum Edition, NieR: Automata, Sekiro: Shadows Die Twice and DARK SOULS III crashing with monitors exposing too many possible resolutions.**
-- **Fixed XCOM 2 erroring out when trying to connect to my2K.**
-- **Fixed network issues in Hunt: Showdown 1896 after a recent game update.**
-- **Fixed Grand Theft Auto V Enhanced launcher hang.**
-- **Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs.**
-- **Fixed Grand Theft Auto V Enhanced not being able to be uninstalled via Steam.**
-- **Fixed cursor not working in the menu of Amerzone: The Explorer's Legacy (1999).**
-- **Fixed The Last Of US 2 Remastered PC crashing with Nvidia GPUs.**
-- **Fixed Proton 9.0 regression:**
-    - **Stardust Skate is playable again.**
-    - Rising Storm 2: Vietnam is playable again.
-    - Fixed performance degradation in Dirt Rally 2.
-- Fixed Grand Theft Auto V Enhanced crashing on launch.
-- Fixed The Finals crashing after a recent game update. (previously in Proton Hotfix)
-- Fixed Warhammer: Vermintide 2 showing prerequsite installer on every launch.
-- Added Steamworks SDK 1.62 support.
-- Renabled nvapi for Neverwinter, Star Trek Online and Champions Online.
-- Fixed Deviator crashing with AMD GPUs shortly after launching.
-- Fixed Supermarket Together not detecting DLC on some systems.
-- Fixed Proton sometimes creating an empty window when running via XWayland.
-- Fixed touch not working correctly in menus of No Man's Sky.
-- Fixed input not working with Studio System : Guardian Angel. (previously in Proton Hotfix)
-- Fixed The Finals crashing after a recent game update. (previously in Proton Hotfix)
-- Fixed The Finals crashing after a recent game update.
-- Fixed No Man's Sky failing to boot in VR mode after a recent game update.
-- Fixed non-Steam battle.net installations.
-- Fixed desync issue with 60FPS AVPro videos in VRChat.
-- Fixed Stalker 2, The Axis Unseen, Beyond Handwell, Marvel Rivals, The Finals, Creatures of Ava crashing with Intel GPUs.
-- Fixed Marvel Rivals crashing on non-Steam Deck devices after a recent game update.
-- Fixed Sea of Thieves Xbox login window not working.
-- Fixed interface elements in Disney Epic Mickey 2: The Power of Two showing as solid green color.
-- Fixed Killsquad freezing on character selection screen.
-- Improved rendering of Marvel Rivals launcher.
-- Fixed Marvel Rivals displaying OS/drivers out of date warning.
-- Fixed graphics scaling in Master Magistrate (Proton 9.0-2 regression).
-- Fixed Simulakros and Assassin's Creed Syndicate not launching on AMD systems due to NVAPI presence.
-- Enabled [Xalia](https://github.com/madewokherd/xalia/) for Overlord, The TakeOver, Floppy Heroes, Whiskered Away, Himno, Survirus, The Adventure of Ninomae Ina'nis.
-- Updated Xalia to [0.4.5](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.5).
-- Fixed VR mode in Evochron Legacy SE.
-- Fixed Nioh: Complete Edition hanging on a black screen when skipping videos.
-- Improved situation with Final Fantasy XIV launcher randomly erroring out during game download.
-- Fixed video playback in ATRI - My Dear Moments-.
-- Included initial work on speech synthesis - requires manual installation of Proton Voice Files (<steam://install/3086180>), confirmed to work with Infinite Stars - The Visual Novel.
-- Fixed Hell Let Loose crashing when joining a server after a recent game update.
-- Fixed Rivals of Aether II crashing with Intel GPUs.
-- Fixed fullscreen mode in The Bright Star Of Seraph-Katis.
-- Improved video playback in Max: The Curse of Brotherhood.
-- Fixed Dread X Collection 3 Bete Grise minigame.
-- Fixed CPU topology override issues on machines with more than 32 logical cores.
-- Added support for game mods that load via custom dinput8.dll.
-- Fixed Space Engineers not registering trigger input with controllers.
-- Fixed various crashes affecting Final Fantasy XIV launcher.
-- Fixed broken account creation in Final Fantasy XIV.
-- Switched to a new media source implementations ([see this for details/issues](https://github.com/ValveSoftware/Proton/issues/8186)) that fixes or improves video playback in:
-   - Gal\*Gun 2
-   - SOULCALIBUR VI
-   - Call of Cthulhu
-   - All-Star Fruit Racing
-   - Greedfall
-   - Onimusha: Warlords
-   - Bloodstained: Ritual of the Night
-   - Indigo Park: Chapter 1
-   - Agony Unrated
-   - TELEFORUM
-   - Audiosurf
-- Fixed video playback in Twisted Sails.
-- Added hack to allow Steam Overlay to function with EAC EOS games.
-- Implemented English speech recognition for Phasmophobia.
-- Fixed extras video playback in Shadow Warrior 2.
-- Updated dxvk, dxvk-nvapi and vkd3d-proton to include the latest development work.
 
 ## Available in Proton 10.0
 
