@@ -5,8 +5,6 @@
 - Fixed transfer account option in The Eminence in Shadow: Master of Garden.
 - Fixed querying graphics settings in Marvel Rivals.
 - Mitigated OpenSSL-related issues with Claybook, Gravel, SMITE that happen on newer Intel CPUs.
-- Fixed The Elden Scrolls IV: Oblivion Remastered sometimes wrongly claiming that it's not installed on an SSD.
-- Fixed Jusant crashing with Intel GPUs.
 - Fixed Ghostbusters: The Video Game Remastered showing green line at the bottom of video in the main menu.
 - Fixed Planet of the Apes: Last Frontier beginning of the game being a black screen.
 - Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs.
