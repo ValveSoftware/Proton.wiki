@@ -1,7 +1,17 @@
-## Available in Proton Experimental (as of 2025-05-01):
+## Available in Proton Experimental (as of 2025-05-08):
 
 - All changes from Proton 10.0-1.
 - Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria.
+- **Fixed THE FINALS freezing after a few minutes of gameplay after a recent game update. (previously in Proton Hotfix)**
+- **Fixed Xalia not being able to fully progress through prerequesite installation in MultiVersus using only the controller.**
+- **Fixed Space Enginners crashing on a steam deck after changing controller setting with a fresh Proton prefix.**
+- **Fixed screen darkening in e-Racer.**
+- **Fixed gamepads randomly stopping working on some setups.**
+- **Enabled Xalia for Clair Obscur: Expedition 33 so the prerequisite installation can be completed using controllers.**
+- **Fixed Proton 10 regressions:**
+  - **Oddworld: Stranger's Wrath HD setting launcher renders correctly again.**
+  - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
+  - Fixed VRChat crashing on some setups when h264 playback is attempted.
 - Fixed transfer account option in The Eminence in Shadow: Master of Garden.
 - Fixed querying graphics settings in Marvel Rivals.
 - Mitigated OpenSSL-related issues with Claybook, Gravel, SMITE that happen on newer Intel CPUs.
@@ -13,9 +23,6 @@
 - Fixed touch input not working correctly in menus of No Man's Sky.
 - Fixed Defiance failing to connect.
 - Fixed the new Final Fantasy XIV Online launcher not working.
-- Fixed Proton 10 regressions:
-    - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
-    - Fixed VRChat crashing on some setups when h264 playback is attempted.
 - Update Wine-Mono to [10.0.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.0.0).
 - Update Xalia to [0.4.6](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.6).
 - Updated dxvk, dxvk-nvapi and vkd3d-proton and vkd3d-shader to include the latest development work.
