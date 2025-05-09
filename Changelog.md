@@ -1,15 +1,17 @@
-## Available in Proton Experimental (as of 2025-05-08):
+## Available in Proton Experimental (as of 2025-05-09):
 
 - All changes from Proton 10.0-1.
 - Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria.
-- **Fixed THE FINALS freezing after a few minutes of gameplay after a recent game update. (previously in Proton Hotfix)**
-- **Fixed Xalia not being able to fully progress through prerequesite installation in MultiVersus using only the controller.**
-- **Fixed Space Engineers crashing on a steam deck after changing controller setting with a fresh Proton prefix.**
-- **Fixed screen darkening in e-Racer.**
-- **Fixed gamepads randomly stopping working on some setups.**
-- **Enabled Xalia for Clair Obscur: Expedition 33 so the prerequisite installation can be completed using controllers.**
-- **Fixed Proton 10 regressions:**
-  - **Oddworld: Stranger's Wrath HD setting launcher renders correctly again.**
+- **Fixed issue where Steam Cloud downloads could interfere with new Proton prefix creation leading to missing Steam Cloud saves. If any saves are missing after Proton 10 use, check for directories containing `corrupted_pfx` in the name in your Steam Library - the missing files should be present there.**.
+- **Fixed some games using DirectStorage not working with Intel GPUs.**
+- Fixed THE FINALS freezing after a few minutes of gameplay after a recent game update. (previously in Proton Hotfix)
+- Fixed Xalia not being able to fully progress through prerequesite installation in MultiVersus using only the controller.
+- Fixed Space Engineers crashing on a steam deck after changing controller setting with a fresh Proton prefix.
+- Fixed screen darkening in e-Racer.
+- Fixed gamepads randomly stopping working on some setups.
+- Enabled Xalia for Clair Obscur: Expedition 33 so the prerequisite installation can be completed using controllers.
+- Fixed Proton 10 regressions:
+  - Oddworld: Stranger's Wrath HD setting launcher renders correctly again.
   - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
   - Fixed VRChat crashing on some setups when h264 playback is attempted.
 - Fixed transfer account option in The Eminence in Shadow: Master of Garden.
