@@ -11,7 +11,7 @@ Valve discourages the usage of NTFS to store a steam libray as it may lead to un
 
 If you use this method, you are using an unsupported environment. Please report this whenever you file an issue as it may be the source of the problem and it ends up wasting developer's time.
 
-*You WILL run into problems where games don't start*. *You WILL run into problems where games crash unexpectedly*.
+**You WILL run into problems where games don't start. You WILL run into problems where games crash unexpectedly.**
 
 # Tested On
 <details>
