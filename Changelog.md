@@ -4,7 +4,7 @@
 - Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria.
 - **Fixed THE FINALS freezing after a few minutes of gameplay after a recent game update. (previously in Proton Hotfix)**
 - **Fixed Xalia not being able to fully progress through prerequesite installation in MultiVersus using only the controller.**
-- **Fixed Space Enginners crashing on a steam deck after changing controller setting with a fresh Proton prefix.**
+- **Fixed Space Engineers crashing on a steam deck after changing controller setting with a fresh Proton prefix.**
 - **Fixed screen darkening in e-Racer.**
 - **Fixed gamepads randomly stopping working on some setups.**
 - **Enabled Xalia for Clair Obscur: Expedition 33 so the prerequisite installation can be completed using controllers.**
