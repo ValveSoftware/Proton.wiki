@@ -2,7 +2,7 @@
 
 - All changes from Proton 10.0-1.
 - Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria.
-- **Fixed issue where Steam Cloud downloads could interfere with new Proton prefix creation leading to missing Steam Cloud saves. If any saves are missing after Proton 10 use, check for directories containing `corrupted_pfx` in the name in your Steam Library - the missing files should be present there.**.
+- **Fixed issue where Steam Cloud downloads could interfere with new Proton prefix creation leading to missing Steam Cloud saves. If any saves are missing after Proton 10 use, check for directories containing `corrupted_pfx` in the name in your Steam Library - the missing files should be present there.**
 - **Fixed some games using DirectStorage not working with Intel GPUs.**
 - Fixed THE FINALS freezing after a few minutes of gameplay after a recent game update. (previously in Proton Hotfix)
 - Fixed Xalia not being able to fully progress through prerequesite installation in MultiVersus using only the controller.
