@@ -75,7 +75,7 @@ Copy the UUID.
 
 ## Editing fstab
 
-You've made it this far. Just wanted to remind you again that [using NTFS is not recommended](#NOT OFFICIAL - USING NTFS IS NOT RECOMMENDED).
+You've made it this far. Just wanted to remind you again that [using NTFS is not recommended](https://github.com/ValveSoftware/Proton/wiki/Using-a-NTFS-disk-with-Linux-and-Windows/_edit#not-official---using-ntfs-is-not-recommended).
 
 Edit the *fstab* file to mount the partition:
 ```
