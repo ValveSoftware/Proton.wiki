@@ -2,20 +2,20 @@
 
 - All changes from Proton 10.0-1.
 - Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria.
-- *Fixed The First Berserker: Khazan showing a warning about outdated OS version.**
-- *Fixed The Finals showing EOS EAC updater window twice on start.**
-- *Improved force feedback support in Assetto Corsa EVO.**
-- *Improved rendering of Alpha Protocol's launcher.**
-- *Fixed boss intro videos playback in River City Girls.**
-- *Fixed the new Final Fantasy XIV launcher getting stuck on "loading" screen.**
-- *Fixed Proton 10 regressions:**
-  - *The Sims 2 Legacy Collection is playable again.**
-  - *RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.**
-  - *Atelier Yumia: The Alchemist of Memories & the Envisioned Land is playable again.**
-  - *Dishonored 2 window can be dragged on Gnome again.**
-  - *Forza Horizon 4 and 5 no longer require focus change to not have black screen.**
-  - *The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.**
-  - *Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.**
+- **Fixed The First Berserker: Khazan showing a warning about outdated OS version.**
+- **Fixed The Finals showing EOS EAC updater window twice on start.**
+- **Improved force feedback support in Assetto Corsa EVO.**
+- **Improved rendering of Alpha Protocol's launcher.**
+- **Fixed boss intro videos playback in River City Girls.**
+- **Fixed the new Final Fantasy XIV launcher getting stuck on "loading" screen.**
+- **Fixed Proton 10 regressions:**
+  - **The Sims 2 Legacy Collection is playable again.**
+  - **RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.**
+  - **Atelier Yumia: The Alchemist of Memories & the Envisioned Land is playable again.**
+  - **Dishonored 2 window can be dragged on Gnome again.**
+  - **Forza Horizon 4 and 5 no longer require focus change to not have black screen.**
+  - **The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.**
+  - **Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.**
   - Oddworld: Stranger's Wrath HD setting launcher renders correctly again.
   - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
   - Fixed VRChat crashing on some setups when h264 playback is attempted.
