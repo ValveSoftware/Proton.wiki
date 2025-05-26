@@ -10,7 +10,7 @@
 - **Fixed Dead Island 2 not detecting Epic Online Services and not allowing cross-play.**
 - **Fixed Cornerpond not rendering transparency correctly.**
 - **Fixed Monster Jam Showdown not being able to link Epic Games account.**
-- **Fixed he First Berserker: Khazan displaying driver version warning with Intel and Nvidia GPUs.**
+- **Fixed The First Berserker: Khazan displaying driver version warning with Intel and Nvidia GPUs.**
 - **Fixed DLSS frame generation options being disabled in The Elder Scrolls IV: Oblivion Remastered.**
 - Fixed The First Berserker: Khazan showing a warning about outdated OS version.
 - Fixed The Finals showing EOS EAC updater window twice on start.
