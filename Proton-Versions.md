@@ -14,6 +14,6 @@ It's a special version of Proton that contains **targeted fixes for new, importa
 
 ## Proton Bleeding Edge
 
-This is an **automated and untested** release of Proton that happens on Experimental's beta branch (find Proton Experimental in Steam's Library -> properties -> betas). It automatically picks up latest developemnt in dxvk, vkd3d-proton, dxvk-nvapi and Proton's wine.
+This is an **automated and untested** release of Proton that happens on Experimental's beta branch (find Proton Experimental in Steam's Library -> properties -> betas). It automatically picks up latest developemnt in dxvk, vkd3d-proton, dxvk-nvapi, vkd3d and Proton's wine.
 
 **It can eat your game prefix / saves. Use it at your own risk.**
