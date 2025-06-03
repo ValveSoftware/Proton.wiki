@@ -12,6 +12,7 @@
 - **Fixed Monster Jam Showdown not being able to link Epic Games account.**
 - **Fixed The First Berserker: Khazan displaying driver version warning with Intel and Nvidia GPUs.**
 - **Fixed DLSS frame generation options being disabled in The Elder Scrolls IV: Oblivion Remastered.**
+- **Fixed Astroneer not being able to connect to an encrypted dedicated server.**
 - Fixed The First Berserker: Khazan showing a warning about outdated OS version.
 - Fixed The Finals showing EOS EAC updater window twice on start.
 - Improved force feedback support in Assetto Corsa EVO.
