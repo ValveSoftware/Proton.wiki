@@ -1,25 +1,18 @@
-## Available in Proton Experimental (as of 2025-05-23):
+## Available in Proton Experimental (as of 2025-06-05):
 
 - All changes from Proton 10.0-1.
-- Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria.
-- **Enabled nvapi for The Last Of Us 2.**
-- **Fixed games not starting when upgrading from a removed Proton installation.**
-- **Enabled [Xalia](https://github.com/madewokherd/xalia/) by default instead of only for selected titles. It should work with most launchers using builtin Win32 controls.**
-- **Improved situation with Once Human having bad stutter on certain setups.**
-- **Fixed Black Desert launcher rendering all black on Nvidia + Wayland setups.**
-- **Fixed Dead Island 2 not detecting Epic Online Services and not allowing cross-play.**
-- **Fixed Cornerpond not rendering transparency correctly.**
-- **Fixed Monster Jam Showdown not being able to link Epic Games account.**
-- **Fixed The First Berserker: Khazan displaying driver version warning with Intel and Nvidia GPUs.**
-- **Fixed DLSS frame generation options being disabled in The Elder Scrolls IV: Oblivion Remastered.**
-- **Fixed Astroneer not being able to connect to an encrypted dedicated server.**
-- Fixed The First Berserker: Khazan showing a warning about outdated OS version.
-- Fixed The Finals showing EOS EAC updater window twice on start.
-- Improved force feedback support in Assetto Corsa EVO.
-- Improved rendering of Alpha Protocol's launcher.
-- Fixed boss intro videos playback in River City Girls.
-- Fixed the new Final Fantasy XIV launcher getting stuck on "loading" screen.
-- Fixed Proton 10 regressions:**
+- **Now playable:** Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, **IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet.**
+- **Fixed The Witcher 3: Wild Hunt having issue with Nvidia HairWorks - hair should no longer disappear.**
+- **Fixed Tower Unite crashing in VR mode.**
+- **Fixed The Elder Scrolls V: Skyrim Special Edition having wrong scaling with high DPI.**
+- **Fixed in-game screen capture in The Sims 2 Legacy Collection.**
+- **Fixed controller detection issues with devices that do not have axes, only buttons.**
+- **Fixed VRChat not being able to Alt+F4 out of game after playing some videos using Unity Player.**
+- **Fixed game lag spikes in Mary Skelter Finale, Death end re;Quest, Death end re;Quest 2, Megadimension Neptunia VIIR and Dragon Star Varnir.**
+- **Fixed radio not playing music in Fallout 3: GOTY.**
+- **Mitigated OpenSSL-related issues with many games including Claybook, Gravel, SMITE that happen on newer Intel CPUs.**
+- **Fixed Proton 10 regressions:**
+  - **VRChat video playback issue that affected some instances is fixed.**
   - The Sims 2 Legacy Collection is playable again.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - Atelier Yumia: The Alchemist of Memories & the Envisioned Land is playable again.
@@ -30,6 +23,23 @@
   - Oddworld: Stranger's Wrath HD setting launcher renders correctly again.
   - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
   - Fixed VRChat crashing on some setups when h264 playback is attempted.
+- Enabled nvapi for The Last Of Us 2.
+- Fixed games not starting when upgrading from a removed Proton installation.
+- Enabled [Xalia](https://github.com/madewokherd/xalia/) by default instead of only for selected titles. It should work with most launchers using builtin Win32 controls.
+- Improved situation with Once Human having bad stutter on certain setups.
+- Fixed Black Desert launcher rendering all black on Nvidia + Wayland setups.
+- Fixed Dead Island 2 not detecting Epic Online Services and not allowing cross-play.
+- Fixed Cornerpond not rendering transparency correctly.
+- Fixed Monster Jam Showdown not being able to link Epic Games account.
+- Fixed The First Berserker: Khazan displaying driver version warning with Intel and Nvidia GPUs.
+- Fixed DLSS frame generation options being disabled in The Elder Scrolls IV: Oblivion Remastered.
+- Fixed Astroneer not being able to connect to an encrypted dedicated server.
+- Fixed The First Berserker: Khazan showing a warning about outdated OS version.
+- Fixed The Finals showing EOS EAC updater window twice on start.
+- Improved force feedback support in Assetto Corsa EVO.
+- Improved rendering of Alpha Protocol's launcher.
+- Fixed boss intro videos playback in River City Girls.
+- Fixed the new Final Fantasy XIV launcher getting stuck on "loading" screen.
 - Fixed issue where Steam Cloud downloads could interfere with new Proton prefix creation leading to missing Steam Cloud saves. If any saves are missing after Proton 10 use, check for directories containing `corrupted_pfx` in the name in your Steam Library - the missing files should be present there.
 - Fixed some games using DirectStorage not working with Intel GPUs.
 - Fixed THE FINALS freezing after a few minutes of gameplay after a recent game update. (previously in Proton Hotfix)
@@ -40,7 +50,6 @@
 - Enabled Xalia for Clair Obscur: Expedition 33 so the prerequisite installation can be completed using controllers.
 - Fixed transfer account option in The Eminence in Shadow: Master of Garden.
 - Fixed querying graphics settings in Marvel Rivals.
-- Mitigated OpenSSL-related issues with Claybook, Gravel, SMITE that happen on newer Intel CPUs.
 - Fixed Ghostbusters: The Video Game Remastered showing green line at the bottom of video in the main menu.
 - Fixed Planet of the Apes: Last Frontier beginning of the game being a black screen.
 - Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs.
