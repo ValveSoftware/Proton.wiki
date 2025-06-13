@@ -32,7 +32,7 @@
 - Fixed VRChat not being able to Alt+F4 out of game after playing some videos using Unity Player.
 - Fixed game lag spikes in Mary Skelter Finale, Death end re;Quest, Death end re;Quest 2, Megadimension Neptunia VIIR and Dragon Star Varnir.
 - Fixed radio not playing music in Fallout 3: GOTY.
-- Mitigated OpenSSL-related issues with many games including Claybook, Gravel, SMITE that happen on newer Intel CPUs.**
+- Mitigated OpenSSL-related issues with many games including Claybook, Gravel, SMITE that happen on newer Intel CPUs.
 - Enabled nvapi for The Last Of Us 2.
 - Fixed games not starting when upgrading from a removed Proton installation.
 - Enabled [Xalia](https://github.com/madewokherd/xalia/) by default instead of only for selected titles. It should work with most launchers using builtin Win32 controls.
