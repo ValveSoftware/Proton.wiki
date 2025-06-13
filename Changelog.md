@@ -1,18 +1,19 @@
-## Available in Proton Experimental (as of 2025-06-05):
+## Available in Proton Experimental (as of 2025-06-13):
 
 - All changes from Proton 10.0-1.
-- **Now playable:** Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, **IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet.**
-- **Fixed The Witcher 3: Wild Hunt having issue with Nvidia HairWorks - hair should no longer disappear.**
-- **Fixed Tower Unite crashing in VR mode.**
-- **Fixed The Elder Scrolls V: Skyrim Special Edition having wrong scaling with high DPI.**
-- **Fixed in-game screen capture in The Sims 2 Legacy Collection.**
-- **Fixed controller detection issues with devices that do not have axes, only buttons.**
-- **Fixed VRChat not being able to Alt+F4 out of game after playing some videos using Unity Player.**
-- **Fixed game lag spikes in Mary Skelter Finale, Death end re;Quest, Death end re;Quest 2, Megadimension Neptunia VIIR and Dragon Star Varnir.**
-- **Fixed radio not playing music in Fallout 3: GOTY.**
-- **Mitigated OpenSSL-related issues with many games including Claybook, Gravel, SMITE that happen on newer Intel CPUs.**
+- **Now playable:** Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, **IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, **WRC Generations.**
+- **Fixed a crash late in game in Crysis 2 Remastered.**
+- **Improved AVPro player compatibility in VRChat: fixed seeking, improved performance - less freezes and video playback should work in more cases than before.**
+- **Fixed Tiny Troopers Global Ops having focus issues when using Steam Overlay on Steam Deck.**
+- **Fixed built-in web browser in Banter.**
 - **Fixed Proton 10 regressions:**
-  - **VRChat video playback issue that affected some instances is fixed.**
+  - **Ride 2 is playable again.**
+  - **Warframe launcher should no longer have issues displaying titlebar elements.**
+  - **Resident Evil 2 no longer struggles with switching full-screen resolutions.**
+  - **Enshrouded no longer crash when refreshing server list.**
+  - **Rust is playable again.**
+  - **OpenVR is working with 32 bit games again.**
+  - VRChat video playback issue that affected some instances is fixed.
   - The Sims 2 Legacy Collection is playable again.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - Atelier Yumia: The Alchemist of Memories & the Envisioned Land is playable again.
@@ -23,6 +24,15 @@
   - Oddworld: Stranger's Wrath HD setting launcher renders correctly again.
   - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
   - Fixed VRChat crashing on some setups when h264 playback is attempted.
+- Fixed The Witcher 3: Wild Hunt having issue with Nvidia HairWorks - hair should no longer disappear.
+- Fixed Tower Unite crashing in VR mode.
+- Fixed The Elder Scrolls V: Skyrim Special Edition having wrong scaling with high DPI.
+- Fixed in-game screen capture in The Sims 2 Legacy Collection.
+- Fixed controller detection issues with devices that do not have axes, only buttons.
+- Fixed VRChat not being able to Alt+F4 out of game after playing some videos using Unity Player.
+- Fixed game lag spikes in Mary Skelter Finale, Death end re;Quest, Death end re;Quest 2, Megadimension Neptunia VIIR and Dragon Star Varnir.
+- Fixed radio not playing music in Fallout 3: GOTY.
+- Mitigated OpenSSL-related issues with many games including Claybook, Gravel, SMITE that happen on newer Intel CPUs.**
 - Enabled nvapi for The Last Of Us 2.
 - Fixed games not starting when upgrading from a removed Proton installation.
 - Enabled [Xalia](https://github.com/madewokherd/xalia/) by default instead of only for selected titles. It should work with most launchers using builtin Win32 controls.
