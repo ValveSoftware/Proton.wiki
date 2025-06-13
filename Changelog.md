@@ -1,7 +1,7 @@
 ## Available in Proton Experimental (as of 2025-06-13):
 
 - All changes from Proton 10.0-1.
-- **Now playable:** Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, **IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, **WRC Generations.**
+- **Now playable:** Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, **WRC Generations.**
 - **Fixed a crash late in game in Crysis 2 Remastered.**
 - **Improved AVPro player compatibility in VRChat: fixed seeking, improved performance - less freezes and video playback should work in more cases than before.**
 - **Fixed Tiny Troopers Global Ops having focus issues when using Steam Overlay on Steam Deck.**
