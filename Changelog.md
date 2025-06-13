@@ -11,7 +11,6 @@
   - **Warframe launcher should no longer have issues displaying titlebar elements.**
   - **Resident Evil 2 no longer struggles with switching full-screen resolutions.**
   - **Enshrouded no longer crash when refreshing server list.**
-  - **Rust is playable again.**
   - **OpenVR is working with 32 bit games again.**
   - VRChat video playback issue that affected some instances is fixed.
   - The Sims 2 Legacy Collection is playable again.
