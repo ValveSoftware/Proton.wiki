@@ -1,17 +1,23 @@
-## Available in Proton Experimental (as of 2025-06-13):
+## Available in Proton Experimental (as of 2025-07-01):
 
 - All changes from Proton 10.0-1.
-- **Now playable:** Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, **WRC Generations.**
-- **Fixed a crash late in game in Crysis 2 Remastered.**
-- **Improved AVPro player compatibility in VRChat: fixed seeking, improved performance - less freezes and video playback should work in more cases than before.**
-- **Fixed Tiny Troopers Global Ops having focus issues when using Steam Overlay on Steam Deck.**
-- **Fixed built-in web browser in Banter.**
+- **Now playable:** Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, WRC Generations, **The Riftbreaker: Multiplayer Playtest, Post Mortem.**
+- **Disabled Xalia for Rockstar Launcher - aftar a recent update it got native contoller support which resulted in registering events twice.**
+- **Disabled Xalia for winforms applications (e.g. Imperiums: Greek Wars launcher) due to compatibility issues.**
+- **Fixed The First Berserker: Khazan wrongly displaying a warning about the drive the game is installed on.**
+- **Fixed seeking through videos in VRChat when using AVPro.**
+- **Fixed rendering issues in VR Slots 3D.**
 - **Fixed Proton 10 regressions:**
-  - **Ride 2 is playable again.**
-  - **Warframe launcher should no longer have issues displaying titlebar elements.**
-  - **Resident Evil 2 no longer struggles with switching full-screen resolutions.**
-  - **Enshrouded no longer crash when refreshing server list.**
-  - **OpenVR is working with 32 bit games again.**
+  - **Digseum is playable again.**
+  - **Resident Evil 2 should no longers have issues when changing resolutions on GNOME.**
+  - **Crashlands 2 intro video is no longer distorted.**
+  - **Malody V is playable again.**
+  - **Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.**
+  - Ride 2 is playable again.
+  - Warframe launcher should no longer have issues displaying titlebar elements.
+  - Resident Evil 2 no longer struggles with switching full-screen resolutions.
+  - Enshrouded no longer crash when refreshing server list.
+  - OpenVR is working with 32 bit games again.
   - VRChat video playback issue that affected some instances is fixed.
   - The Sims 2 Legacy Collection is playable again.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
@@ -23,6 +29,10 @@
   - Oddworld: Stranger's Wrath HD setting launcher renders correctly again.
   - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
   - Fixed VRChat crashing on some setups when h264 playback is attempted.
+- Fixed a crash late in game in Crysis 2 Remastered.
+- Improved AVPro player compatibility in VRChat: fixed seeking, improved performance - less freezes and video playback should work in more cases than before.
+- Fixed Tiny Troopers Global Ops having focus issues when using Steam Overlay on Steam Deck.
+- Fixed built-in web browser in Banter.
 - Fixed The Witcher 3: Wild Hunt having issue with Nvidia HairWorks - hair should no longer disappear.
 - Fixed Tower Unite crashing in VR mode.
 - Fixed The Elder Scrolls V: Skyrim Special Edition having wrong scaling with high DPI.
