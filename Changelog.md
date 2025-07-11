@@ -1,18 +1,26 @@
-## Available in Proton Experimental (as of 2025-07-01):
+## Available in Proton Experimental (as of 2025-07-11):
 
 - All changes from Proton 10.0-1.
-- **Now playable:** Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, WRC Generations, **The Riftbreaker: Multiplayer Playtest, Post Mortem.**
-- **Disabled Xalia for Rockstar Launcher - aftar a recent update it got native contoller support which resulted in registering events twice.**
-- **Disabled Xalia for winforms applications (e.g. Imperiums: Greek Wars launcher) due to compatibility issues.**
-- **Fixed The First Berserker: Khazan wrongly displaying a warning about the drive the game is installed on.**
-- **Fixed seeking through videos in VRChat when using AVPro.**
-- **Fixed rendering issues in VR Slots 3D.**
-- **Fixed Proton 10 regressions:**
-  - **Digseum is playable again.**
-  - **Resident Evil 2 should no longers have issues when changing resolutions on GNOME.**
-  - **Crashlands 2 intro video is no longer distorted.**
-  - **Malody V is playable again.**
-  - **Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.**
+- Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, WRC Generations, The Riftbreaker: Multiplayer Playtest, Post Mortem.
+- **Fixed experimental regressions:**
+  - **RiME should no longer exhibit weird windowing behavior when Alt+Tabbing on certain setups.**
+- **Fixed intro video in Warhammer 40,000: Dakka Squadron - Flyboyz Edition having no audio.**
+- **Fixed Warrior Maiden Lecia and the Lost Fortress hanging on exit.**
+- **Fixed video playback in Roboquest.**
+- **Fixed sending feedback not working in Cosmoteer: Starship Architect & Commander.**
+- **Fixed Teardown hanging when publishing a mod to the workshop.**
+- **Fixed a recent update causing Epic Game Store not launching under Proton.**
+- Disabled Xalia for Rockstar Launcher - aftar a recent update it got native contoller support which resulted in registering events twice.
+- Disabled Xalia for winforms applications (e.g. Imperiums: Greek Wars launcher) due to compatibility issues.
+- Fixed The First Berserker: Khazan wrongly displaying a warning about the drive the game is installed on.
+- Fixed seeking through videos in VRChat when using AVPro.
+- Fixed rendering issues in VR Slots 3D.
+- Fixed Proton 10 regressions:
+  - Digseum is playable again.
+  - Resident Evil 2 should no longers have issues when changing resolutions on GNOME.
+  - Crashlands 2 intro video is no longer distorted.
+  - Malody V is playable again.
+  - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
   - Ride 2 is playable again.
   - Warframe launcher should no longer have issues displaying titlebar elements.
   - Resident Evil 2 no longer struggles with switching full-screen resolutions.
