@@ -9,7 +9,7 @@
 - **Fixed video playback in Roboquest.**
 - **Fixed sending feedback not working in Cosmoteer: Starship Architect & Commander.**
 - **Fixed Teardown hanging when publishing a mod to the workshop.**
-- **Fixed a recent update causing Epic Game Store not launching under Proton.**
+- **Fixed a recent update causing Epic Games Store not launching under Proton.**
 - Disabled Xalia for Rockstar Launcher - aftar a recent update it got native contoller support which resulted in registering events twice.
 - Disabled Xalia for winforms applications (e.g. Imperiums: Greek Wars launcher) due to compatibility issues.
 - Fixed The First Berserker: Khazan wrongly displaying a warning about the drive the game is installed on.
