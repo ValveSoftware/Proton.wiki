@@ -1,21 +1,13 @@
-## Available in Proton Experimental (as of 2025-07-11):
+## Available in Proton Experimental (as of 2025-07-25):
 
 - All changes from Proton 10.0-1.
 - Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, WRC Generations, The Riftbreaker: Multiplayer Playtest, Post Mortem.
-- **Fixed experimental regressions:**
-  - **RiME should no longer exhibit weird windowing behavior when Alt+Tabbing on certain setups.**
-- **Fixed intro video in Warhammer 40,000: Dakka Squadron - Flyboyz Edition having no audio.**
-- **Fixed Warrior Maiden Lecia and the Lost Fortress hanging on exit.**
-- **Fixed video playback in Roboquest.**
-- **Fixed sending feedback not working in Cosmoteer: Starship Architect & Commander.**
-- **Fixed Teardown hanging when publishing a mod to the workshop.**
-- **Fixed a recent update causing Epic Games Store not launching under Proton.**
-- Disabled Xalia for Rockstar Launcher - aftar a recent update it got native contoller support which resulted in registering events twice.
-- Disabled Xalia for winforms applications (e.g. Imperiums: Greek Wars launcher) due to compatibility issues.
-- Fixed The First Berserker: Khazan wrongly displaying a warning about the drive the game is installed on.
-- Fixed seeking through videos in VRChat when using AVPro.
-- Fixed rendering issues in VR Slots 3D.
-- Fixed Proton 10 regressions:
+- **Fixed Chinese font rendering in Warage.**
+- **Fixed screen reader not working in Diablo 4 - requires download of Proton Voice Files.**
+- **Fixed Proton Experimental regression that caused Mortal Kombat 11 getting stuck on a black screen.**
+- **Fixed Proton 10 regressions:**
+  - **Rockstar Launcher's birthday date selection dropdowns work again.**
+  - **Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.**
   - Digseum is playable again.
   - Resident Evil 2 should no longers have issues when changing resolutions on GNOME.
   - Crashlands 2 intro video is no longer distorted.
@@ -37,6 +29,19 @@
   - Oddworld: Stranger's Wrath HD setting launcher renders correctly again.
   - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
   - Fixed VRChat crashing on some setups when h264 playback is attempted.
+- Fixed experimental regressions:
+  - RiME should no longer exhibit weird windowing behavior when Alt+Tabbing on certain setups.
+- Fixed intro video in Warhammer 40,000: Dakka Squadron - Flyboyz Edition having no audio.
+- Fixed Warrior Maiden Lecia and the Lost Fortress hanging on exit.
+- Fixed video playback in Roboquest.
+- Fixed sending feedback not working in Cosmoteer: Starship Architect & Commander.
+- Fixed Teardown hanging when publishing a mod to the workshop.
+- Fixed a recent update causing Epic Games Store not launching under Proton.
+- Disabled Xalia for Rockstar Launcher - aftar a recent update it got native contoller support which resulted in registering events twice.
+- Disabled Xalia for winforms applications (e.g. Imperiums: Greek Wars launcher) due to compatibility issues.
+- Fixed The First Berserker: Khazan wrongly displaying a warning about the drive the game is installed on.
+- Fixed seeking through videos in VRChat when using AVPro.
+- Fixed rendering issues in VR Slots 3D.
 - Fixed a crash late in game in Crysis 2 Remastered.
 - Improved AVPro player compatibility in VRChat: fixed seeking, improved performance - less freezes and video playback should work in more cases than before.
 - Fixed Tiny Troopers Global Ops having focus issues when using Steam Overlay on Steam Deck.
