@@ -1,101 +1,99 @@
 ## Available in Proton Experimental (as of 2025-07-25):
 
-- All changes from Proton 10.0-1.
-- Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, WRC Generations, The Riftbreaker: Multiplayer Playtest, Post Mortem.
-- **Fixed Chinese font rendering in Warage.**
-- **Fixed screen reader not working in Diablo 4 - requires download of Proton Voice Files.**
-- **Fixed Proton Experimental regression that caused Mortal Kombat 11 getting stuck on a black screen.**
-- **Fixed Proton 10 regressions:**
-  - **Rockstar Launcher's birthday date selection dropdowns work again.**
-  - **Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.**
-  - Digseum is playable again.
-  - Resident Evil 2 should no longers have issues when changing resolutions on GNOME.
-  - Crashlands 2 intro video is no longer distorted.
-  - Malody V is playable again.
-  - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
-  - Ride 2 is playable again.
-  - Warframe launcher should no longer have issues displaying titlebar elements.
-  - Resident Evil 2 no longer struggles with switching full-screen resolutions.
-  - Enshrouded no longer crash when refreshing server list.
-  - OpenVR is working with 32 bit games again.
-  - VRChat video playback issue that affected some instances is fixed.
-  - The Sims 2 Legacy Collection is playable again.
-  - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
-  - Atelier Yumia: The Alchemist of Memories & the Envisioned Land is playable again.
-  - Dishonored 2 window can be dragged on Gnome again.
-  - Forza Horizon 4 and 5 no longer require focus change to not have black screen.
-  - The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
-  - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
-  - Oddworld: Stranger's Wrath HD setting launcher renders correctly again.
-  - Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
-  - Fixed VRChat crashing on some setups when h264 playback is attempted.
-- Fixed experimental regressions:
-  - RiME should no longer exhibit weird windowing behavior when Alt+Tabbing on certain setups.
+- All changes from Proton 10.0-2.
+- Now playable: The Riftbreaker: Multiplayer Playtest.
 - Fixed intro video in Warhammer 40,000: Dakka Squadron - Flyboyz Edition having no audio.
 - Fixed Warrior Maiden Lecia and the Lost Fortress hanging on exit.
 - Fixed video playback in Roboquest.
 - Fixed sending feedback not working in Cosmoteer: Starship Architect & Commander.
 - Fixed Teardown hanging when publishing a mod to the workshop.
 - Fixed a recent update causing Epic Games Store not launching under Proton.
-- Disabled Xalia for Rockstar Launcher - aftar a recent update it got native contoller support which resulted in registering events twice.
-- Disabled Xalia for winforms applications (e.g. Imperiums: Greek Wars launcher) due to compatibility issues.
-- Fixed The First Berserker: Khazan wrongly displaying a warning about the drive the game is installed on.
+- Improved AVPro player compatibility in VRChat: fixed seeking, improved performance - less freezes and video playback should work in more cases than before.
+- Fixed Proton 10 regressions:
+  - Ride 2 is playable again.
+  - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
+  - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
+  - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
+  - Resident Evil 2 should no longers have issues when changing resolutions on GNOME.
+  - Crashlands 2 intro video is no longer distorted.
+  - Malody V is playable again.
+  - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
+  - Rockstar Launcher's birthday date selection dropdowns work again.
+  - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
 - Fixed seeking through videos in VRChat when using AVPro.
 - Fixed rendering issues in VR Slots 3D.
-- Fixed a crash late in game in Crysis 2 Remastered.
-- Improved AVPro player compatibility in VRChat: fixed seeking, improved performance - less freezes and video playback should work in more cases than before.
-- Fixed Tiny Troopers Global Ops having focus issues when using Steam Overlay on Steam Deck.
-- Fixed built-in web browser in Banter.
-- Fixed The Witcher 3: Wild Hunt having issue with Nvidia HairWorks - hair should no longer disappear.
-- Fixed Tower Unite crashing in VR mode.
-- Fixed The Elder Scrolls V: Skyrim Special Edition having wrong scaling with high DPI.
-- Fixed in-game screen capture in The Sims 2 Legacy Collection.
-- Fixed controller detection issues with devices that do not have axes, only buttons.
-- Fixed VRChat not being able to Alt+F4 out of game after playing some videos using Unity Player.
-- Fixed game lag spikes in Mary Skelter Finale, Death end re;Quest, Death end re;Quest 2, Megadimension Neptunia VIIR and Dragon Star Varnir.
-- Fixed radio not playing music in Fallout 3: GOTY.
-- Mitigated OpenSSL-related issues with many games including Claybook, Gravel, SMITE that happen on newer Intel CPUs.
-- Enabled nvapi for The Last Of Us 2.
-- Fixed games not starting when upgrading from a removed Proton installation.
-- Enabled [Xalia](https://github.com/madewokherd/xalia/) by default instead of only for selected titles. It should work with most launchers using builtin Win32 controls.
-- Improved situation with Once Human having bad stutter on certain setups.
-- Fixed Black Desert launcher rendering all black on Nvidia + Wayland setups.
-- Fixed Dead Island 2 not detecting Epic Online Services and not allowing cross-play.
-- Fixed Cornerpond not rendering transparency correctly.
-- Fixed Monster Jam Showdown not being able to link Epic Games account.
-- Fixed The First Berserker: Khazan displaying driver version warning with Intel and Nvidia GPUs.
-- Fixed DLSS frame generation options being disabled in The Elder Scrolls IV: Oblivion Remastered.
-- Fixed Astroneer not being able to connect to an encrypted dedicated server.
-- Fixed The First Berserker: Khazan showing a warning about outdated OS version.
-- Fixed The Finals showing EOS EAC updater window twice on start.
-- Improved force feedback support in Assetto Corsa EVO.
-- Improved rendering of Alpha Protocol's launcher.
-- Fixed boss intro videos playback in River City Girls.
-- Fixed the new Final Fantasy XIV launcher getting stuck on "loading" screen.
-- Fixed issue where Steam Cloud downloads could interfere with new Proton prefix creation leading to missing Steam Cloud saves. If any saves are missing after Proton 10 use, check for directories containing `corrupted_pfx` in the name in your Steam Library - the missing files should be present there.
-- Fixed some games using DirectStorage not working with Intel GPUs.
-- Fixed THE FINALS freezing after a few minutes of gameplay after a recent game update. (previously in Proton Hotfix)
-- Fixed Xalia not being able to fully progress through prerequesite installation in MultiVersus using only the controller.
-- Fixed Space Engineers crashing on a steam deck after changing controller setting with a fresh Proton prefix.
-- Fixed screen darkening in e-Racer.
-- Fixed gamepads randomly stopping working on some setups.
-- Enabled Xalia for Clair Obscur: Expedition 33 so the prerequisite installation can be completed using controllers.
-- Fixed transfer account option in The Eminence in Shadow: Master of Garden.
-- Fixed querying graphics settings in Marvel Rivals.
-- Fixed Ghostbusters: The Video Game Remastered showing green line at the bottom of video in the main menu.
-- Fixed Planet of the Apes: Last Frontier beginning of the game being a black screen.
-- Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs.
-- Fixed Space Engineers not registering trigger input with controllers.
-- Fixed controller support in MySims Kingdom.
-- Fixed touch input not working correctly in menus of No Man's Sky.
-- Fixed Defiance failing to connect.
-- Fixed the new Final Fantasy XIV Online launcher not working.
-- Update Wine-Mono to [10.0.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.0.0).
-- Update Xalia to [0.4.6](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.6).
-- Updated dxvk, dxvk-nvapi and vkd3d-proton and vkd3d-shader to include the latest development work.
-
+- Fixed Chinese font rendering in Warage.
+- Fixed screen reader not working in Diablo 4 - requires download of Proton Voice Files.
 
 ## Available in Proton 10.0
+
+### Proton 10.0-2
+
+- Now playable: Stardust Skate, STAR OCEAN THE DIVINE FORCE, Champions of Anteria, IL-2 Sturmovik Cliffs of Dover, Click&Fight, Tunnet, WRC Generations, Post Mortem.
+- Fixed Proton 10 regressions:
+  - Warframe launcher should no longer have issues displaying titlebar elements.
+  - Enshrouded no longer crashes when refreshing server list.
+  - VRChat video playback issue that affected some instances is fixed.
+  - The Sims 2 Legacy Collection is playable again.
+  - Atelier Yumia: The Alchemist of Memories & the Envisioned Land is playable again.
+  - Forza Horizon 4 and 5 no longer require focus change to not have black screen.
+  - Oddworld: Stranger's Wrath HD setting launcher renders correctly again.
+  - OpenVR is working with 32 bit games again.
+  - Digseum is playable again.
+  - The Eminence in Shadow: Master of Garden, VRChat, VIDEO GAME and more should behave better with regards to window focus.
+- Fixed The First Berserker: Khazan wrongly displaying a warning about the drive the game is installed on.
+- Fixed The First Berserker: Khazan showing a warning about outdated OS/GPU drivers version.
+- Fixed scaling in Imperiums: Greek Wars in fullscreen mode.
+- Fixed games not starting when upgrading from a removed Proton installation.
+- Fixed The Finals showing EOS EAC updater window twice on start.
+- Fixed boss intro videos playback in River City Girls.
+- Fixed Black Desert launcher rendering all black on Nvidia + Wayland setups.
+- Mitigated OpenSSL-related issues with many games including Claybook, Gravel, SMITE that happen on newer Intel CPUs.
+- Enabled nvapi for The Last Of Us 2.
+- Improved rendering of Alpha Protocol's launcher.
+- Improved situation with Once Human having bad stutter on certain setups.
+- Fixed Risk of Rain 2 and The Last of Us Part 2 Remastered not working on certains setups.
+- Fixed Monster Jam Showdown not being able to link Epic Games account.
+- Fixed Astroneer not being able to connect to an encrypted dedicated server.
+- Fixed transfer account option in The Eminence in Shadow: Master of Garden.
+- Fixed DLSS frame generation options being disabled in The Elder Scrolls IV: Oblivion Remastered.
+- Fixed radio not playing music in Fallout 3: GOTY.
+- Fixed game lag spikes in Mary Skelter Finale, Death end re;Quest, Death end re;Quest 2, Megadimension Neptunia VIIR and Dragon Star Varnir.
+- Fixed in-game screen capture in The Sims 2 Legacy Collection.
+- Fixed querying graphics settings in Marvel Rivals.
+- Fixed Tiny Troopers Global Ops, Zombie Derby: Pixel Survival and possibly more having focus issues when using Steam Overlay on Steam Deck.
+- Fixed The Elder Scrolls V: Skyrim Special Edition having wrong scaling with high DPI.
+- Fixed Tower Unite crashing in VR mode.
+- Fixed built-in web browser in Banter.
+- Fixed The Witcher 3: Wild Hunt having issue with Nvidia HairWorks - hair should no longer disappear.
+- Fixed Ghostbusters: The Video Game Remastered showing green line at the bottom of video in the main menu.
+- Fixed beginning of the Planet of the Apes: Last Frontier being a black screen.
+- Fixed the new Final Fantasy XIV Online launcher not working.
+- Fixed Xalia not being able to fully progress through prerequisite installation in MultiVersus using only the controller.
+- Fixed a crash late in game in Crysis 2 Remastered.
+- Fixed Defiance failing to connect to the game.
+- Fixed touch input not working correctly in menus of No Man's Sky.
+- Fixed controller support in MySims Kingdom.
+- Fixed Space Engineers not registering trigger input with controllers.
+- Fixed Grand Theft Auto V Enhanced showing driver version warning with AMD GPUs.
+- Fixed screen darkening in e-Racer.
+- Fixed some games using DirectStorage not working with Intel GPUs.
+- Improved force feedback support in Assetto Corsa EVO.
+- Fixed Dead Island 2 not detecting Epic Online Services and not allowing cross-play.
+- Fixed controller detection issues with devices that do not have axes, only buttons.
+- Fixed DOOM (2016) having issues with window decorations on certain setups.
+- Fixed VRChat not being able to Alt+F4 out of game after playing some videos using Unity Player.
+- Fixed VRChat crashing on some setups when h264 playback is attempted.
+- Fixed Dune: Awakening DLSS support.
+- Disabled interacting via Xalia with the input rebinding section in Unity3D game launchers to prevent it from wrongly recognizing controller inputs used for navigation as the desired binding.
+- Enabled [Xalia](https://github.com/madewokherd/xalia/) by default instead of only for selected titles. It should work with most launchers using builtin Win32 controls.
+- Disabled Xalia for Rockstar Launcher - aftar a recent update it got native contoller support which resulted in registering events twice.
+- Updated Wine-Mono to [10.0.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.0.0).
+- Updated Xalia to [0.4.6](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.6).
+- Updated vkd3d to [vkd3d-1.16](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-1.16)-194-g[7c0da1747a89](https://gitlab.winehq.org/wine/vkd3d/-/commits/7c0da1747a89)
+- Updated vkd3d-proton to [v2.14.1](https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.14.1)-286-g[2b766f7639cf](https://github.com/HansKristian-Work/vkd3d-proton/commits/2b766f7639cf)
+- Updated dxvk to [v2.6.2](https://github.com/doitsujin/dxvk/releases/tag/v2.6.2)-5-[g6873b37c6f90](https://github.com/doitsujin/dxvk/commits/g6873b37c6f90)
+- Updated dxvk-nvapi to [v0.9.0](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.9.0)-8-g[5fa4b3c7cddc](https://github.com/jp7677/dxvk-nvapi/commits/5fa4b3c7cddc)
 
 ###### 10.0-1:
 
