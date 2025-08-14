@@ -1,15 +1,15 @@
-## Available in Proton Experimental (as of 2025-08-07):
+## Available in Proton Experimental (as of 2025-08-14):
 
 - All changes from Proton 10.0-2.
-- **Now playable:** The Riftbreaker: Multiplayer Playtest, **Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo.**
-- **Fixed internet radio in Motor Town: Behind The Wheel.**
-- **Fixed broken CD key entry field in Age of Empires III.**
-- **Fixed DualSense controllers registering spurious touchpad clicks over Bluetooth.**
-- **Fixed long loading times in God Eater Resurrection.**
-- **Fixed Crysis 3 getting stuck on an old EA Login page.**
+- **Now playable:** The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, **Firefly Village, The Crew Motorfest.**
+- **Fixed long loading times in God Eater 2 Rage Burst.**
+- **Fixed Spark & Kling crashing when idling on main menu.**
+- **Fixed multiplayer in Farlight 84.**
+- **Fixed Proton 10.0-2 regression that caused weird window behavior in RiME with non-native aspect ratios.**
 - **Fixed Proton 10 regressions:**
-  - **METAL GEAR SOLID V: THE PHANTOM PAIN no longer crashes at the start of Chapter 1 video.**
-  - **Resident Evil Village no longer freezes after cutscenes.**
+  - **Atelier Yumia: The Alchemist of Memories & the Envisioned Land no longer fails to play cutscenes.**
+  - METAL GEAR SOLID V: THE PHANTOM PAIN no longer crashes at the start of Chapter 1 video.
+  - Resident Evil Village no longer freezes after cutscenes.
   - Ride 2 is playable again.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
@@ -20,6 +20,11 @@
   - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
   - Rockstar Launcher's birthday date selection dropdowns work again.
   - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+- Fixed internet radio in Motor Town: Behind The Wheel.
+- Fixed broken CD key entry field in Age of Empires III.
+- Fixed DualSense controllers registering spurious touchpad clicks over Bluetooth.
+- Fixed long loading times in God Eater Resurrection.
+- Fixed Crysis 3 getting stuck on an old EA Login page.
 - Fixed intro video in Warhammer 40,000: Dakka Squadron - Flyboyz Edition having no audio.
 - Fixed Warrior Maiden Lecia and the Lost Fortress hanging on exit.
 - Fixed video playback in Roboquest.
