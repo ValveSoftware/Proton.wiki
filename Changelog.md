@@ -1,13 +1,16 @@
-## Available in Proton Experimental (as of 2025-08-14):
+## Available in Proton Experimental (as of 2025-08-19):
 
 - All changes from Proton 10.0-2.
-- **Now playable:** The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, **Firefly Village, The Crew Motorfest.**
-- **Fixed long loading times in God Eater 2 Rage Burst.**
-- **Fixed Spark & Kling crashing when idling on main menu.**
-- **Fixed multiplayer in Farlight 84.**
-- **Fixed Proton 10.0-2 regression that caused weird window behavior in RiME with non-native aspect ratios.**
-- **Fixed Proton 10 regressions:**
-  - **Atelier Yumia: The Alchemist of Memories & the Envisioned Land no longer fails to play cutscenes.**
+- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest.
+- **Fixed The Finals kicking players after a game update.**
+- **Fixed Avatar: Frontiers of Pandora having a HDD nag when installed on a SSD.**
+- **Fixed METAL GEAR SOLID V: THE PHANTOM PAIN having crackling during cutscenes on Steam Deck.**
+- Fixed long loading times in God Eater 2 Rage Burst.
+- Fixed Spark & Kling crashing when idling on main menu.
+- Fixed multiplayer in Farlight 84.
+- Fixed Proton 10.0-2 regression that caused weird window behavior in RiME with non-native aspect ratios.
+- Fixed Proton 10 regressions:
+  - Atelier Yumia: The Alchemist of Memories & the Envisioned Land no longer fails to play cutscenes.
   - METAL GEAR SOLID V: THE PHANTOM PAIN no longer crashes at the start of Chapter 1 video.
   - Resident Evil Village no longer freezes after cutscenes.
   - Ride 2 is playable again.
