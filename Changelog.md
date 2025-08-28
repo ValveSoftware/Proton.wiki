@@ -1,16 +1,21 @@
-## Available in Proton Experimental (as of 2025-08-19):
+## Available in Proton Experimental (as of 2025-08-28):
 
 - All changes from Proton 10.0-2.
-- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest.
-- **Fixed The Finals kicking players after a game update.**
-- **Fixed Avatar: Frontiers of Pandora having a HDD nag when installed on a SSD.**
-- **Fixed METAL GEAR SOLID V: THE PHANTOM PAIN having crackling during cutscenes on Steam Deck.**
-- Fixed long loading times in God Eater 2 Rage Burst.
-- Fixed Spark & Kling crashing when idling on main menu.
-- Fixed multiplayer in Farlight 84.
-- Fixed Proton 10.0-2 regression that caused weird window behavior in RiME with non-native aspect ratios.
-- Fixed Proton 10 regressions:
-  - Atelier Yumia: The Alchemist of Memories & the Envisioned Land no longer fails to play cutscenes.
+- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, **Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force.**
+- **Fixed dropdown menus closing immediately after opening them in Doom Eternal.**
+- **Improved performance in Rocket League and Unreal Tournament 3.**
+- **Fixed cutscene pausing / skipping in Dungeon Lords Steam Edition.**
+- **Fixed blue tint in Resident Evil Village videos.**
+- **Fixed Predecessor crashing after a recent game update.**
+- **Fixed short freezes happening every 5 min in Deadlock.**
+- **Updated Wine Mono to [10.1.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.1.0).**
+- **Fixed Proton Experimental regressions:**
+  - **Phasmophobia should no longer have performance dips after joining a match.**
+  - **Red Dead Redemption 2 should have working HDR again.**
+- **Fixed Proton 10 regressions:**
+  - **Assetto Corsa EVO should no longer reset modified autocenter strength.**
+  - **LEGO Indiana Jones: The Original Adventures should correctly load controller mapping when using Steam Input.**
+  - **Unplugging a controller should no longer break keyboard input in INSIDE.**
   - METAL GEAR SOLID V: THE PHANTOM PAIN no longer crashes at the start of Chapter 1 video.
   - Resident Evil Village no longer freezes after cutscenes.
   - Ride 2 is playable again.
@@ -23,6 +28,12 @@
   - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
   - Rockstar Launcher's birthday date selection dropdowns work again.
   - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+- Fixed The Finals kicking players after a game update.
+- Fixed Avatar: Frontiers of Pandora having a HDD nag when installed on a SSD.
+- Fixed METAL GEAR SOLID V: THE PHANTOM PAIN having crackling during cutscenes on Steam Deck.
+- Fixed long loading times in God Eater 2 Rage Burst.
+- Fixed Spark & Kling crashing when idling on main menu.
+- Fixed multiplayer in Farlight 84.
 - Fixed internet radio in Motor Town: Behind The Wheel.
 - Fixed broken CD key entry field in Age of Empires III.
 - Fixed DualSense controllers registering spurious touchpad clicks over Bluetooth.
