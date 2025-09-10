@@ -11,7 +11,7 @@
 - **Updated Wine Mono to [10.2.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.2.0).**
 - **Fixed Proton 10 regressions:**
   - **Alien: Rogue Incursion VR is playable again.**
-  - **Quake IV should no longer have issues with mouse input in full screen mode.**
+  - **Quake IV and DOOM 3 should no longer have issues with mouse input in full screen mode.**
   - Alien: Rogue Incursion VR is playable again.
   - Quake IV should no longer have issues with mouse input in full screen mode.
   - Assetto Corsa EVO should no longer reset modified autocenter strength.
