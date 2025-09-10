@@ -1,21 +1,22 @@
-## Available in Proton Experimental (as of 2025-08-28):
+## Available in Proton Experimental (as of 2025-09-10):
 
 - All changes from Proton 10.0-2.
-- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, **Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force.**
-- **Fixed dropdown menus closing immediately after opening them in Doom Eternal.**
-- **Improved performance in Rocket League and Unreal Tournament 3.**
-- **Fixed cutscene pausing / skipping in Dungeon Lords Steam Edition.**
-- **Fixed blue tint in Resident Evil Village videos.**
-- **Fixed Predecessor crashing after a recent game update.**
-- **Fixed short freezes happening every 5 min in Deadlock.**
-- **Updated Wine Mono to [10.1.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.1.0).**
+- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, **Arken Age, Ninja Reflex: Steamworks Edition.**
 - **Fixed Proton Experimental regressions:**
-  - **Phasmophobia should no longer have performance dips after joining a match.**
-  - **Red Dead Redemption 2 should have working HDR again.**
+  - **Fixed Red Dead Redemption 2 hanging on a black screen on certain setups**
+- **Fixed Tales Of Berseria crashing with certain paths used for the location of the Steam Library.**
+- **Fixed Dune: Awakening wrongly displaying warning about hard drive below minimum requirements.**
+- **Fixed Dune: Awakening displaying warning about graphics drivers with AMD GPUs.**
+- **Fixed license agreement screen not working in Terminull Brigade.**
+- **Updated Wine Mono to [10.2.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.2.0).**
 - **Fixed Proton 10 regressions:**
-  - **Assetto Corsa EVO should no longer reset modified autocenter strength.**
-  - **LEGO Indiana Jones: The Original Adventures should correctly load controller mapping when using Steam Input.**
-  - **Unplugging a controller should no longer break keyboard input in INSIDE.**
+  - **Alien: Rogue Incursion VR is playable again.**
+  - **Quake IV should no longer have issues with mouse input in full screen mode.**
+  - Alien: Rogue Incursion VR is playable again.
+  - Quake IV should no longer have issues with mouse input in full screen mode.
+  - Assetto Corsa EVO should no longer reset modified autocenter strength.
+  - LEGO Indiana Jones: The Original Adventures should correctly load controller mapping when using Steam Input.
+  - Unplugging a controller should no longer break keyboard input in INSIDE.
   - METAL GEAR SOLID V: THE PHANTOM PAIN no longer crashes at the start of Chapter 1 video.
   - Resident Evil Village no longer freezes after cutscenes.
   - Ride 2 is playable again.
@@ -28,6 +29,12 @@
   - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
   - Rockstar Launcher's birthday date selection dropdowns work again.
   - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+- Fixed dropdown menus closing immediately after opening them in Doom Eternal.
+- Improved performance in Rocket League and Unreal Tournament 3.
+- Fixed cutscene pausing / skipping in Dungeon Lords Steam Edition.
+- Fixed blue tint in Resident Evil Village videos.
+- Fixed Predecessor crashing after a recent game update.
+- Fixed short freezes happening every 5 min in Deadlock.
 - Fixed The Finals kicking players after a game update.
 - Fixed Avatar: Frontiers of Pandora having a HDD nag when installed on a SSD.
 - Fixed METAL GEAR SOLID V: THE PHANTOM PAIN having crackling during cutscenes on Steam Deck.
