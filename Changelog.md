@@ -3,7 +3,7 @@
 - All changes from Proton 10.0-2.
 - Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, **Arken Age, Ninja Reflex: Steamworks Edition.**
 - **Fixed Proton Experimental regressions:**
-  - **Fixed Red Dead Redemption 2 hanging on a black screen on certain setups**
+  - **Red Dead Redemption 2 should no longer hang on a black screen on certain setups**
 - **Fixed Tales Of Berseria crashing with certain paths used for the location of the Steam Library.**
 - **Fixed Dune: Awakening wrongly displaying warning about hard drive below minimum requirements.**
 - **Fixed Dune: Awakening displaying warning about graphics drivers with AMD GPUs.**
