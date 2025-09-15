@@ -40,7 +40,6 @@
 - Fixed METAL GEAR SOLID V: THE PHANTOM PAIN having crackling during cutscenes on Steam Deck.
 - Fixed long loading times in God Eater 2 Rage Burst.
 - Fixed Spark & Kling crashing when idling on main menu.
-- Fixed multiplayer in Farlight 84.
 - Fixed internet radio in Motor Town: Behind The Wheel.
 - Fixed broken CD key entry field in Age of Empires III.
 - Fixed DualSense controllers registering spurious touchpad clicks over Bluetooth.
