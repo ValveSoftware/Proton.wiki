@@ -30,7 +30,7 @@
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
   - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
-  - Resident Evil 2 should no longers have issues when changing resolutions on GNOME.
+  - Resident Evil 2 should no longer have issues when changing resolutions on GNOME.
   - Crashlands 2 intro video is no longer distorted.
   - Malody V is playable again.
   - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
