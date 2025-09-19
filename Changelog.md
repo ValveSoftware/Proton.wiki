@@ -1,17 +1,24 @@
-## Available in Proton Experimental (as of 2025-09-10):
+## Available in Proton Experimental (as of 2025-09-19):
 
 - All changes from Proton 10.0-2.
-- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, **Arken Age, Ninja Reflex: Steamworks Edition.**
+- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, **Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament.
+- **Mitigated OpenSSL-related issues in Agony UNRATED that happen on newer Intel CPUs.**
+- **Fixed Counter-Strike rarely crashing when connecting to matches.**
+- **Fixed Sea Power not playing background music.**
+- **Fixed Alone in the Dark (2008), DiRT, Disney Universe, Hard Truck Apocalypse: Rise of Clans / Ex Machina: Meridian 113, Dino D-Day and Prototype 2 not running on CPU with high core count.**
+- **Fixed Disgaea PC not displaying controller icons correctly**
+- **Fixed language selection not working in Black Squad's launcher.**
+- **Fixed video playback in The Heart of Influencer and Superscout.**
 - **Fixed Proton Experimental regressions:**
-  - **Red Dead Redemption 2 should no longer hang on a black screen on certain setups**
-- **Fixed Tales Of Berseria crashing with certain paths used for the location of the Steam Library.**
-- **Fixed Dune: Awakening wrongly displaying warning about hard drive below minimum requirements.**
-- **Fixed Dune: Awakening displaying warning about graphics drivers with AMD GPUs.**
-- **Fixed license agreement screen not working in Terminull Brigade.**
-- **Updated Wine Mono to [10.2.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.2.0).**
-- **Fixed Proton 10 regressions:**
-  - **Alien: Rogue Incursion VR is playable again.**
-  - **Quake IV and DOOM 3 should no longer have issues with mouse input in full screen mode.**
+  - **Some AVPro videos in VRChat should no longer be distorted.**
+- Fixed Tales Of Berseria crashing with certain paths used for the location of the Steam Library.
+- Fixed Dune: Awakening wrongly displaying warning about hard drive below minimum requirements.
+- Fixed Dune: Awakening displaying warning about graphics drivers with AMD GPUs.
+- Fixed license agreement screen not working in Terminull Brigade.
+- Updated Wine Mono to [10.2.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.2.0).
+- Fixed Proton 10 regressions:
+  - Alien: Rogue Incursion VR is playable again.
+  - Quake IV and DOOM 3 should no longer have issues with mouse input in full screen mode.
   - Alien: Rogue Incursion VR is playable again.
   - Quake IV should no longer have issues with mouse input in full screen mode.
   - Assetto Corsa EVO should no longer reset modified autocenter strength.
