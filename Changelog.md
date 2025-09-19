@@ -6,7 +6,7 @@
 - **Fixed Counter-Strike rarely crashing when connecting to matches.**
 - **Fixed Sea Power not playing background music.**
 - **Fixed Alone in the Dark (2008), DiRT, Disney Universe, Hard Truck Apocalypse: Rise of Clans / Ex Machina: Meridian 113, Dino D-Day and Prototype 2 not running on CPU with high core count.**
-- **Fixed Disgaea PC not displaying controller icons correctly**
+- **Fixed Disgaea PC not displaying controller icons correctly.**
 - **Fixed language selection not working in Black Squad's launcher.**
 - **Fixed video playback in The Heart of Influencer and Superscout.**
 - **Fixed Proton Experimental regressions:**
