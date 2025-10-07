@@ -1,7 +1,7 @@
 ## Available in Proton Experimental (as of 2025-10-07):
 
 - All changes from Proton 10.0-2.
-- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, **Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH**
+- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, **Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH.**
 - **Fixed Sony controllers not working in God of War: Ragnarok on Steam Deck in handheld mode.**
 - **Fixed The Quarry not being playable on OLED Steam Decks.**
 - **Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.**
