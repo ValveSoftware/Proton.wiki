@@ -1,25 +1,21 @@
-## Available in Proton Experimental (as of 2025-10-07):
+## Available in Proton Experimental (as of 2025-10-17):
 
 - All changes from Proton 10.0-2.
-- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, **Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH.**
-- **Fixed Sony controllers not working in God of War: Ragnarok on Steam Deck in handheld mode.**
-- **Fixed The Quarry not being playable on OLED Steam Decks.**
-- **Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.**
-- **Fixed HDR in Far Cry 5 on OLED Steam Decks.**
-- **Fixed For Honor not starting on non-Steam Decks.**
-- Mitigated OpenSSL-related issues in Agony UNRATED that happen on newer Intel CPUs.
-- Fixed Counter-Strike rarely crashing when connecting to matches.
-- Fixed Sea Power not playing background music.
-- Fixed Alone in the Dark (2008), DiRT, Disney Universe, Hard Truck Apocalypse: Rise of Clans / Ex Machina: Meridian 113, Dino D-Day and Prototype 2 not running on CPU with high core count.
-- Fixed Disgaea PC not displaying controller icons correctly.
-- Fixed language selection not working in Black Squad's launcher.
-- Fixed video playback in The Heart of Influencer and Superscout.
-- Fixed Tales Of Berseria crashing with certain paths used for the location of the Steam Library.
-- Fixed Dune: Awakening wrongly displaying warning about hard drive below minimum requirements.
-- Fixed Dune: Awakening displaying warning about graphics drivers with AMD GPUs.
-- Fixed license agreement screen not working in Terminull Brigade.
-- Updated Wine Mono to [10.2.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.2.0).
-- Fixed Proton 10 regressions:
+- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH.
+- **Fixed server / lobby listing in Men of War II.**
+- **Fixed Atelier Resleriana [JP] not working on certain setups.**
+- **Fixed Ultimate Marvel vs Capcom 3 crashing with monitors that support many resolutions.**
+- **Fixed store in For Honor not working on desktops.**
+- **Fixed Cladun X3 hanging on exit.**
+- **Fixed Rec Room not being playable after a recent game update.**
+- **Fixed in-game screenshot feature in Mohrta.**
+- **Fixed Assassin's Creed Shadow not being playable after a recent game** update.**
+- **Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.**
+- **Fixed drag and drop not working correctly in Timberborn.**
+- **Fixed Proton 10 regressions:**
+  - **GodsArena Online is now registering touch/mouse input correctly.**
+  - **Lost Planet: Extreme Condition is playable again.**
+  - **Dune: Awakening no longer shows GPU driver warning.**
   - Alien: Rogue Incursion VR is playable again.
   - Quake IV and DOOM 3 should no longer have issues with mouse input in full screen mode.
   - Alien: Rogue Incursion VR is playable again.
@@ -39,6 +35,23 @@
   - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
   - Rockstar Launcher's birthday date selection dropdowns work again.
   - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+- Fixed Sony controllers not working in God of War: Ragnarok on Steam Deck in handheld mode.
+- Fixed The Quarry not being playable on OLED Steam Decks.
+- Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.
+- Fixed HDR in Far Cry 5 on OLED Steam Decks.
+- Fixed For Honor not starting on non-Steam Decks.
+- Mitigated OpenSSL-related issues in Agony UNRATED that happen on newer Intel CPUs.
+- Fixed Counter-Strike rarely crashing when connecting to matches.
+- Fixed Sea Power not playing background music.
+- Fixed Alone in the Dark (2008), DiRT, Disney Universe, Hard Truck Apocalypse: Rise of Clans / Ex Machina: Meridian 113, Dino D-Day and Prototype 2 not running on CPU with high core count.
+- Fixed Disgaea PC not displaying controller icons correctly.
+- Fixed language selection not working in Black Squad's launcher.
+- Fixed video playback in The Heart of Influencer and Superscout.
+- Fixed Tales Of Berseria crashing with certain paths used for the location of the Steam Library.
+- Fixed Dune: Awakening wrongly displaying warning about hard drive below minimum requirements.
+- Fixed Dune: Awakening displaying warning about graphics drivers with AMD GPUs.
+- Fixed license agreement screen not working in Terminull Brigade.
+- Updated Wine Mono to [10.2.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.2.0).
 - Fixed dropdown menus closing immediately after opening them in Doom Eternal.
 - Improved performance in Rocket League and Unreal Tournament 3.
 - Fixed cutscene pausing / skipping in Dungeon Lords Steam Edition.
