@@ -11,7 +11,7 @@
 - **Fixed in-game screenshot feature in Mohrta.**
 - **Fixed Assassin's Creed Shadow not being playable after a recent game** update.**
 - **Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.**
-- **Fixed drag and drop not working correctly in Timberborn.**
+- **Fixed drag and drop not working correctly in games using newer Unity versions including Timberborn and Master of Command Demo.**
 - **Fixed Proton 10 regressions:**
   - **GodsArena Online is now registering touch/mouse input correctly.**
   - **Lost Planet: Extreme Condition is playable again.**
