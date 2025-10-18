@@ -9,7 +9,7 @@
 - **Fixed Cladun X3 hanging on exit.**
 - **Fixed Rec Room not being playable after a recent game update.**
 - **Fixed in-game screenshot feature in Mohrta.**
-- **Fixed Assassin's Creed Shadow not being playable after a recent game** update.**
+- **Fixed Assassin's Creed Shadow not being playable after a recent game update.**
 - **Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.**
 - **Fixed drag and drop not working correctly in games using newer Unity versions including Timberborn and Master of Command Demo.**
 - **Fixed Proton 10 regressions:**
