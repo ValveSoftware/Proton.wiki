@@ -1,21 +1,23 @@
-## Available in Proton Experimental (as of 2025-10-17):
+## Available in Proton Experimental (as of 2025-10-24):
 
 - All changes from Proton 10.0-2.
-- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH.
-- **Fixed server / lobby listing in Men of War II.**
-- **Fixed Atelier Resleriana [JP] not working on certain setups.**
-- **Fixed Ultimate Marvel vs Capcom 3 crashing with monitors that support many resolutions.**
-- **Fixed store in For Honor not working on desktops.**
-- **Fixed Cladun X3 hanging on exit.**
-- **Fixed Rec Room not being playable after a recent game update.**
-- **Fixed in-game screenshot feature in Mohrta.**
-- **Fixed Assassin's Creed Shadow not being playable after a recent game update.**
-- **Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.**
-- **Fixed drag and drop not working correctly in games using newer Unity versions including Timberborn and Master of Command Demo.**
+- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, **Quantum Threshold, REACH, Fellowship, AQUARIUM, 懒人修仙传2, Ring Runner: Flight of the Sages.**
+- **Fixed haptics support for DualSense controllers which should now work in most games that support it.**
+- **Improved support for Sony controllers in Tekken 8.**
+- **Fixed Marvel Rivals crashing in benchmark with AMD GPUs.**
+- **Fixed Assassin's Creed Shadows and Wild Assault incorrectly warning about being installed on a HDD.**
+- **Fixed Proton Experimental regressions:**
+  - **Batman: Arkham City GOTY should display the splash screen correctly again.**
+- **Added support for voice recognition of additional languages in Phasmophobia.**
+- **Fixed Sword of the Stars: The Pit crashing when clicking an enemy.**
+- **Fixed a crash in Marvin's Mittens after the cutscenes.**
+- **Fixed Lemma randomly crashing.**
+- **Updated Wine Mono to [10.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.3.0).**
 - **Fixed Proton 10 regressions:**
-  - **GodsArena Online is now registering touch/mouse input correctly.**
-  - **Lost Planet: Extreme Condition is playable again.**
-  - **Dune: Awakening no longer shows GPU driver warning.**
+  - **Camera panning should work as expected in Dungeons & Dragons Online.**
+  - GodsArena Online is now registering touch/mouse input correctly.
+  - Lost Planet: Extreme Condition is playable again.
+  - Dune: Awakening no longer shows GPU driver warning.
   - Alien: Rogue Incursion VR is playable again.
   - Quake IV and DOOM 3 should no longer have issues with mouse input in full screen mode.
   - Alien: Rogue Incursion VR is playable again.
@@ -35,6 +37,16 @@
   - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
   - Rockstar Launcher's birthday date selection dropdowns work again.
   - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+- Fixed server / lobby listing in Men of War II.
+- Fixed Atelier Resleriana [JP] not working on certain setups.
+- Fixed Ultimate Marvel vs Capcom 3 crashing with monitors that support many resolutions.
+- Fixed store in For Honor not working on desktops.
+- Fixed Cladun X3 hanging on exit.
+- Fixed Rec Room not being playable after a recent game update.
+- Fixed in-game screenshot feature in Mohrta.
+- Fixed Assassin's Creed Shadow not being playable after a recent game update.
+- Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.
+- Fixed drag and drop not working correctly in games using newer Unity versions including Timberborn and Master of Command Demo.
 - Fixed Sony controllers not working in God of War: Ragnarok on Steam Deck in handheld mode.
 - Fixed The Quarry not being playable on OLED Steam Decks.
 - Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.
