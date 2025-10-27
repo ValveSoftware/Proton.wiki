@@ -1,7 +1,7 @@
 ## Available in Proton Experimental (as of 2025-10-24):
 
 - All changes from Proton 10.0-2.
-- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, **Quantum Threshold, REACH, Fellowship, AQUARIUM, 懒人修仙传2, Ring Runner: Flight of the Sages.**
+- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, **Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages.**
 - **Fixed haptics support for DualSense controllers which should now work in most games that support it.**
 - **Improved support for Sony controllers in Tekken 8.**
 - **Fixed Marvel Rivals crashing in benchmark with AMD GPUs.**
