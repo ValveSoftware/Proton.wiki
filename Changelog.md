@@ -1,20 +1,21 @@
-## Available in Proton Experimental (as of 2025-10-24):
+## Available in Proton Experimental (as of 2025-11-07):
 
 - All changes from Proton 10.0-2.
-- Now playable: The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, **Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages.**
-- **Fixed haptics support for DualSense controllers which should now work in most games that support it.**
-- **Improved support for Sony controllers in Tekken 8.**
-- **Fixed Marvel Rivals crashing in benchmark with AMD GPUs.**
-- **Fixed Assassin's Creed Shadows and Wild Assault incorrectly warning about being installed on a HDD.**
-- **Fixed Proton Experimental regressions:**
-  - **Batman: Arkham City GOTY should display the splash screen correctly again.**
-- **Added support for voice recognition of additional languages in Phasmophobia.**
-- **Fixed Sword of the Stars: The Pit crashing when clicking an enemy.**
-- **Fixed a crash in Marvin's Mittens after the cutscenes.**
-- **Fixed Lemma randomly crashing.**
-- **Updated Wine Mono to [10.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.3.0).**
+- **Now playable:** The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, **Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach.**
+- **Fixed audio playback in Rocket Jockey.**
+- **Fixed Crystal of Atlan crashing on dekstops.**
+- **Fixed Rocket Jockey not being playable on some installation.**
+- **Fixed mouse cursor wrapping issues for Hell Yeah!, CastleMiner Z Eterium, Blood and Bacon.**
+- **Fixed Arc Riders stutter when changing game settings on some system.**
+- **Fixed long wait on every launch of many Xbox Game Studios games including Avowed, Grounded 2, Indiana Jones and the Great Circle, and The Outer Worlds 2.**
+- **Fixed video playback in Conquer the World.**
+- **Fixed video playback in Okayunyumu!.**
+- **Fixed glitchy video playback in Satisfactory.**
+- **Fixed 7.1 audio channel mapping in Ghost of Tsushima DIRECTOR'S CUT, Clair Obscur: Expedition 33 and potentially many other games.****
 - **Fixed Proton 10 regressions:**
-  - **Camera panning should work as expected in Dungeons & Dragons Online.**
+  - **Killer Instinct should no longer crash at the end of match.**
+  - **Steam Workshop integration in The Conquest of Go should work again.**
+  - Camera panning should work as expected in Dungeons & Dragons Online.
   - GodsArena Online is now registering touch/mouse input correctly.
   - Lost Planet: Extreme Condition is playable again.
   - Dune: Awakening no longer shows GPU driver warning.
@@ -37,6 +38,15 @@
   - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
   - Rockstar Launcher's birthday date selection dropdowns work again.
   - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+- Fixed haptics support for DualSense controllers which should now work in most games that support it.
+- Improved support for Sony controllers in Tekken 8.
+- Fixed Marvel Rivals crashing in benchmark with AMD GPUs.
+- Fixed Assassin's Creed Shadows and Wild Assault incorrectly warning about being installed on a HDD.
+- Added support for voice recognition of additional languages in Phasmophobia.
+- Fixed Sword of the Stars: The Pit crashing when clicking an enemy.
+- Fixed a crash in Marvin's Mittens after the cutscenes.
+- Fixed Lemma randomly crashing.
+- Updated Wine Mono to [10.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.3.0).
 - Fixed server / lobby listing in Men of War II.
 - Fixed Atelier Resleriana [JP] not working on certain setups.
 - Fixed Ultimate Marvel vs Capcom 3 crashing with monitors that support many resolutions.
