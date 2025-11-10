@@ -11,7 +11,7 @@
 - **Fixed video playback in Conquer the World.**
 - **Fixed video playback in Okayunyumu!.**
 - **Fixed glitchy video playback in Satisfactory.**
-- **Fixed 7.1 audio channel mapping in Ghost of Tsushima DIRECTOR'S CUT, Clair Obscur: Expedition 33 and potentially many other games.****
+- **Fixed 7.1 audio channel mapping in Ghost of Tsushima DIRECTOR'S CUT, Clair Obscur: Expedition 33 and potentially many other games.**
 - **Fixed Proton 10 regressions:**
   - **Killer Instinct should no longer crash at the end of match.**
   - **Steam Workshop integration in The Conquest of Go should work again.**
