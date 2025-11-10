@@ -3,7 +3,7 @@
 - All changes from Proton 10.0-2.
 - **Now playable:** The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, **Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach.**
 - **Fixed audio playback in Rocket Jockey.**
-- **Fixed Crystal of Atlan crashing on dekstops.**
+- **Fixed Crystal of Atlan crashing on desktops.**
 - **Fixed Rocket Jockey not being playable on some installation.**
 - **Fixed mouse cursor wrapping issues for Hell Yeah!, CastleMiner Z Eterium, Blood and Bacon.**
 - **Fixed ARC Raiders stutter when changing game settings on some system.**
