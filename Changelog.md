@@ -6,7 +6,7 @@
 - **Fixed Crystal of Atlan crashing on dekstops.**
 - **Fixed Rocket Jockey not being playable on some installation.**
 - **Fixed mouse cursor wrapping issues for Hell Yeah!, CastleMiner Z Eterium, Blood and Bacon.**
-- **Fixed Arc Raiders stutter when changing game settings on some system.**
+- **Fixed ARC Raiders stutter when changing game settings on some system.**
 - **Fixed long wait on every launch of many Xbox Game Studios games including Avowed, Grounded 2, Indiana Jones and the Great Circle, and The Outer Worlds 2.**
 - **Fixed video playback in Conquer the World.**
 - **Fixed video playback in Okayunyumu!.**
