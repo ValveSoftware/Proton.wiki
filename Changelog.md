@@ -1,52 +1,43 @@
 ## Available in Proton Experimental (as of 2025-11-07):
 
-- All changes from Proton 10.0-2.
-- **Now playable:** The Riftbreaker: Multiplayer Playtest, Far Horizon, Grim Fandango Remastered (AMD & Intel GPUs), SSR Wives: The Murder Of My Winter Crush Demo, Firefly Village, The Crew Motorfest, Viking Rise: Valhalla, Mary Skelter: Nightmares, Fairy Fencer F Advent Dark Force, Arken Age, Ninja Reflex: Steamworks Edition, Act of War: Direct Action (with AMD GPUs), Starlight Re:Volver, Gemstones, Warnament, Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, **Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach.**
-- **Fixed audio playback in Rocket Jockey.**
-- **Fixed Crystal of Atlan crashing on desktops.**
-- **Fixed Rocket Jockey not being playable on some installation.**
-- **Fixed mouse cursor wrapping issues for Hell Yeah!, CastleMiner Z Eterium, Blood and Bacon.**
-- **Fixed ARC Raiders stutter when changing game settings on some system.**
-- **Fixed long wait on every launch of many Xbox Game Studios games including Avowed, Grounded 2, Indiana Jones and the Great Circle, and The Outer Worlds 2.**
-- **Fixed video playback in Conquer the World.**
-- **Fixed video playback in Okayunyumu!.**
-- **Fixed glitchy video playback in Satisfactory.**
-- **Fixed 7.1 audio channel mapping in Ghost of Tsushima DIRECTOR'S CUT, Clair Obscur: Expedition 33 and potentially many other games.**
-- **Fixed Proton 10 regressions:**
-  - **Killer Instinct should no longer crash at the end of match.**
-  - **Steam Workshop integration in The Conquest of Go should work again.**
-  - Camera panning should work as expected in Dungeons & Dragons Online.
-  - GodsArena Online is now registering touch/mouse input correctly.
-  - Lost Planet: Extreme Condition is playable again.
-  - Dune: Awakening no longer shows GPU driver warning.
-  - Alien: Rogue Incursion VR is playable again.
-  - Quake IV and DOOM 3 should no longer have issues with mouse input in full screen mode.
-  - Alien: Rogue Incursion VR is playable again.
-  - Quake IV should no longer have issues with mouse input in full screen mode.
-  - Assetto Corsa EVO should no longer reset modified autocenter strength.
-  - LEGO Indiana Jones: The Original Adventures should correctly load controller mapping when using Steam Input.
-  - Unplugging a controller should no longer break keyboard input in INSIDE.
-  - METAL GEAR SOLID V: THE PHANTOM PAIN no longer crashes at the start of Chapter 1 video.
-  - Resident Evil Village no longer freezes after cutscenes.
+- All changes from Proton 10.0-3.
+- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach.
+- Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.
+- Fixed HDR in Far Cry 5 on OLED Steam Decks.
+- Fixed For Honor not starting on non-Steam Decks.
+- Fixed audio playback in Rocket Jockey.
+- Fixed Crystal of Atlan crashing on desktops.
+- Fixed Rocket Jockey not being playable on some installation.
+- Fixed mouse cursor wrapping issues for Hell Yeah!, CastleMiner Z Eterium, Blood and Bacon.
+- Fixed ARC Raiders stutter when changing game settings on some system.
+- Fixed long wait on every launch of many Xbox Game Studios games including Avowed, Grounded 2, Indiana Jones and the Great Circle, and The Outer Worlds 2.
+- Fixed video playback in Conquer the World.
+- Fixed video playback in Okayunyumu!
+- Fixed glitchy video playback in Satisfactory.
+- Fixed 7.1 audio channel mapping in Ghost of Tsushima DIRECTOR'S CUT, Clair Obscur: Expedition 33 and potentially many other games.
+- Updated Wine Mono to [10.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.3.0).
+- Fixed Proton 10 regressions:
   - Ride 2 is playable again.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
   - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
   - Resident Evil 2 should no longer have issues when changing resolutions on GNOME.
-  - Crashlands 2 intro video is no longer distorted.
-  - Malody V is playable again.
-  - Videos in Resident Evil 7 Biohazard should play at a normal speed again on Steam Decks.
-  - Rockstar Launcher's birthday date selection dropdowns work again.
   - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+  - Killer Instinct should no longer crash at the end of match.
+  - Steam Workshop integration in The Conquest of Go should work again.
+  - Camera panning should work as expected in Dungeons & Dragons Online.
+  - GodsArena Online is now registering touch/mouse input correctly.
+  - Lost Planet: Extreme Condition is playable again.
+  - Dune: Awakening no longer shows GPU driver warning.
+  - Alien: Rogue Incursion VR is playable again.
 - Fixed haptics support for DualSense controllers which should now work in most games that support it.
 - Improved support for Sony controllers in Tekken 8.
 - Fixed Marvel Rivals crashing in benchmark with AMD GPUs.
 - Fixed Assassin's Creed Shadows and Wild Assault incorrectly warning about being installed on a HDD.
 - Added support for voice recognition of additional languages in Phasmophobia.
-- Fixed Sword of the Stars: The Pit crashing when clicking an enemy.
 - Fixed a crash in Marvin's Mittens after the cutscenes.
+- Fixed Sword of the Stars: The Pit crashing when clicking an enemy.
 - Fixed Lemma randomly crashing.
-- Updated Wine Mono to [10.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.3.0).
 - Fixed server / lobby listing in Men of War II.
 - Fixed Atelier Resleriana [JP] not working on certain setups.
 - Fixed Ultimate Marvel vs Capcom 3 crashing with monitors that support many resolutions.
@@ -62,45 +53,7 @@
 - Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.
 - Fixed HDR in Far Cry 5 on OLED Steam Decks.
 - Fixed For Honor not starting on non-Steam Decks.
-- Mitigated OpenSSL-related issues in Agony UNRATED that happen on newer Intel CPUs.
-- Fixed Counter-Strike rarely crashing when connecting to matches.
-- Fixed Sea Power not playing background music.
-- Fixed Alone in the Dark (2008), DiRT, Disney Universe, Hard Truck Apocalypse: Rise of Clans / Ex Machina: Meridian 113, Dino D-Day and Prototype 2 not running on CPU with high core count.
-- Fixed Disgaea PC not displaying controller icons correctly.
-- Fixed language selection not working in Black Squad's launcher.
-- Fixed video playback in The Heart of Influencer and Superscout.
-- Fixed Tales Of Berseria crashing with certain paths used for the location of the Steam Library.
-- Fixed Dune: Awakening wrongly displaying warning about hard drive below minimum requirements.
-- Fixed Dune: Awakening displaying warning about graphics drivers with AMD GPUs.
-- Fixed license agreement screen not working in Terminull Brigade.
-- Updated Wine Mono to [10.2.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.2.0).
-- Fixed dropdown menus closing immediately after opening them in Doom Eternal.
-- Improved performance in Rocket League and Unreal Tournament 3.
-- Fixed cutscene pausing / skipping in Dungeon Lords Steam Edition.
-- Fixed blue tint in Resident Evil Village videos.
-- Fixed Predecessor crashing after a recent game update.
-- Fixed short freezes happening every 5 min in Deadlock.
-- Fixed The Finals kicking players after a game update.
-- Fixed Avatar: Frontiers of Pandora having a HDD nag when installed on a SSD.
-- Fixed METAL GEAR SOLID V: THE PHANTOM PAIN having crackling during cutscenes on Steam Deck.
-- Fixed long loading times in God Eater 2 Rage Burst.
-- Fixed Spark & Kling crashing when idling on main menu.
-- Fixed internet radio in Motor Town: Behind The Wheel.
-- Fixed broken CD key entry field in Age of Empires III.
-- Fixed DualSense controllers registering spurious touchpad clicks over Bluetooth.
-- Fixed long loading times in God Eater Resurrection.
-- Fixed Crysis 3 getting stuck on an old EA Login page.
-- Fixed intro video in Warhammer 40,000: Dakka Squadron - Flyboyz Edition having no audio.
-- Fixed Warrior Maiden Lecia and the Lost Fortress hanging on exit.
-- Fixed video playback in Roboquest.
-- Fixed sending feedback not working in Cosmoteer: Starship Architect & Commander.
-- Fixed Teardown hanging when publishing a mod to the workshop.
-- Fixed a recent update causing Epic Games Store not launching under Proton.
-- Improved AVPro player compatibility in VRChat: fixed seeking, improved performance - less freezes and video playback should work in more cases than before.
-- Fixed seeking through videos in VRChat when using AVPro.
-- Fixed rendering issues in VR Slots 3D.
-- Fixed Chinese font rendering in Warage.
-- Fixed screen reader not working in Diablo 4 - requires download of Proton Voice Files.
+
 
 ## Available in Proton 10.0
 
