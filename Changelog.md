@@ -49,7 +49,6 @@
 - Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.
 - Fixed drag and drop not working correctly in games using newer Unity versions including Timberborn and Master of Command Demo.
 - Fixed Sony controllers not working in God of War: Ragnarok on Steam Deck in handheld mode.
-- Fixed The Quarry not being playable on OLED Steam Decks.
 - Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.
 - Fixed HDR in Far Cry 5 on OLED Steam Decks.
 - Fixed For Honor not starting on non-Steam Decks.
