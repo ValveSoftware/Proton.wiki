@@ -7,7 +7,7 @@
 - Fixed For Honor not starting on non-Steam Decks.
 - Fixed audio playback in Rocket Jockey.
 - Fixed Crystal of Atlan crashing on desktops.
-- Fixed Rocket Jockey not being playable on some installation.
+- Fixed Rocket Jockey not being playable on some installations.
 - Fixed mouse cursor wrapping issues for Hell Yeah!, CastleMiner Z Eterium, Blood and Bacon.
 - Fixed ARC Raiders stutter when changing game settings on some system.
 - Fixed long wait on every launch of many Xbox Game Studios games including Avowed, Grounded 2, Indiana Jones and the Great Circle, and The Outer Worlds 2.
@@ -17,7 +17,6 @@
 - Fixed 7.1 audio channel mapping in Ghost of Tsushima DIRECTOR'S CUT, Clair Obscur: Expedition 33 and potentially many other games.
 - Updated Wine Mono to [10.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.3.0).
 - Fixed Proton 10 regressions:
-  - Ride 2 is playable again.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
   - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
@@ -28,8 +27,6 @@
   - Camera panning should work as expected in Dungeons & Dragons Online.
   - GodsArena Online is now registering touch/mouse input correctly.
   - Lost Planet: Extreme Condition is playable again.
-  - Dune: Awakening no longer shows GPU driver warning.
-  - Alien: Rogue Incursion VR is playable again.
 - Fixed haptics support for DualSense controllers which should now work in most games that support it.
 - Improved support for Sony controllers in Tekken 8.
 - Fixed Marvel Rivals crashing in benchmark with AMD GPUs.
@@ -47,9 +44,6 @@
 - Fixed in-game screenshot feature in Mohrta.
 - Fixed Assassin's Creed Shadow not being playable after a recent game update.
 - Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.
-- Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.
-- Fixed HDR in Far Cry 5 on OLED Steam Decks.
-- Fixed For Honor not starting on non-Steam Decks.
 
 
 ## Available in Proton 10.0
