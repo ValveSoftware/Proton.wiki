@@ -1,7 +1,27 @@
-## Available in Proton Experimental (as of 2025-11-07):
+## Available in Proton Experimental (as of 2025-11-21):
 
 - All changes from Proton 10.0-3.
-- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach.
+- **Now playable:** Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, **NASCAR 25**.
+- **Fixed horizontal mouse scroll being incorrectly registered as back / forward buttons.**
+- **Fixed Ara: History Untold displaying GPU error.**
+- **Fixed intro video not looping in Blazblue Centralfiction.**
+- **Fixed Dragon's Dogma Dark Arisen crashing on system with long Steam Library path.**
+- **Fixed Proton Experimental regressions:**
+  - **Marvel Rivals is playable again.**
+  - **Skull & Bones is playable again.**
+- **Fixed Proton 10 regressions:**
+  - **Sackboy: A Big Adventure should no longer display a series of errors on.**
+  - **CHRONO TRIGGER should no longer flicker in full screen mode.**
+  - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
+  - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
+  - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
+  - Resident Evil 2 should no longer have issues when changing resolutions on GNOME.
+  - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+  - Killer Instinct should no longer crash at the end of match.
+  - Steam Workshop integration in The Conquest of Go should work again.
+  - Camera panning should work as expected in Dungeons & Dragons Online.
+  - GodsArena Online is now registering touch/mouse input correctly.
+  - Lost Planet: Extreme Condition is playable again.
 - Fixed Far Cry 5 showing old GPU drivers warning with AMD gpus.
 - Fixed HDR in Far Cry 5 on OLED Steam Decks.
 - Fixed For Honor not starting on non-Steam Decks.
@@ -16,17 +36,6 @@
 - Fixed glitchy video playback in Satisfactory.
 - Fixed 7.1 audio channel mapping in Ghost of Tsushima DIRECTOR'S CUT, Clair Obscur: Expedition 33 and potentially many other games.
 - Updated Wine Mono to [10.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.3.0).
-- Fixed Proton 10 regressions:
-  - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
-  - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
-  - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
-  - Resident Evil 2 should no longer have issues when changing resolutions on GNOME.
-  - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
-  - Killer Instinct should no longer crash at the end of match.
-  - Steam Workshop integration in The Conquest of Go should work again.
-  - Camera panning should work as expected in Dungeons & Dragons Online.
-  - GodsArena Online is now registering touch/mouse input correctly.
-  - Lost Planet: Extreme Condition is playable again.
 - Fixed haptics support for DualSense controllers which should now work in most games that support it.
 - Improved support for Sony controllers in Tekken 8.
 - Fixed Marvel Rivals crashing in benchmark with AMD GPUs.
