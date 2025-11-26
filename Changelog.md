@@ -1,17 +1,20 @@
-## Available in Proton Experimental (as of 2025-11-21):
+## Available in Proton Experimental (as of 2025-11-26):
 
 - All changes from Proton 10.0-3.
-- **Now playable:** Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, **NASCAR 25**.
-- **Fixed horizontal mouse scroll being incorrectly registered as back / forward buttons.**
-- **Fixed Ara: History Untold displaying GPU error.**
-- **Fixed intro video not looping in Blazblue Centralfiction.**
-- **Fixed Dragon's Dogma Dark Arisen crashing on system with long Steam Library path.**
-- **Fixed Proton Experimental regressions:**
-  - **Marvel Rivals is playable again.**
-  - **Skull & Bones is playable again.**
-- **Fixed Proton 10 regressions:**
-  - **Sackboy: A Big Adventure should no longer display a series of errors on.**
-  - **CHRONO TRIGGER should no longer flicker in full screen mode.**
+- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, NASCAR 25.
+- **Fixed Xalia not interacting correctly with dialogs produced by ARC Raiders.**
+- **Fixed Proton Experimental regression that caused games like Uno and Far Cry 4 to not start.**
+- **Fixed voice line playback in Rigid Force Alpha.**
+- Fixed horizontal mouse scroll being incorrectly registered as back / forward buttons.
+- Fixed Ara: History Untold displaying GPU error.
+- Fixed intro video not looping in Blazblue Centralfiction.
+- Fixed Dragon's Dogma Dark Arisen crashing on system with long Steam Library path.
+- Fixed Proton Experimental regressions:
+  - Marvel Rivals is playable again.
+  - Skull & Bones is playable again.
+- Fixed Proton 10 regressions:
+  - Sackboy: A Big Adventure should no longer display a series of errors on.
+  - CHRONO TRIGGER should no longer flicker in full screen mode.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
   - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
