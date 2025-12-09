@@ -8,7 +8,7 @@
 - **Fixed in-game browser in Figmin XR.**
 - **Fixed music playback in Transcendence.**
 - **Fixed black blocks in dialog windows created by ARC Raiders and The Finals.**
-- **Fixed Revolver360 Re:Actor crashing on keybaord input.**
+- **Fixed Revolver360 Re:Actor crashing on keyboard input.**
 - **Fixed text input in Secrets of Grindea.**
 - **Updated Wine Mono to [10.4.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.4.0).**
 - Fixed Xalia not interacting correctly with dialogs produced by ARC Raiders.
