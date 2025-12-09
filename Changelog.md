@@ -1,10 +1,19 @@
-## Available in Proton Experimental (as of 2025-11-26):
+## Available in Proton Experimental (as of 2025-12-09):
 
 - All changes from Proton 10.0-3.
-- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, NASCAR 25.
-- **Fixed Xalia not interacting correctly with dialogs produced by ARC Raiders.**
-- **Fixed Proton Experimental regression that caused games like Uno and Far Cry 4 to not start.**
-- **Fixed voice line playback in Rigid Force Alpha.**
+- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, NASCAR 25, **Girls' Frontline, Modules, Distant Worlds 2, Chronology.**
+- **Fixed Mystery Manor: Hidden Objects not displaying anything on gamescope.**
+- **Fixed broken account switching in Crystal of Atlan with gamescope.**
+- **Fixed Adventures Of Fluzz wrongly displaying "No Device" window which made game unplayable with gamescope.**
+- **Fixed in-game browser in Figmin XR.**
+- **Fixed music playback in Transcendence.**
+- **Fixed black blocks in dialog windows created by ARC Raiders and The Finals.**
+- **Fixed Revolver360 Re:Actor crashing on keybaord input.**
+- **Fixed text input in Secrets of Grindea.**
+- **Updated Wine Mono to [10.4.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.4.0).**
+- Fixed Xalia not interacting correctly with dialogs produced by ARC Raiders.
+- Fixed Proton Experimental regression that caused games like Uno and Far Cry 4 to not start.
+- Fixed voice line playback in Rigid Force Alpha.
 - Fixed horizontal mouse scroll being incorrectly registered as back / forward buttons.
 - Fixed Ara: History Untold displaying GPU error.
 - Fixed intro video not looping in Blazblue Centralfiction.
