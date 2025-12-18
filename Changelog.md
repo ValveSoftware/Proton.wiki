@@ -1,7 +1,7 @@
 ## Available in Proton Experimental (as of 2025-12-09):
 
 - All changes from Proton 10.0-3.
-- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, NASCAR 25, **Girls' Frontline, Modules, Distant Worlds 2, Chronology.**
+- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, **Girls' Frontline, Modules, Distant Worlds 2, Chronology.**
 - **Fixed Mystery Manor: Hidden Objects not displaying anything on gamescope.**
 - **Fixed broken account switching in Crystal of Atlan with gamescope.**
 - **Fixed Adventures Of Fluzz wrongly displaying "No Device" window which made game unplayable with gamescope.**
