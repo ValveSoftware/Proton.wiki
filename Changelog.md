@@ -22,7 +22,7 @@
   - Marvel Rivals is playable again.
   - Skull & Bones is playable again.
 - Fixed Proton 10 regressions:
-  - Sackboy: A Big Adventure should no longer display a series of errors on.
+  - Sackboy: A Big Adventure should no longer display a series of errors on fresh prefix.
   - CHRONO TRIGGER should no longer flicker in full screen mode.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
@@ -63,7 +63,7 @@
 - Fixed Cladun X3 hanging on exit.
 - Fixed Rec Room not being playable after a recent game update.
 - Fixed in-game screenshot feature in Mohrta.
-- Fixed Assassin's Creed Shadow not being playable after a recent game update.
+- Fixed Assassin's Creed Shadows not being playable after a recent game update.
 - Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.
 
 
