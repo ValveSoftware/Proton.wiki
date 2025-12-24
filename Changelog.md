@@ -1,7 +1,7 @@
 ## Available in Proton Experimental (as of 2025-12-23):
 
 - All changes from Proton 10.0-3.
-- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, Girls' Frontline, Modules, Distant Worlds 2, Chronology, **CoD: Black Ops Cold War, From Dust, DCS World Steam Edition.**
+- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, Girls' Frontline, Modules, Distant Worlds 2, Chronology, **From Dust, DCS World Steam Edition.**
 - **Fixed Agatha Christie: Evil Under the Sun not being playable in French.**
 - **Fixed Proton Experimental regression that caused Farlight 84 to not register controller inputs.**
 - **Fixed Rec Room not being playable after a recent game update.**
