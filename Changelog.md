@@ -7,7 +7,7 @@
 - **Updated Wine Mono to [10.4.1](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.4.1).**
 - **Improved VR support so that No Man's Sky VR mode is playable again.**
 - **Fixed VR controller tracking in Microsoft Flight Simulator.**
-- **Improved rendering of Rockstar Launcher poppups.**
+- **Improved rendering of Rockstar Launcher popups.**
 - Fixed Agatha Christie: Evil Under the Sun not being playable in French.
 - Fixed Proton Experimental regression that caused Farlight 84 to not register controller inputs.
 - Fixed Rec Room not being playable after a recent game update.
