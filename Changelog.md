@@ -1,15 +1,21 @@
-## Available in Proton Experimental (as of 2025-12-23):
+## Available in Proton Experimental (as of 2026-01-16):
 
 - All changes from Proton 10.0-3.
-- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, Girls' Frontline, Modules, Distant Worlds 2, Chronology, **From Dust, DCS World Steam Edition.**
-- **Fixed Agatha Christie: Evil Under the Sun not being playable in French.**
-- **Fixed Proton Experimental regression that caused Farlight 84 to not register controller inputs.**
-- **Fixed Rec Room not being playable after a recent game update.**
-- **Fixed Warframe launcher not rendering Thai text correctly.**
-- **Fixed CHRONO TRIGGER flickering in windowed mode with certain resolutions when using Gamescope.**
-- **Fixed audio crackling in opening videos of Darksiders Warmastered Edition.**
-- **Fixed Proton 10 regressions:**
-  - **Video playback is working yet again for GODBREAKERS, Indivisible, and King of Bones.**
+- Now playable: Surgeon Simulator: Experience Reality, Changeling VR, Summoners War: RUSH, Quantum Threshold, REACH, Fellowship, 懒人修仙传2, Ring Runner: Flight of the Sages, Metal Slug: Awakening, The Obsessive Shadow, Drop Dead: The Cabin, Lost Memories 3 Side Stories, Death by Scrolling, Stellar Reach, Girls' Frontline, Modules, Distant Worlds 2, Chronology, From Dust, DCS World Steam Edition.
+- **Fixed Judgment freezing during tailing missions on most setups.**
+- **Made more games using MonoGame playable.**
+- **Updated Wine Mono to [10.4.1](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-10.4.1).**
+- **Improved VR support so that No Man's Sky VR mode is playable again.**
+- **Fixed VR controller tracking in Microsoft Flight Simulator.**
+- **Improved rendering of Rockstar Launcher poppups.**
+- Fixed Agatha Christie: Evil Under the Sun not being playable in French.
+- Fixed Proton Experimental regression that caused Farlight 84 to not register controller inputs.
+- Fixed Rec Room not being playable after a recent game update.
+- Fixed Warframe launcher not rendering Thai text correctly.
+- Fixed CHRONO TRIGGER flickering in windowed mode with certain resolutions when using Gamescope.
+- Fixed audio crackling in opening videos of Darksiders Warmastered Edition.
+- Fixed Proton 10 regressions:
+  - Video playback is working yet again for GODBREAKERS, Indivisible, and King of Bones.
   - Sackboy: A Big Adventure should no longer display a series of errors on fresh prefix.
   - CHRONO TRIGGER should no longer flicker in full screen mode.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
