@@ -80,7 +80,7 @@
 ## Available in Proton 10.0
 ### Changelog
 
-### Proton 10.0-34
+### Proton 10.0-4
 
 - Now playable (previously worked with Proton Experimental):
   - Surgeon Simulator: Experience Reality
