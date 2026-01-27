@@ -1,7 +1,7 @@
 ## Available in Proton Experimental (as of 2026-01-16):
 
 - All changes from Proton 10.0-4.
-- Now playable: From Dust, DCS World Steam Edition.
+- Now playable: From Dust.
 - **Fixed Judgment freezing during tailing missions on most setups.**
 - **Made more games using MonoGame playable.**
 - **Improved VR support so that No Man's Sky VR mode is playable again.**
