@@ -53,7 +53,7 @@
 - Fixed music playback in Transcendence.
 - Fixed Mystery Manor: Hidden Objects not displaying anything on gamescope.
 - Fixed HDR in Far Cry 5 on OLED Steam Decks.
-- Fixed Crystal of Atlan crashing on dekstops.
+- Fixed Crystal of Atlan crashing on desktops.
 - Fixed broken account switching in Crystal of Atlan with gamescope.
 - Fixed Adventures Of Fluzz wrongly displaying "No Device" window which made game unplayable with gamescope.
 - Fixed Marvel Rivals crashing in benchmark with AMD GPUs.
