@@ -2,11 +2,15 @@
 
 - All changes from Proton 10.0-4.
 - Now playable: From Dust.
-- **Fixed Judgment freezing during tailing missions on most setups.**
-- **Made more games using MonoGame playable.**
-- **Improved VR support so that No Man's Sky VR mode is playable again.**
-- **Fixed VR controller tracking in Microsoft Flight Simulator.**
-- **Improved rendering of Rockstar Launcher popups.**
+- **Fixed many EA games being uplayable after a recent EA Desktop update.**
+- **Fixed The King of Fighters XIII Global Match freezing when playing videos from the gallery.**
+- **Fixed lag spikes caused by Steam overlay being opened for prolonged time.**
+- **Fixed Hollow Knight Beta update wrongly registering Steam Deck's Steam button as a left trigger.** 
+- Fixed Judgment freezing during tailing missions on most setups.
+- Made more games using MonoGame playable.
+- Improved VR support so that No Man's Sky VR mode is playable again.
+- Fixed VR controller tracking in Microsoft Flight Simulator.
+- Improved rendering of Rockstar Launcher popups.
 - Fixed Rec Room not being playable after a recent game update.
 - Fixed CHRONO TRIGGER flickering in windowed mode with certain resolutions when using Gamescope.
 - Fixed audio crackling in opening videos of Darksiders Warmastered Edition.
@@ -15,6 +19,7 @@
 - Fixed glitchy video playback in Satisfactory.
 - Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.
 - Fixed Proton 10 regressions:
+  - **Fixed Disintegration getting stuck on the first loading screen.**
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
   - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
