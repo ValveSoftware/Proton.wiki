@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2026-01-16):
+## Available in Proton Experimental (as of 2026-01-29):
 
 - All changes from Proton 10.0-4.
 - Now playable: From Dust.
