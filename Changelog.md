@@ -1,11 +1,18 @@
-## Available in Proton Experimental (as of 2026-01-29):
+## Available in Proton Experimental (as of 2026-02-11):
 
 - All changes from Proton 10.0-4.
-- Now playable: From Dust.
-- **Fixed many EA games being uplayable after a recent EA Desktop update.**
-- **Fixed The King of Fighters XIII Global Match freezing when playing videos from the gallery.**
-- **Fixed lag spikes caused by Steam overlay being opened for prolonged time.**
-- **Fixed Hollow Knight Beta update wrongly registering Steam Deck's Steam button as a left trigger.** 
+- **Now playable:** From Dust, **Metal Fatigue**.
+- **Updated Xalia to [0.4.7](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.7):**
+  - **Fixed Xalia wrongly selecting option from unfocused tabs in Rayman: Raving Rabbids.**
+  - **Added controller support for DirectX Runtime Components installer when launching BioShock for the first time.**
+  - **Added controller support for launchers of the following games: Rocket Knight, Puddle, Zero Escape: The Nonary Games, Metal Slug XX, Mortal Kombat Komplete Edition, Disney Epic Mickey 2: The Power of Two, Batman: Arkham Asylum GOTY, LocoCycle, Ys SEVEN.**
+- **Fixed Experimental regression that made Tom Clancy's Ghost Recon Wildlands unplayable.**
+- **Fixed controller hotplug not working for 8BitDo Ultimate 2C and other controllers that expose multiple HID devices.**
+- **Fixed Sea of Solitude showing black screen on Proton.**
+- Fixed many EA games being uplayable after a recent EA Desktop update.
+- Fixed The King of Fighters XIII Global Match freezing when playing videos from the gallery.
+- Fixed lag spikes caused by Steam overlay being opened for prolonged time.
+- Fixed Hollow Knight Beta update wrongly registering Steam Deck's Steam button as a left trigger.
 - Fixed Judgment freezing during tailing missions on most setups.
 - Made more games using MonoGame playable.
 - Improved VR support so that No Man's Sky VR mode is playable again.
@@ -19,7 +26,7 @@
 - Fixed glitchy video playback in Satisfactory.
 - Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.
 - Fixed Proton 10 regressions:
-  - **Fixed Disintegration getting stuck on the first loading screen.**
+  - Fixed Disintegration getting stuck on the first loading screen.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
   - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
   - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
