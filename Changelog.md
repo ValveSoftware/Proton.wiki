@@ -9,7 +9,7 @@
 - **Fixed Experimental regression that made Tom Clancy's Ghost Recon Wildlands unplayable.**
 - **Fixed controller hotplug not working for 8BitDo Ultimate 2C and other controllers that expose multiple HID devices.**
 - **Fixed Sea of Solitude showing black screen on Proton.**
-- Fixed many EA games being uplayable after a recent EA Desktop update.
+- Fixed many EA games being unplayable after a recent EA Desktop update.
 - Fixed The King of Fighters XIII Global Match freezing when playing videos from the gallery.
 - Fixed lag spikes caused by Steam overlay being opened for prolonged time.
 - Fixed Hollow Knight Beta update wrongly registering Steam Deck's Steam button as a left trigger.
