@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2026-02-11):
+## Available in Proton Experimental (as of 2026-02-27):
 
 - All changes from Proton 10.0-4.
 - **Now playable:** From Dust, Metal Fatigue, **METAL GEAR SURVIVE, Warhammer: Vermintide 2**.
