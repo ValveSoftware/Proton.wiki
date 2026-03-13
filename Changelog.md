@@ -1,15 +1,23 @@
-## Available in Proton Experimental (as of 2026-02-27):
+## Available in Proton Experimental (as of 2026-03-13):
 
 - All changes from Proton 10.0-4.
-- **Now playable:** From Dust, Metal Fatigue, **METAL GEAR SURVIVE, Warhammer: Vermintide 2**.
-- **Updated Xalia to [0.4.8](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.8):**
-  - **Added controller support for the MC Visual C++ 2010 redistributable installer.** 
-  - **Improved gamepad binding support for Graze Counter.**
-  - **Added controller support for launchers of the following games: Red Faction®: Armageddon™, Final Fantasy X/X-2 HD Remaster, Sonic the Hedgehog 4 - Episode II, Hellsinker., Disney Bolt, STAR WARS™ Starfighter™.**
-- **Fixed Xalia intermittently failing to start when game is launched.**
-- **Fixed small memory leak with The King of Fighters XIII Global Match video playback.**
-- **Improved timezone detection.**
-- **Fixed video playback in 我打不过漂亮的她们.**
+- Now playable: From Dust, Metal Fatigue, METAL GEAR SURVIVE, Warhammer: Vermintide 2.
+- **Disabled Xalia for Final Fantasy VII and Final Fantasy VIII Remastered as the launcher support controllers natively.**
+- **Fixed graphical gliches in Duck Game that happen with newer Wine Mono versions.**
+- **Fixed REDLauncher (e.g. as seen with Cyberpunk 2077 and The Witcher 3) taking a long time to exit.**
+- **Fixed a crash in HELLDIVERS 2 happening in high enemy-count missions.**
+- **Fixed Atelier Yumia: The Alchemist of Memories & The Envisioned Land crashing when playing videos in the tutorials.**
+- **Fixed random hangs in Killer Inn.**
+- **Fixed Killer Inn not launching on Steam Decks and other machines with `/tmp` sizes lower than 10GB.**
+- **Fixed Killer Inn not being able to connect to Square Enix account.**
+- Updated Xalia to [0.4.8](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.8):
+  - Added controller support for the MC Visual C++ 2010 redistributable installer.
+  - Improved gamepad binding support for Graze Counter.
+  - Added controller support for launchers of the following games: Red Faction®: Armageddon™, Final Fantasy X/X-2 HD Remaster, Sonic the Hedgehog 4 - Episode II, Hellsinker., Disney Bolt, STAR WARS™ Starfighter™.
+- Fixed Xalia intermittently failing to start when game is launched.
+- Fixed small memory leak with The King of Fighters XIII Global Match video playback.
+- Improved timezone detection.
+- Fixed video playback in 我打不过漂亮的她们.
 - Updated Xalia to [0.4.7](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.7):
   - Fixed Xalia wrongly selecting option from unfocused tabs in Rayman: Raving Rabbids.
   - Added controller support for DirectX Runtime Components installer when launching BioShock for the first time.
