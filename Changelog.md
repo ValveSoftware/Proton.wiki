@@ -53,8 +53,8 @@
 - Fixed intro video not looping in Blazblue Centralfiction.
 - Fixed glitchy video playback in Satisfactory.
 - Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.
-- **Fixed experimental-10 Regressions:**
-  - **Fixed DLSS support in Monster Hunter Stories 3: Twisted Reflection.**
+- Fixed experimental-10 Regressions:
+  - Fixed DLSS support in Monster Hunter Stories 3: Twisted Reflection.
 - Fixed Proton 10 regressions:
   - Fixed Disintegration getting stuck on the first loading screen.
   - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
