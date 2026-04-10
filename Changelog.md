@@ -1,16 +1,19 @@
-## Available in Proton Experimental (as of 2026-03-25):
+## Available in Proton Experimental (as of 2026-04-10):
 
 - All changes from Proton 10.0-4.
-- **Now playable:** From Dust, Metal Fatigue, METAL GEAR SURVIVE, Warhammer: Vermintide 2, **Blaite, Don't Die Dateless, Dummy!**
-- **Fixed Rei and the Floating City not being playable with gamescope.**
-- **Fixed intro video playback in Crimson Desert - previously available via Proton Hotfix.**
-- **Fixed Steam Overlay not working correctly with many EA games.**
-- **Fixed mouse movement behavior in Call of Duty 2.**
-- **Improved emoji support in Idle Trillionaire.**
-- **Disabled Xalia for DEATH STRANDING 2: ON THE BEACH as the launcher has native controller support.**
-- **Fixed rendering issue in launcher of DEATH STRANDING 2: ON THE BEACH.**
-- **Fixed high CPU usage of DEATH STRANDING 2: ON THE BEACH.**
-- **Fixed Proton Experimental regression that caused Microsoft Flight Simulator 2024 to crash on launch.**
+- **Now playable:** From Dust, Metal Fatigue, METAL GEAR SURVIVE, Warhammer: Vermintide 2, Blaite, Don't Die Dateless, Dummy!, **Resident Evil (1996), Resident Evil 2 (1998), Dino Crisis, Dino Crisis 2, Universe Generator: The Golden Sword.**
+- **Added support for SteamWorks SDK 1.64.**
+- **Fixed audio playback when playing intro videos in BIRDCAGE.**
+- **Fixed DCS World Steam Edition getting stuck on launch.**
+- Fixed Rei and the Floating City not being playable with gamescope.
+- Fixed intro video playback in Crimson Desert - previously available via Proton Hotfix.
+- Fixed Steam Overlay not working correctly with many EA games.
+- Fixed mouse movement behavior in Call of Duty 2.
+- Improved emoji support in Idle Trillionaire.
+- Disabled Xalia for DEATH STRANDING 2: ON THE BEACH as the launcher has native controller support.
+- Fixed rendering issue in launcher of DEATH STRANDING 2: ON THE BEACH.
+- Fixed high CPU usage of DEATH STRANDING 2: ON THE BEACH.
+- Fixed Proton Experimental regression that caused Microsoft Flight Simulator 2024 to crash on launch.
 - Disabled Xalia for Final Fantasy VII and Final Fantasy VIII Remastered as the launcher support controllers natively.
 - Fixed graphical gliches in Duck Game that happen with newer Wine Mono versions.
 - Fixed REDLauncher (e.g. as seen with Cyberpunk 2077 and The Witcher 3) taking a long time to exit.
