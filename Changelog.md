@@ -67,8 +67,6 @@
 ### Changelog
 
 ### Proton 11.0 Beta
-Proton 11.0-beta1
------------------
 
 - Now playable (previously worked with Proton Experimental):
   - Universe Generator: The Golden Sword
