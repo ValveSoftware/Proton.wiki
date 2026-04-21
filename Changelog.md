@@ -1,67 +1,9 @@
-## Available in Proton Experimental (as of 2026-04-10):
+## Available in Proton Experimental (as of 2026-04-21):
 
-- All changes from Proton 10.0-4.
-- **Now playable:** From Dust, Metal Fatigue, METAL GEAR SURVIVE, Warhammer: Vermintide 2, Blaite, Don't Die Dateless, Dummy!, **Resident Evil (1996), Resident Evil 2 (1998), Dino Crisis, Dino Crisis 2, Universe Generator: The Golden Sword.**
-- **Added support for SteamWorks SDK 1.64.**
-- **Fixed audio playback when playing intro videos in BIRDCAGE.**
-- **Fixed DCS World Steam Edition getting stuck on launch.**
-- Fixed Rei and the Floating City not being playable with gamescope.
-- Fixed intro video playback in Crimson Desert - previously available via Proton Hotfix.
-- Fixed Steam Overlay not working correctly with many EA games.
-- Fixed mouse movement behavior in Call of Duty 2.
-- Improved emoji support in Idle Trillionaire.
-- Disabled Xalia for DEATH STRANDING 2: ON THE BEACH as the launcher has native controller support.
-- Fixed rendering issue in launcher of DEATH STRANDING 2: ON THE BEACH.
-- Fixed high CPU usage of DEATH STRANDING 2: ON THE BEACH.
-- Fixed Proton Experimental regression that caused Microsoft Flight Simulator 2024 to crash on launch.
-- Disabled Xalia for Final Fantasy VII and Final Fantasy VIII Remastered as the launcher support controllers natively.
-- Fixed graphical gliches in Duck Game that happen with newer Wine Mono versions.
-- Fixed REDLauncher (e.g. as seen with Cyberpunk 2077 and The Witcher 3) taking a long time to exit.
-- Fixed a crash in HELLDIVERS 2 happening in high enemy-count missions.
-- Fixed Atelier Yumia: The Alchemist of Memories & The Envisioned Land crashing when playing videos in the tutorials.
-- Fixed random hangs in Killer Inn.
-- Fixed Killer Inn not launching on Steam Decks and other machines with `/tmp` sizes lower than 10GB.
-- Fixed Killer Inn not being able to connect to Square Enix account.
-- Updated Xalia to [0.4.8](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.8):
-  - Added controller support for the MC Visual C++ 2010 redistributable installer.
-  - Improved gamepad binding support for Graze Counter.
-  - Added controller support for launchers of the following games: Red Faction®: Armageddon™, Final Fantasy X/X-2 HD Remaster, Sonic the Hedgehog 4 - Episode II, Hellsinker., Disney Bolt, STAR WARS™ Starfighter™.
-- Fixed Xalia intermittently failing to start when game is launched.
-- Fixed small memory leak with The King of Fighters XIII Global Match video playback.
-- Improved timezone detection.
-- Fixed video playback in 我打不过漂亮的她们.
-- Updated Xalia to [0.4.7](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.7):
-  - Fixed Xalia wrongly selecting option from unfocused tabs in Rayman: Raving Rabbids.
-  - Added controller support for DirectX Runtime Components installer when launching BioShock for the first time.
-  - Added controller support for launchers of the following games: Rocket Knight, Puddle, Zero Escape: The Nonary Games, Metal Slug XX, Mortal Kombat Komplete Edition, Disney Epic Mickey 2: The Power of Two, Batman: Arkham Asylum GOTY, LocoCycle, Ys SEVEN.
-- Fixed Experimental regression that made Tom Clancy's Ghost Recon Wildlands unplayable.
-- Fixed controller hotplug not working for 8BitDo Ultimate 2C and other controllers that expose multiple HID devices.
-- Fixed Sea of Solitude showing black screen on Proton.
-- Fixed many EA games being unplayable after a recent EA Desktop update.
-- Fixed The King of Fighters XIII Global Match freezing when playing videos from the gallery.
-- Fixed lag spikes caused by Steam overlay being opened for prolonged time.
-- Fixed Hollow Knight Beta update wrongly registering Steam Deck's Steam button as a left trigger.
-- Fixed Judgment freezing during tailing missions on most setups.
-- Made more games using MonoGame playable.
-- Improved VR support so that No Man's Sky VR mode is playable again.
-- Fixed VR controller tracking in Microsoft Flight Simulator.
-- Improved rendering of Rockstar Launcher popups.
-- Fixed Rec Room not being playable after a recent game update.
-- Fixed CHRONO TRIGGER flickering in windowed mode with certain resolutions when using Gamescope.
-- Fixed audio crackling in opening videos of Darksiders Warmastered Edition.
-- Fixed black blocks in dialog windows created by ARC Raiders and The Finals. 
-- Fixed intro video not looping in Blazblue Centralfiction.
-- Fixed glitchy video playback in Satisfactory.
-- Fixed Age of Empires: Definitive Edition cursor desync issues on Steam Decks.
-- Fixed experimental-10 Regressions:
-  - Fixed DLSS support in Monster Hunter Stories 3: Twisted Reflection.
-- Fixed Proton 10 regressions:
-  - Fixed Disintegration getting stuck on the first loading screen.
-  - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
-  - The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) no longer has problems minimizing after Alt-Tabbing.
-  - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
-  - Resident Evil 2 should no longer have issues when changing resolutions on GNOME.
-  - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
+- All changes from Proton 11.0-beta1.
+- Fixed Proton 11 regressions:
+  - They Are Billions should no longer should suffer from low FPS when playing the intro cinematic.
+- Updated vkd3d-proton, dxvk, vkd3d, dxvk-nvapi and FEX to the latest development versions.
 
 ## Available in Proton 11.0
 ### Changelog
