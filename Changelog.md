@@ -1,5 +1,7 @@
 ## Available in Proton Experimental (as of 2026-04-21):
 
+(Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
+
 - All changes from Proton 11.0-beta1.
 - Fixed Proton 11 regressions:
   - They Are Billions should no longer should suffer from low FPS when playing the intro cinematic.
