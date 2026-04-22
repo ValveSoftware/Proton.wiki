@@ -4,7 +4,7 @@
 
 - All changes from Proton 11.0-beta1.
 - Fixed Proton 11 regressions:
-  - They Are Billions should no longer should suffer from low FPS when playing the intro cinematic.
+  - They Are Billions should no longer suffer from low FPS when playing the intro cinematic.
 - Updated vkd3d-proton, dxvk, vkd3d, dxvk-nvapi and FEX to the latest development versions.
 
 ## Available in Proton 11.0
