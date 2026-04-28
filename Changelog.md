@@ -2,7 +2,7 @@
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
-- All changes from Proton 11.0-beta1.
+- All changes from Proton 11.0-beta2.
 - Fixed Proton 11 regressions:
   - They Are Billions should no longer suffer from low FPS when playing the intro cinematic.
 - **Updated Xalia to [0.4.9](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.9) to fix lockups happening when interacting with the EA App.**
