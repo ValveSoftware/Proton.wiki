@@ -87,7 +87,7 @@
 - Resident Evil 2 should no longer have issues when changing resolutions on GNOME.
 - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
 - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
-- Updated Xalia to [0.4.8](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.8):
+- Updated Xalia to [0.4.9](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.9):
     - Added controller support for the MC Visual C++ 2010 redistributable installer.
     - Improved gamepad binding support for Graze Counter.
     - Added controller support for launchers of the following games: Red Faction®: Armageddon™, Final Fantasy X/X-2 HD Remaster, Sonic the Hedgehog 4 - Episode II, Hellsinker., Disney Bolt, STAR WARS™ Starfighter™.
