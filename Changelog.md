@@ -1,12 +1,22 @@
-## Available in Proton Experimental (as of 2026-04-29):
+## Available in Proton Experimental (as of 2026-05-07):
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
 - All changes from Proton 11.0-beta2.
-- **Now playable: Plain Sight.**
-- **Fixed Crimson Desert not being playable after a recent game update.**
-- Fixed Proton 11 regressions:
+- Now playable: Plain Sight, **Konkan Coast Pirate Solutions.**
+- **Fixed Helldivers 2 not launching after a recent game update - previously rolled out via Proton Hotfix.**
+- **Fixed Rocket League not starting with non-English locales after a recent game update.**
+- **Fixed Rocket League incorrectly detecting re-plugged DualShock 4 and DualSense controllers as an additional device.**
+- **Fixed Proton 11 regressions:**
+  - **Crimson Desert should no longer starts in the corner of the screen when using GameScope.**
+  - **BattleBit Remastered is playable again.**
+  - **Assassin's Creed Shadows is playable again.**
+  - **The King of Fighters XIII Global Match should no longer leak memory.**
+  - **Resident Evil 2 should no longer have issue with using low resolution full screen mode on high resolution screens on certain setups.**
+  - **Arma 3 workshop mods should no longer unnecessarily update on each launch.**
+  - **Terraria should no longer perform worse than on Proton 10.**
   - They Are Billions should no longer suffer from low FPS when playing the intro cinematic.
+- Fixed Crimson Desert not being playable after a recent game update.
 - Updated Xalia to [0.4.9](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.9) to fix lockups happening when interacting with the EA App.
 - Updated vkd3d-proton, dxvk, vkd3d, dxvk-nvapi and FEX to the latest development versions.
 
