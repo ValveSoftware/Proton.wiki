@@ -8,7 +8,7 @@
 - **Fixed Rocket League not starting with non-English locales after a recent game update.**
 - **Fixed Rocket League incorrectly detecting re-plugged DualShock 4 and DualSense controllers as an additional device.**
 - **Fixed Proton 11 regressions:**
-  - **Crimson Desert should no longer starts in the corner of the screen when using GameScope.**
+  - **Crimson Desert should no longer start in the corner of the screen when using GameScope.**
   - **BattleBit Remastered is playable again.**
   - **Assassin's Creed Shadows is playable again.**
   - **The King of Fighters XIII Global Match should no longer leak memory.**
