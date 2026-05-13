@@ -2,7 +2,7 @@
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
-- All changes from Proton 11.0-beta2.
+- All changes from Proton 11.0-beta3.
 - Now playable: Plain Sight, **Konkan Coast Pirate Solutions.**
 - **Fixed Helldivers 2 not launching after a recent game update - previously rolled out via Proton Hotfix.**
 - **Fixed Rocket League not starting with non-English locales after a recent game update.**
