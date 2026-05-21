@@ -53,7 +53,7 @@
   - Deadly Premonition
 - Fixed video playback in She Sees Red.
 - Fixed rendering of certain symbols with Ukranian language option in Chambers.
-- Enabled text-to-speech accessibility feature in Pentiment and Grounded.
+- Removed workaround to disable text-to-speech accessibility feature in Pentiment and Grounded, now that the feature works in Proton
 - Fixed voice chat in Phasmophobia lobby for desktop players.
 - Improved rendering of Rockstar Launcher popups.
 - Fixed Sea of Solitude showing black screen on Proton.
