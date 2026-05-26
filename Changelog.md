@@ -1,16 +1,22 @@
-## Available in Proton Experimental (as of 2026-05-20):
+## Available in Proton Experimental (as of 2026-05-26):
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
 - All changes from Proton 11.0-beta5.
-- Now playable: Plain Sight, Konkan Coast Pirate Solutions, **Otherworld Legends 战魂铭人.**
-- **Fixed KeepUp Survival having bad performance and crashing on non-Nvidia GPU.**
-- **Fixed Worms Armageddon ignoring system locale when suggesting language upon team creation.**
-- **Enabled Xalia for Batman: Arkham City GOTY's settings window.**
-- **Fixed Forza Horizon 4 and 5 showing black screen on SteamOS beta.**
-- **Fixed Forza Horizon 6 showing black screen on desktops and SteamOS Beta.**
-- **Fixed Proton 11 regressions:**
-  - **Fixed Source SDK 2007 and Source SDK 2013 Singleplayer failing to find gameinfo.txt.**
+- Now playable: Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人.
+- **Fixed War Thunder occasionally crashing when pressing "To Battle!".**
+- **Fixed video playback in STAR WARS Starfighter.**
+- **Fixed sound in Idle Iktah.**
+- **Fixed Subnautica 2 hanging on a first launch after install on some setups.**
+- **Fixed Far Cry 4 randomly hanging during launch.**
+- **Fixed Squad randomly hanging on health warning screen on launch.**
+- Fixed KeepUp Survival having bad performance and crashing on non-Nvidia GPU.
+- Fixed Worms Armageddon ignoring system locale when suggesting language upon team creation.
+- Enabled Xalia for Batman: Arkham City GOTY's settings window.
+- Fixed Forza Horizon 4 and 5 showing black screen on SteamOS beta.
+- Fixed Forza Horizon 6 showing black screen on desktops and SteamOS Beta.
+- Fixed Proton 11 regressions:
+  - Fixed Source SDK 2007 and Source SDK 2013 Singleplayer failing to find gameinfo.txt.
   - Crimson Desert should no longer start in the corner of the screen when using GameScope.
   - BattleBit Remastered is playable again.
   - Assassin's Creed Shadows is playable again.
