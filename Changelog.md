@@ -16,7 +16,7 @@
 - **Fixed Proton 11 regressions:**
   - **Need for Speed Hot Pursuit Remastered now has working input when set to fullscreen mode on Steam Decks.**
   - **Guild Wars 2 should no longer show KDE's taskbar when in fullscreen.**
-  - **Addressed performance regression affecting Exanima on certain setups.**
+  - **Addressed performance regression affecting Exanima affecting certain setups.**
   - Homeworld 2 Classic from Homeworld Remastered Collection should now behave correctly on alt+tab.**
   - SHOGUN: Total War no longer should end up on a black screen after alt+tab.
   - Fixed Source SDK 2007 and Source SDK 2013 Singleplayer failing to find gameinfo.txt.
