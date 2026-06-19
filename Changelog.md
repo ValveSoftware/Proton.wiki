@@ -1,22 +1,22 @@
-## Available in Proton Experimental (as of 2026-06-10):
+## Available in Proton Experimental (as of 2026-06-19):
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
 - All changes from Proton 11.0-beta5.
 - Now playable: Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds.
-- **Fixed Mirror's Edge Catalyst freezing on systems without Nvidia GPUs due to nvapi presence.**
-- **Fixed Vagante freezing on character select on setups with using Wayland with Nvidia GPUs.**
-- **Fixed gamma issues in Exanima on certain setups.**
-- **Fixed Moero Chronicle wrongly restarting the intro video every time the game loses focus during playback.**
-- **Fixed No Limits 2 Roller Coaster Simulation rendering wrong colors with Nvidia GPUs on Wayland.**
-- **Fixed Call of Duty (2003) rendering wrong colors in the main menu.**
-- **Fixed video playback in Psycho-Sleuth Demo.**
-- **Fixed Warhammer: Dark Omen (Classic) displaying low resolution map on certain setups.**
-- **Fixed Path of Exile and Path of Exile 2 crashing caused by specific character usage in chat.**
+- **Fixed Tom Clancy’s The Division 2 not starting when Steam Properties language is set to certain values.**
+- **Fixed Metal Gear Solid V: The Phantom Pain not being playable after a recent game update.**
+- **Fixed a memory leak in HITMAN World of Assassination.**
+- **Fixed cinematic playback in Resident Evil 0 HD Remaster.**
+- **Fixed intro video playback in Legend of Mana.**
+- **Fixed Proton Experimental regression that broke keyboard controls in XCOM 2.**
+- **Fixed Proton Experimental regression that made controller buttons incorrectly mapped in Like a Dragon: Infinite Wealth.**
+- **Fixed Arc Raiders not being playable for some users after a recent game update.**
 - **Fixed Proton 11 regressions:**
-  - **Need for Speed Hot Pursuit Remastered now has working input when set to fullscreen mode on Steam Decks.**
-  - **Guild Wars 2 should no longer show KDE's taskbar when in fullscreen.**
-  - **Addressed performance regression affecting Exanima affecting certain setups.**
+  - **Improved rendering of the Imperiums: Greek Wars launcher.**
+  - Need for Speed Hot Pursuit Remastered now has working input when set to fullscreen mode on Steam Decks.
+  - Guild Wars 2 should no longer show KDE's taskbar when in fullscreen.
+  - Addressed performance regression affecting Exanima affecting certain setups.
   - Homeworld 2 Classic from Homeworld Remastered Collection should now behave correctly on alt+tab.**
   - SHOGUN: Total War no longer should end up on a black screen after alt+tab.
   - Fixed Source SDK 2007 and Source SDK 2013 Singleplayer failing to find gameinfo.txt.
@@ -28,6 +28,15 @@
   - Arma 3 workshop mods should no longer unnecessarily update on each launch.
   - Terraria should no longer perform worse than on Proton 10.
   - They Are Billions should no longer suffer from low FPS when playing the intro cinematic.
+- Fixed Mirror's Edge Catalyst freezing on systems without Nvidia GPUs due to nvapi presence.
+- Fixed Vagante freezing on character select on setups with using Wayland with Nvidia GPUs.
+- Fixed gamma issues in Exanima on certain setups.
+- Fixed Moero Chronicle wrongly restarting the intro video every time the game loses focus during playback.
+- Fixed No Limits 2 Roller Coaster Simulation rendering wrong colors with Nvidia GPUs on Wayland.
+- Fixed Call of Duty (2003) rendering wrong colors in the main menu.
+- Fixed video playback in Psycho-Sleuth Demo.
+- Fixed Warhammer: Dark Omen (Classic) displaying low resolution map on certain setups.
+- Fixed Path of Exile and Path of Exile 2 crashing caused by specific character usage in chat.
 - Fixed saves not working in Hyperdevotion Noire: Goddess Black Heart
 - Fixed audio distortion in intro video of Warhammer 40,000: Dakka Squadron - Flyboyz Edition.
 - Fixed Forza Horizon 6 closing after system suspend/resume.
