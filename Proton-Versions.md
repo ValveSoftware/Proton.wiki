@@ -10,7 +10,7 @@ This flavor is intended for **public testing of experimental features**. The gam
 
 ## Proton Hotfix
 
-It's a special version of Proton that contains **targeted fixes for new, important games**. It's used when there's no time to do a proper Stable or Experimental release. **It's intended to be short lived** and be phased out once the fix matures and is released as a part of one of the other flavors. Most of the time it hosts an outdated build.
+It's a special version of Proton that contains **targeted fixes for new, important games**. It's used when there's no time to do a proper Stable or Experimental release. **It's intended to be short lived** and phased out once the fix matures and is released as a part of one of the other flavors. Most of the time it hosts an outdated build.
 
 ## Proton Bleeding Edge
 
