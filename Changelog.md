@@ -2,7 +2,7 @@
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
-- All changes from Proton 11.0-beta5.
+- All changes from Proton 11.0-1.
 - Now playable: Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds.
 - **Fixed Escape from Monkey Island crashing on some setups.**
 - **Fixed audio issues in DRAGON QUEST BUILDERS happening after device suspend.**
@@ -72,7 +72,7 @@
 ## Available in Proton 11.0
 ### Changelog
 
-### Proton 11.0 Beta
+### Proton 11.0-1
 
 - Now playable (previously worked with Proton Experimental):
   - Universe Generator: The Golden Sword
@@ -87,7 +87,7 @@
   - METAL GEAR SURVIVE
   - Warhammer: Vermintide 2
   - Metal Fatigue
-  - SHOGUN: Total War.
+  - SHOGUN: Total War
 - Newly playable:
   - Unknown Faces
   - Gothic 1 Classic
@@ -113,10 +113,9 @@
 - Fixed Killer Inn not being able to connect to Square Enix account.
 - Fixed graphical gliches in Duck Game that happen with newer Wine Mono versions.
 - Fixed REDLauncher (e.g. as seen with Cyberpunk 2077 and The Witcher 3) taking a long time to exit.
-- Fixed Hollow Knight Beta update wrongly registering Steam Deck's Steam button as a left trigger.
+- Fixed Hollow Knight wrongly registering Steam Deck's Steam button as a left trigger after a game update.
 - Fixed controller hotplug not working for 8BitDo Ultimate 2C and other controllers that expose multiple HID devices.
 - Fixed Xalia intermittently failing to start when game is launched.
-- Fixed small memory leak with The King of Fighters XIII Global Match video playback.
 - Improved timezone detection.
 - Fixed video playback in 我打不过漂亮的她们.
 - Fixed lag spikes caused by Steam overlay being opened for prolonged time.
@@ -125,22 +124,21 @@
 - Fixed black blocks in dialog windows created by ARC Raiders and The Finals.
 - Fixed glitchy video playback in Satisfactory.
 - Fixed Rec Room not being playable after a recent game update.
-- Fixed The King of Fighters XIII Global Match freezing when playing videos from the gallery.
+- Fixed THE KING OF FIGHTERS XIII GLOBAL MATCH freezing when playing videos from the gallery.
 - Fixed intro video not looping in Blazblue Centralfiction.
-- Removed workaround to disable text-to-speech accessibility feature in Pentiment and Grounded, now that the feature works in Proton
 - Made more games using MonoGame playable.
 - Improved support for Kodi media player.
 - Added System Voice support for multiple languages in Phasmophobia.
 - Fixed KDE window maximization support.
 - Fixed Brighter Shores window resizing support.
 - Improved Space Engineers dual monitor support
-- Fixed scaling issue with Arma: Reforger when changing window modes.
+- Fixed scaling issue with Arma Reforger when changing window modes.
 - Fixed Dungeon Siege tools showing up at character's feet.
 - Improved focus loss behavior with RoBoRumble.
 - Fixed rendering issue in Hellsinker. launcher.
 - Fixed stutter from keyboard input in Titanfall 2.
 - Fixed audio playback when playing intro videos in BIRDCAGE.
-- Fixed hang after METAL GEAR SOLID 2: Sons of Liberty end credits.
+- Fixed hang after METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version end credits.
 - Fixed Disintegration getting stuck on the first loading screen.
 - Fixed CHRONO TRIGGER flickering in windowed mode with certain resolutions when using Gamescope.
 - RAGE no longer has focus issues when Alt-Tabbing on KDE Wayland.
@@ -148,20 +146,21 @@
 - Resident Evil 2 should no longer have issues when changing resolutions on GNOME.
 - Call of Duty: WWII should no longer fail to render properly in fullscreen native resolution on setups with dual monitors.
 - Age of Empires II: Definitive Edition no longer has issues with keyboard registration after refocusing the game.
+- Fixed Far Cry 4 randomly hanging during launch.
 - Updated Xalia to [0.4.9](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.9):
+    - Fixed lockups happening when interacting with the EA App.
     - Added controller support for the MC Visual C++ 2010 redistributable installer.
     - Improved gamepad binding support for Graze Counter.
-    - Added controller support for launchers of the following games: Red Faction®: Armageddon™, Final Fantasy X/X-2 HD Remaster, Sonic the Hedgehog 4 - Episode II, Hellsinker., Disney Bolt, STAR WARS™ Starfighter™.
+    - Added controller support for launchers of the following games: Red Faction®: Armageddon™, Final Fantasy X/X-2 HD Remaster, Sonic the Hedgehog 4 Episode II, Hellsinker., Disney Bolt, STAR WARS™ Starfighter™, Rocket Knight, Puddle, Zero Escape: The Nonary Games, Metal Slug XX, Mortal Kombat Komplete Edition, Disney Epic Mickey 2: The Power of Two, Batman: Arkham Asylum GOTY, LocoCycle, Ys SEVEN, Resident Evil (1996), Resident Evil 2 (1998), Resident Evil 3 Nemesis (1999), Dino Crisis, Dino Crisis 2.
     - Fixed Xalia wrongly selecting option from unfocused tabs in Rayman: Raving Rabbids.
     - Added controller support for DirectX Runtime Components installer when launching BioShock for the first time.
-    - Added controller support for launchers of the following games: Rocket Knight, Puddle, Zero Escape: The Nonary Games, Metal Slug XX, Mortal Kombat Komplete Edition, Disney Epic Mickey 2: The Power of Two, Batman: Arkham Asylum GOTY, LocoCycle, Ys SEVEN, Resident Evil (1996), Resident Evil 2 (1998), Resident Evil 3 Nemesis (1999), Dino Crisis, Dino Crisis 2.
 - Rebased on top of [Wine 11.0](https://gitlab.winehq.org/wine/wine/-/releases/wine-11.0).
-- Added FEX-[2604](https://fex-emu.com/FEX-2604/) for ARM64EC builds.
+- Added [FEX-2605](https://github.com/FEX-Emu/FEX/releases/tag/FEX-2605) for ARM64EC builds.
 - Updated vkd3d to [vkd3d-1.19](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-1.19)-139-g[30b93dcea8b0](https://gitlab.winehq.org/wine/vkd3d/-/commit/30b93dcea8b0).
 - Updated dxvk to v2.7.1-467-g[83e503b4ae6d](https://github.com/doitsujin/dxvk/commit/83e503b4ae6d) from [Proton 11 support branch](https://github.com/doitsujin/dxvk/tree/proton-11).
 - Updated dxvk-nvapi to [v0.9.1](https://github.com/jp7677/dxvk-nvapi/releases/tag/v0.9.1).
 - Updated Wine Mono to [11.0.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.0.0).
-- Updated vkd3d-proton to [proton-20260410](https://github.com/HansKristian-Work/vkd3d-proton/tree/proton-20260410).
+- Updated vkd3d-proton to [proton-20260410](https://github.com/HansKristian-Work/vkd3d-proton/tree/proton-20260410)
 
 ## Available in Proton 10.0
 ### Changelog
