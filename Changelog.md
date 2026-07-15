@@ -1,16 +1,18 @@
-## Available in Proton Experimental (as of 2026-07-02):
+## Available in Proton Experimental (as of 2026-07-16):
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
 - All changes from Proton 11.0-1.
-- Now playable: Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds.
-- **Fixed Escape from Monkey Island crashing on some setups.**
-- **Fixed audio issues in DRAGON QUEST BUILDERS happening after device suspend.**
-- **Fixed Proton Experimental regressions:**
-  - **Debug menu in SCP: Secret Laboratory works again.**
-  - **Deathloop is playable again with NVIDIA GPUs.**
+- **Now playable:** Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds, **Heroes of the Three Kingdoms 7.**
+- **Fixed sprites not rendering in Zombie Estate 2.**
+- **Fixed Diablo IV not being playable after a recent game update.**
+- **Fixed Marvel Rivals crashing after a recent game update.**
+- **Fixed RPGMaker Engine games freezing after being minimized inside of gamescope.**
+- **Fixed audio cutting out in Touhou Danmaku Kagura Phantasia Lost.**
 - **Fixed Proton 11 regressions:**
-  - **Natural Selection 2 should be able to connect to servers again.**
+  - **The Coma 3: Bloodlines is playable again.**
+  - **Elite Dangerous HUD Mod should no no longer crashing the game.**
+  - Natural Selection 2 should be able to connect to servers again.
   - Crysis 2 Remastered should no longer hang on game load when ray tracing is enabled.
   - Improved rendering of the Imperiums: Greek Wars launcher.
   - Need for Speed Hot Pursuit Remastered now has working input when set to fullscreen mode on Steam Decks.
@@ -27,6 +29,8 @@
   - Arma 3 workshop mods should no longer unnecessarily update on each launch.
   - Terraria should no longer perform worse than on Proton 10.
   - They Are Billions should no longer suffer from low FPS when playing the intro cinematic.
+- Fixed Escape from Monkey Island crashing on some setups.
+- Fixed audio issues in DRAGON QUEST BUILDERS happening after device suspend.
 - Fixed DIRT 5 crashing on CPUs with hybrid cores.
 - Improved controller support on desktops in Kingdom Come: Deliverance II.
 - Fixed Arc Raiders being broken on some setups after after a recent game update.
