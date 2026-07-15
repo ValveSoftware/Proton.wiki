@@ -1,4 +1,4 @@
-## Available in Proton Experimental (as of 2026-07-16):
+## Available in Proton Experimental (as of 2026-07-15):
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
