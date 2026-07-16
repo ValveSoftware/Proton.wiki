@@ -11,7 +11,7 @@
 - **Fixed audio cutting out in Touhou Danmaku Kagura Phantasia Lost.**
 - **Fixed Proton 11 regressions:**
   - **The Coma 3: Bloodlines is playable again.**
-  - **Elite Dangerous HUD Mod should no no longer crashing the game.**
+  - **Elite Dangerous HUD Mod should no longer crashing the game.**
   - Natural Selection 2 should be able to connect to servers again.
   - Crysis 2 Remastered should no longer hang on game load when ray tracing is enabled.
   - Improved rendering of the Imperiums: Greek Wars launcher.
