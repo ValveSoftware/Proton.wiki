@@ -1,17 +1,21 @@
-## Available in Proton Experimental (as of 2026-07-15):
+## Available in Proton Experimental (as of 2026-07-28):
 
 (Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
 
 - All changes from Proton 11.0-1.
-- **Now playable:** Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds, **Heroes of the Three Kingdoms 7.**
-- **Fixed sprites not rendering in Zombie Estate 2.**
-- **Fixed Diablo IV not being playable after a recent game update.**
-- **Fixed Marvel Rivals crashing after a recent game update.**
-- **Fixed RPGMaker Engine games freezing after being minimized inside of gamescope.**
-- **Fixed audio cutting out in Touhou Danmaku Kagura Phantasia Lost.**
+- **Now playable:** Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds, Heroes of the Three Kingdoms 7, **Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel.**
+- **Improved controller support for Far Cry New Dawn, Binding of Isaac: Rebirth and Split/Second when Steam Input is used.**
+- **Fixed Far Cry New Dawn showing GPU warning with AMD GPUs.**
+- **Fixed Squad not starting when set to non-English locale.**
+- **Fixed Dungeons & Dragons: Chronicles of Mystara not displaying available resolution correctly on some setups.**
+- **Fixed Dark and Darker sometimes hanging on start.**
+- **Improved reliability of controller hotplug.**
+- **Added Steamworks SDK 1.65 support.**
 - **Fixed Proton 11 regressions:**
-  - **The Coma 3: Bloodlines is playable again.**
-  - **Elite Dangerous HUD Mod should no longer crash the game.**
+  - **The Talos Principle and The Talos Principle VR should no longer incorrectly show the login window on launch.**
+  - **Awakened PoE Trade should be able to read clipboard set by Proton reliably again.**
+  - The Coma 3: Bloodlines is playable again.
+  - Elite Dangerous HUD Mod should no longer crash the game.
   - Natural Selection 2 should be able to connect to servers again.
   - Crysis 2 Remastered should no longer hang on game load when ray tracing is enabled.
   - Improved rendering of the Imperiums: Greek Wars launcher.
@@ -29,6 +33,11 @@
   - Arma 3 workshop mods should no longer unnecessarily update on each launch.
   - Terraria should no longer perform worse than on Proton 10.
   - They Are Billions should no longer suffer from low FPS when playing the intro cinematic.
+- Fixed sprites not rendering in Zombie Estate 2.
+- Fixed Diablo IV not being playable after a recent game update.
+- Fixed Marvel Rivals crashing after a recent game update.
+- Fixed RPGMaker Engine games freezing after being minimized inside of gamescope.
+- Fixed audio cutting out in Touhou Danmaku Kagura Phantasia Lost.
 - Fixed Escape from Monkey Island crashing on some setups.
 - Fixed audio issues in DRAGON QUEST BUILDERS happening after device suspend.
 - Fixed DIRT 5 crashing on CPUs with hybrid cores.
