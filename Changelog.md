@@ -1,7 +1,5 @@
 ## Available in Proton Experimental (as of 2026-07-28):
 
-(Steam restart after downloading the first Proton 11-based update may be necessary for everything to work properly.)
-
 - All changes from Proton 11.0-1.
 - **Now playable:** Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds, Heroes of the Three Kingdoms 7, **Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel.**
 - **Improved controller support for Far Cry New Dawn, Binding of Isaac: Rebirth and Split/Second when Steam Input is used.**
