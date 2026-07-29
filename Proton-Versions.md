@@ -14,6 +14,6 @@ Most of the time it hosts an outdated build. Occasionally it hosts a special ver
 
 ## Proton Bleeding Edge
 
-This is an **automated and untested** release of Proton that happens on Experimental's beta branch (find Proton Experimental in Steam's Library -> properties -> betas). It automatically picks up latest developemnt in dxvk, vkd3d-proton, dxvk-nvapi, vkd3d and Proton's wine.
+This is an **automated and untested** release of Proton that happens on Experimental's beta branch (find Proton Experimental in Steam's Library -> right click on the entry or click the cog icon in the main view after selecting the entry -> properties -> game versions & betas). It automatically picks up latest developemnt in dxvk, vkd3d-proton, dxvk-nvapi, vkd3d and Proton's wine.
 
 **It can eat your game prefix / saves. Use it at your own risk.**
