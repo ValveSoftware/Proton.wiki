@@ -1,15 +1,21 @@
-## Available in Proton Experimental (as of 2026-08-07):
+## Available in Proton Experimental (as of 2026-08-18):
 
 - All changes from Proton 11.0-1.
-- Now playable: Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds, Heroes of the Three Kingdoms 7, Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel.
-- **Fixed Far Cry 5 showing old drivers warning with AMD GPUs.**
-- **Fixed HDR not working properly in Far Cry 5.**
-- **Fixed Steam authentication failure in Nightingale.**
-- **Fixed garbled and flickering rendering in SYDE Rugby League Simulator.**
-- **Fixed Proton 11 regressions:**
-  - **Lords of The Fallen is playable again.**
-  - **Forza Horizon 4 should no longer leak memory on first start on KDE Wayland.**
-  - **Command & Conquer: Generals, Command & Conquer: Renegade, Command & Conquer Generals Zero Hour, Command & Conquer Red Alert 3, Command & Conquer Red Alert 3, Command & Conquer 3: Kane's Wrath and Command & Conquer 3: Tiberium Wars should detect custom Steam Workshop levels again.**
+- **Now playable:** Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds, Heroes of the Three Kingdoms 7, Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, **City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War**.
+- **Fixed Horizon Zero Dawn Remastered and The Last of Us Part II showing Gnome's top bar in fullscreen mode.**
+- **Fixed The Unfinished Swan locking up after opening the book.**
+- **Fixed Avatar: Frontiers of Pandora not detecting game controllers.**
+- **Fixed middle mouse button not being able to move camera in Company of Heroes 3.**
+- **Fixed some input issues occurring after changing focus between the game and the launcher in Arma 3 on gamescope.**
+- **Fixed the main menu of The I of the Dragon being non-interactable with the mouse cursor.**
+- **Fixed Experimental regressions:**
+  - **Elisa: The Innkeeper - Prequel is playable again.**
+- **Fixed Proton 11 regression:**
+  - **CEG-using games should no longer take extra time to start.**
+  - **Command & Conquer: Generals should no longer have graphical glitches in the menu.**
+  - Lords of The Fallen is playable again.
+  - Forza Horizon 4 should no longer leak memory on first start on KDE Wayland.
+  - Command & Conquer: Generals, Command & Conquer: Renegade, Command & Conquer Generals Zero Hour, Command & Conquer Red Alert 3, Command & Conquer Red Alert 3, Command & Conquer 3: Kane's Wrath and Command & Conquer 3: Tiberium Wars should detect custom Steam Workshop levels again.
   - The Talos Principle and The Talos Principle VR should no longer incorrectly show the login window on launch.
   - Awakened PoE Trade should be able to read clipboard set by Proton reliably again.
   - The Coma 3: Bloodlines is playable again.
@@ -31,6 +37,10 @@
   - Arma 3 workshop mods should no longer unnecessarily update on each launch.
   - Terraria should no longer perform worse than on Proton 10.
   - They Are Billions should no longer suffer from low FPS when playing the intro cinematic.
+- Fixed Far Cry 5 showing old drivers warning with AMD GPUs.
+- Fixed HDR not working properly in Far Cry 5.
+- Fixed Steam authentication failure in Nightingale.
+- Fixed garbled and flickering rendering in SYDE Rugby League Simulator.
 - Improved controller support for Far Cry New Dawn, Binding of Isaac: Rebirth and Split/Second when Steam Input is used.
 - Fixed Far Cry New Dawn showing GPU warning with AMD GPUs.
 - Fixed Squad not starting when set to non-English locale.
