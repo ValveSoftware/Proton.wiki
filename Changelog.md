@@ -25,7 +25,6 @@
 - Fixed garbled and flickering rendering in SYDE Rugby League Simulator.
 - Improved controller support for Far Cry New Dawn, Binding of Isaac: Rebirth and Split/Second when Steam Input is used.
 - Fixed Far Cry New Dawn showing GPU warning with AMD GPUs.
-- Added Steamworks SDK 1.65 support.
 - Fixed audio cutting out in Touhou Danmaku Kagura Phantasia Lost.
 - Improved controller support on desktops in Kingdom Come: Deliverance II.
 - Fixed Tom Clancy’s The Division 2 not starting when Steam Properties language is set to certain values.
