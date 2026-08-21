@@ -27,14 +27,6 @@
 - Fixed Far Cry New Dawn showing GPU warning with AMD GPUs.
 - Fixed audio cutting out in Touhou Danmaku Kagura Phantasia Lost.
 - Improved controller support on desktops in Kingdom Come: Deliverance II.
-- Fixed Tom Clancy’s The Division 2 not starting when Steam Properties language is set to certain values.
-- Fixed Proton Experimental regression that broke keyboard controls in XCOM 2.
-- Fixed Proton Experimental regression that made controller buttons incorrectly mapped in Like a Dragon: Infinite Wealth.
-- Fixed Forza Horizon 6 closing after system suspend/resume.
-- Fixed Subnautica 2 hanging on a first launch after install on some setups.
-- Fixed Far Cry 4 randomly hanging during launch.
-- Fixed Squad randomly hanging on health warning screen on launch.
-- Fixed Crimson Desert not being playable after a recent game update.
 - Updated vkd3d-proton, dxvk, vkd3d, dxvk-nvapi and FEX to the latest development versions.
 
 
