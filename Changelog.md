@@ -1,41 +1,23 @@
 ## Available in Proton Experimental (as of 2026-08-18):
 
-- All changes from Proton 11.0-1.
-- **Now playable:** Plain Sight, Konkan Coast Pirate Solutions, Otherworld Legends 战魂铭人, Warhammer: Dark Omen (Classic), Portal Worlds, Heroes of the Three Kingdoms 7, Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, **City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War**.
+- All changes from Proton 11.0-2.
+- **Now playable:**  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, **City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War**.
 - **Fixed Horizon Zero Dawn Remastered and The Last of Us Part II showing Gnome's top bar in fullscreen mode.**
 - **Fixed The Unfinished Swan locking up after opening the book.**
 - **Fixed Avatar: Frontiers of Pandora not detecting game controllers.**
 - **Fixed middle mouse button not being able to move camera in Company of Heroes 3.**
 - **Fixed some input issues occurring after changing focus between the game and the launcher in Arma 3 on gamescope.**
 - **Fixed the main menu of The I of the Dragon being non-interactable with the mouse cursor.**
-- **Fixed Experimental regressions:**
-  - **Elisa: The Innkeeper - Prequel is playable again.**
-- **Fixed Proton 11 regression:**
-  - **CEG-using games should no longer take extra time to start.**
+- Fixed Proton 11 regression:
   - **Command & Conquer: Generals should no longer have graphical glitches in the menu.**
   - Lords of The Fallen is playable again.
   - Forza Horizon 4 should no longer leak memory on first start on KDE Wayland.
-  - Command & Conquer: Generals, Command & Conquer: Renegade, Command & Conquer Generals Zero Hour, Command & Conquer Red Alert 3, Command & Conquer Red Alert 3, Command & Conquer 3: Kane's Wrath and Command & Conquer 3: Tiberium Wars should detect custom Steam Workshop levels again.
-  - The Talos Principle and The Talos Principle VR should no longer incorrectly show the login window on launch.
   - Awakened PoE Trade should be able to read clipboard set by Proton reliably again.
-  - The Coma 3: Bloodlines is playable again.
   - Elite Dangerous HUD Mod should no longer crash the game.
-  - Natural Selection 2 should be able to connect to servers again.
-  - Crysis 2 Remastered should no longer hang on game load when ray tracing is enabled.
-  - Improved rendering of the Imperiums: Greek Wars launcher.
-  - Need for Speed Hot Pursuit Remastered now has working input when set to fullscreen mode on Steam Decks.
   - Guild Wars 2 should no longer show KDE's taskbar when in fullscreen.
-  - Addressed performance regression affecting Exanima affecting certain setups.
-  - Homeworld 2 Classic from Homeworld Remastered Collection should now behave correctly on alt+tab.**
-  - SHOGUN: Total War no longer should end up on a black screen after alt+tab.
-  - Fixed Source SDK 2007 and Source SDK 2013 Singleplayer failing to find gameinfo.txt.
   - Crimson Desert should no longer start in the corner of the screen when using GameScope.
   - BattleBit Remastered is playable again.
   - Assassin's Creed Shadows is playable again.
-  - The King of Fighters XIII Global Match should no longer leak memory.
-  - Resident Evil 2 should no longer have issue with using low resolution full screen mode on high resolution screens on certain setups.
-  - Arma 3 workshop mods should no longer unnecessarily update on each launch.
-  - Terraria should no longer perform worse than on Proton 10.
   - They Are Billions should no longer suffer from low FPS when playing the intro cinematic.
 - Fixed Far Cry 5 showing old drivers warning with AMD GPUs.
 - Fixed HDR not working properly in Far Cry 5.
@@ -43,59 +25,20 @@
 - Fixed garbled and flickering rendering in SYDE Rugby League Simulator.
 - Improved controller support for Far Cry New Dawn, Binding of Isaac: Rebirth and Split/Second when Steam Input is used.
 - Fixed Far Cry New Dawn showing GPU warning with AMD GPUs.
-- Fixed Squad not starting when set to non-English locale.
-- Fixed Dungeons & Dragons: Chronicles of Mystara not displaying available resolution correctly on some setups.
-- Fixed Dark and Darker sometimes hanging on start.
-- Improved reliability of controller hotplug.
 - Added Steamworks SDK 1.65 support.
-- Fixed sprites not rendering in Zombie Estate 2.
-- Fixed Diablo IV not being playable after a recent game update.
-- Fixed Marvel Rivals crashing after a recent game update.
-- Fixed RPGMaker Engine games freezing after being minimized inside of gamescope.
 - Fixed audio cutting out in Touhou Danmaku Kagura Phantasia Lost.
-- Fixed Escape from Monkey Island crashing on some setups.
-- Fixed audio issues in DRAGON QUEST BUILDERS happening after device suspend.
-- Fixed DIRT 5 crashing on CPUs with hybrid cores.
 - Improved controller support on desktops in Kingdom Come: Deliverance II.
-- Fixed Arc Raiders being broken on some setups after after a recent game update.
-- Fixed Trove Public Test Server failing to launch after a recent game update.
 - Fixed Tom Clancy’s The Division 2 not starting when Steam Properties language is set to certain values.
-- Fixed Metal Gear Solid V: The Phantom Pain not being playable after a recent game update.
-- Fixed a memory leak in HITMAN World of Assassination.
-- Fixed cinematic playback in Resident Evil 0 HD Remaster.
-- Fixed intro video playback in Legend of Mana.
 - Fixed Proton Experimental regression that broke keyboard controls in XCOM 2.
 - Fixed Proton Experimental regression that made controller buttons incorrectly mapped in Like a Dragon: Infinite Wealth.
-- Fixed Arc Raiders not being playable for some users after a recent game update.
-- Fixed Mirror's Edge Catalyst freezing on systems without Nvidia GPUs due to nvapi presence.
-- Fixed Vagante freezing on character select on setups with using Wayland with Nvidia GPUs.
-- Fixed gamma issues in Exanima on certain setups.
-- Fixed Moero Chronicle wrongly restarting the intro video every time the game loses focus during playback.
-- Fixed No Limits 2 Roller Coaster Simulation rendering wrong colors with Nvidia GPUs on Wayland.
-- Fixed Call of Duty (2003) rendering wrong colors in the main menu.
-- Fixed video playback in Psycho-Sleuth Demo.
-- Fixed Warhammer: Dark Omen (Classic) displaying low resolution map on certain setups.
-- Fixed Path of Exile and Path of Exile 2 crashing caused by specific character usage in chat.
-- Fixed saves not working in Hyperdevotion Noire: Goddess Black Heart
-- Fixed audio distortion in intro video of Warhammer 40,000: Dakka Squadron - Flyboyz Edition.
 - Fixed Forza Horizon 6 closing after system suspend/resume.
-- Fixed War Thunder occasionally crashing when pressing "To Battle!".
-- Fixed video playback in STAR WARS Starfighter.
-- Fixed sound in Idle Iktah.
 - Fixed Subnautica 2 hanging on a first launch after install on some setups.
 - Fixed Far Cry 4 randomly hanging during launch.
 - Fixed Squad randomly hanging on health warning screen on launch.
-- Fixed KeepUp Survival having bad performance and crashing on non-Nvidia GPU.
-- Fixed Worms Armageddon ignoring system locale when suggesting language upon team creation.
-- Enabled Xalia for Batman: Arkham City GOTY's settings window.
-- Fixed Forza Horizon 4 and 5 showing black screen on SteamOS beta.
-- Fixed Forza Horizon 6 showing black screen on desktops and SteamOS Beta.
-- Fixed Helldivers 2 not launching after a recent game update - previously rolled out via Proton Hotfix.
-- Fixed Rocket League not starting with non-English locales after a recent game update.
-- Fixed Rocket League incorrectly detecting re-plugged DualShock 4 and DualSense controllers as an additional device.
 - Fixed Crimson Desert not being playable after a recent game update.
 - Updated Xalia to [0.4.9](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.9) to fix lockups happening when interacting with the EA App.
 - Updated vkd3d-proton, dxvk, vkd3d, dxvk-nvapi and FEX to the latest development versions.
+
 
 ## Available in Proton 11.0
 ### Changelog
@@ -116,7 +59,6 @@
   - CEG-using games should no longer take extra time to start.
   - Command & Conquer: Generals, Command & Conquer: Renegade, Command & Conquer Generals Zero Hour, Command & Conquer Red Alert 3, Command & Conquer Red Alert 3, Command & Conquer 3: Kane's Wrath and Command & Conquer 3: Tiberium Wars should detect custom Steam Workshop levels again.
   - Terraria should no longer perform worse than on Proton 10.
-  - Improved rendering of the Imperiums: Greek Wars launcher.
   - Arma 3 workshop mods should no longer unnecessarily update on each launch.
   - Source SDK 2007 and Source SDK 2013 Singleplayer should no longer fail to find gameinfo.txt.
   - Natural Selection 2 should be able to connect to servers again.
