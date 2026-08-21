@@ -36,7 +36,6 @@
 - Fixed Far Cry 4 randomly hanging during launch.
 - Fixed Squad randomly hanging on health warning screen on launch.
 - Fixed Crimson Desert not being playable after a recent game update.
-- Updated Xalia to [0.4.9](https://github.com/madewokherd/xalia/releases/tag/xalia-0.4.9) to fix lockups happening when interacting with the EA App.
 - Updated vkd3d-proton, dxvk, vkd3d, dxvk-nvapi and FEX to the latest development versions.
 
 
