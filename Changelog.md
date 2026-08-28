@@ -1,20 +1,26 @@
-## Available in Proton Experimental (as of 2026-08-18):
+## Available in Proton Experimental (as of 2026-08-28):
 
 - All changes from Proton 11.0-2.
-- **Now playable:**  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, **City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War**.
-- **Fixed Horizon Zero Dawn Remastered and The Last of Us Part II showing Gnome's top bar in fullscreen mode.**
-- **Fixed The Unfinished Swan locking up after opening the book.**
-- **Fixed Avatar: Frontiers of Pandora not detecting game controllers.**
-- **Fixed middle mouse button not being able to move camera in Company of Heroes 3.**
-- **Fixed some input issues occurring after changing focus between the game and the launcher in Arma 3 on gamescope.**
-- **Fixed the main menu of The I of the Dragon being non-interactable with the mouse cursor.**
-- Fixed Proton 11 regression:
-  - **Command & Conquer: Generals should no longer have graphical glitches in the menu.**
+- **Now playable:**  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, **One Shot: Fading Memory, Impulse Response.**
+- **Fixed controllers not working in Dragon Age: Inquisition.**
+- **Fixed Proton 11 regressions:**
+  - **Surviving Deponia Playtest is playable again.**
+  - **FLY'N now starts in fullscreen properly.**
+  - **Mugsters should no longer display the taskbar over the game with certain window managers.**
+  - **Far Cry will no longer be uninteractible after switching to a different application and back on SteamOS.**
+  - **Warhammer: Vermintide 2 should no longer display the title bar in fullscreen mode with certain window managers.**
+  - Command & Conquer: Generals should no longer have graphical glitches in the menu.
   - Lords of The Fallen is playable again.
   - Forza Horizon 4 should no longer leak memory on first start on KDE Wayland.
   - Awakened PoE Trade should be able to read clipboard set by Proton reliably again.
   - Elite Dangerous HUD Mod should no longer crash the game.
   - Guild Wars 2 should no longer show KDE's taskbar when in fullscreen.
+- Fixed Horizon Zero Dawn Remastered and The Last of Us Part II showing Gnome's top bar in fullscreen mode.
+- Fixed The Unfinished Swan locking up after opening the book.
+- Fixed Avatar: Frontiers of Pandora not detecting game controllers.
+- Fixed middle mouse button not being able to move camera in Company of Heroes 3.
+- Fixed some input issues occurring after changing focus between the game and the launcher in Arma 3 on gamescope.
+- Fixed the main menu of The I of the Dragon being non-interactable with the mouse cursor.
 - Fixed Far Cry 5 showing old drivers warning with AMD GPUs.
 - Fixed HDR not working properly in Far Cry 5.
 - Fixed Steam authentication failure in Nightingale.
