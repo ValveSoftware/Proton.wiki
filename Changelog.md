@@ -1,15 +1,19 @@
-## Available in Proton Experimental (as of 2026-09-04):
+## Available in Proton Experimental (as of 2026-09-11):
 
 - All changes from Proton 11.0-2.
-- **Now playable:**  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, **Cool People Club.**
-- **Fixed Achron displaying warning about missing fonts.**
-- **Fixed rendering issues affecting the carpet in The I of the Dragon.**
-- **Fixed controller not working reliably in Far Cry 4.**
-- **Fixed Proton 11 regressions:**
-  - **RaceRoom Racing Experience will now load the HUD in-game during races.**
-  - **Lunacid: Tears of the Moon is playable again.**
-  - **Ligo is playable again.**
-  - **Intro videos in Grand Theft Auto III play again.**
+- **Now playable:**  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, **8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World**
+- **Fixed missing character voice lines in STEINS;GATE RE:BOOT.**
+- **Fixed EA App titles not displaying the correct splash image.**
+- **Fixed Borderlands 4 showing up command prompt on the first launch.**
+- **Updated Wine Mono to [11.2.1](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.2.1).**
+- Fixed Achron displaying warning about missing fonts.
+- Fixed rendering issues affecting the carpet in The I of the Dragon.
+- Fixed controller not working reliably in Far Cry 4.
+- Fixed Proton 11 regressions:
+  - RaceRoom Racing Experience will now load the HUD in-game during races.
+  - Lunacid: Tears of the Moon is playable again.
+  - Ligo is playable again.
+  - Intro videos in Grand Theft Auto III play again.
   - Surviving Deponia Playtest is playable again.
   - FLY'N now starts in fullscreen properly.
   - Mugsters should no longer display the taskbar over the game with certain window managers.
