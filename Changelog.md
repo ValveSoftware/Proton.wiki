@@ -1,15 +1,19 @@
-## Available in Proton Experimental (as of 2026-09-11):
+## Available in Proton Experimental (as of 2026-09-21):
 
 - All changes from Proton 11.0-2.
-- **Now playable:**  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, **8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World**
-- **Fixed missing character voice lines in STEINS;GATE RE:BOOT.**
-- **Fixed EA App titles not displaying the correct splash image.**
-- **Fixed Borderlands 4 showing up command prompt on the first launch.**
-- **Updated Wine Mono to [11.2.1](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.2.1).**
-- Fixed Achron displaying warning about missing fonts.
-- Fixed rendering issues affecting the carpet in The I of the Dragon.
-- Fixed controller not working reliably in Far Cry 4.
-- Fixed Proton 11 regressions:
+- Now playable:  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, 8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World.
+- **Fixed Ragnarok: The New World to be playable on other devices than Steam Decks.**
+- **Fixed Winning Post 9 not accepting Japanese kana input.**
+- **Fixed video playback in Making Lovers.**
+- **Fixed EA App Launcher login window not being focused properly with Gamescope.**
+- **Fixed VITAL not being able to close redist installer with Xalia.**
+- **Fixed Fallout: New Vegas incorrectly highlighting some options in the launcher with Xalia.**
+- **Fixed Call of Duty: Modern Warfare 2 (2009) Safe Mode window popup not working with Xalia.**
+- **Disabled Xalia for Final Fantasy XI's gamepad configuration window to avoid interfering with built-in controller support.**
+- **Updated Wine Mono to [11.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.3.0).**
+- **Updated Xalia to [0.5.0](https://github.com/madewokherd/xalia/releases/tag/xalia-0.5.0).**
+- **Fixed Proton 11 regressions:**
+  - **Deus Ex: Mankind Divided should be playable again with AMD GPUs.**
   - RaceRoom Racing Experience will now load the HUD in-game during races.
   - Lunacid: Tears of the Moon is playable again.
   - Ligo is playable again.
@@ -25,6 +29,13 @@
   - Awakened PoE Trade should be able to read clipboard set by Proton reliably again.
   - Elite Dangerous HUD Mod should no longer crash the game.
   - Guild Wars 2 should no longer show KDE's taskbar when in fullscreen.
+- Fixed missing character voice lines in STEINS;GATE RE:BOOT.
+- Fixed EA App titles not displaying the correct splash image.
+- Fixed Borderlands 4 showing up command prompt on the first launch.
+- Updated Wine Mono to [11.2.1](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.2.1).
+- Fixed Achron displaying warning about missing fonts.
+- Fixed rendering issues affecting the carpet in The I of the Dragon.
+- Fixed controller not working reliably in Far Cry 4.
 - Fixed controllers not working in Dragon Age: Inquisition.
 - Fixed Horizon Zero Dawn Remastered and The Last of Us Part II showing Gnome's top bar in fullscreen mode.
 - Fixed The Unfinished Swan locking up after opening the book.
