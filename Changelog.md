@@ -1,19 +1,25 @@
-## Available in Proton Experimental (as of 2026-09-21):
+## Available in Proton Experimental (as of 2026-09-25):
 
 - All changes from Proton 11.0-2.
 - Now playable:  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, 8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World.
-- **Fixed Ragnarok: The New World to be playable on other devices than Steam Decks.**
-- **Fixed Winning Post 9 not accepting Japanese kana input.**
-- **Fixed video playback in Making Lovers.**
-- **Fixed EA App Launcher login window not being focused properly with Gamescope.**
-- **Fixed VITAL not being able to close redist installer with Xalia.**
-- **Fixed Fallout: New Vegas incorrectly highlighting some options in the launcher with Xalia.**
-- **Fixed Call of Duty: Modern Warfare 2 (2009) Safe Mode window popup not working with Xalia.**
-- **Disabled Xalia for Final Fantasy XI's gamepad configuration window to avoid interfering with built-in controller support.**
-- **Updated Wine Mono to [11.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.3.0).**
-- **Updated Xalia to [0.5.0](https://github.com/madewokherd/xalia/releases/tag/xalia-0.5.0).**
-- **Fixed Proton 11 regressions:**
-  - **Deus Ex: Mankind Divided should be playable again with AMD GPUs.**
+- **Fixed a Proton Experimental regression that made CEG-protected games unplayable.**
+- **Fixed Crysis and Crysis Wars not being playable with some newer AMD CPUs that support CPUID faulting.**
+- **Fixed rendering corruption in Return to Krondor.**
+- **Fixed Japanese text rendering in Killer7.**
+- **Fixed Hide and Moo! showing error when quitting the game.**
+- **Added early support for 32bit OpenXR (requires `PROTON_USE_WOW64=1` on x86).**
+- Fixed Ragnarok: The New World to be playable on other devices than Steam Decks.
+- Fixed Winning Post 9 not accepting Japanese kana input.
+- Fixed video playback in Making Lovers.
+- Fixed EA App Launcher login window not being focused properly with Gamescope.
+- Fixed VITAL not being able to close redist installer with Xalia.
+- Fixed Fallout: New Vegas incorrectly highlighting some options in the launcher with Xalia.
+- Fixed Call of Duty: Modern Warfare 2 (2009) Safe Mode window popup not working with Xalia.
+- Disabled Xalia for Final Fantasy XI's gamepad configuration window to avoid interfering with built-in controller support.
+- Updated Wine Mono to [11.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.3.0).
+- Updated Xalia to [0.5.0](https://github.com/madewokherd/xalia/releases/tag/xalia-0.5.0).
+- Fixed Proton 11 regressions:
+  - Deus Ex: Mankind Divided should be playable again with AMD GPUs.
   - RaceRoom Racing Experience will now load the HUD in-game during races.
   - Lunacid: Tears of the Moon is playable again.
   - Ligo is playable again.
