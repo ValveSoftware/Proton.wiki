@@ -2,11 +2,15 @@
 
 - All changes from Proton 11.0-2.
 - Now playable:  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, 8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World.
-- **Fixed a rendering issue in Sword of the Stars II: Enhanced Edition**
-- **Fixed a memory leak in Plan B: Terraform**
-- **Fixed a crash in Terminator: Dark Fate - Defiance**
-- **Fixed camera rotation stutter regression in experimental branch with STEEL GULLET Demo**
-- **Fixed Blue Effect VR not starting on some CPUs**
+- **Fixed a rare prefix corruption that caused controllers to be not detected on subsequent launches with that prefix.**
+- **Fixed hang on exit in Labyrinth of Touhou Tri -The Dreaming Girls & The Mysterious Orbs-.**
+- **Fixed green line appearing at the bottom of the opening cutscene in Terminator: Dark Fate - Defiance.**
+- **Reenabled Xalia for Deus Ex: Mankind Divided to improve controller support in launcher.**
+- Fixed a rendering issue in Sword of the Stars II: Enhanced Edition.
+- Fixed a memory leak in Plan B: Terraform.
+- Fixed a crash in Terminator: Dark Fate - Defiance.
+- Fixed camera rotation stutter regression in experimental branch with STEEL GULLET Demo.
+- Fixed Blue Effect VR not starting on some CPUs.
 - Fixed a Proton Experimental regression that made CEG-protected games unplayable.
 - Fixed Crysis and Crysis Wars not being playable with some newer AMD CPUs that support CPUID faulting.
 - Fixed rendering corruption in Return to Krondor.
@@ -24,8 +28,9 @@
 - Updated Wine Mono to [11.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.3.0).
 - Updated Xalia to [0.5.0](https://github.com/madewokherd/xalia/releases/tag/xalia-0.5.0).
 - Fixed Proton 11 regressions:
-  - **LARA CROFT AND THE TEMPLE OF OSIRIS no longer has controller stutter**
-  - **Locoland is playing videos properly again.**
+  - **Arma 3 launcher properly displays popup window when hovering over options again.** 
+  - LARA CROFT AND THE TEMPLE OF OSIRIS no longer has controller stutter.
+  - Locoland is playing videos properly again.
   - Deus Ex: Mankind Divided should be playable again with AMD GPUs.
   - RaceRoom Racing Experience will now load the HUD in-game during races.
   - Lunacid: Tears of the Moon is playable again.
