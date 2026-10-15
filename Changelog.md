@@ -31,7 +31,7 @@
 - Updated Wine Mono to [11.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.3.0).
 - Updated Xalia to [0.5.0](https://github.com/madewokherd/xalia/releases/tag/xalia-0.5.0).
 - Fixed Proton 11 regressions:
-  - **Arma 3 launcher properly displays popup window when hovering over options again.** 
+  - Arma 3 launcher properly displays popup window when hovering over options again.
   - LARA CROFT AND THE TEMPLE OF OSIRIS no longer has controller stutter.
   - Locoland is playing videos properly again.
   - Deus Ex: Mankind Divided should be playable again with AMD GPUs.
