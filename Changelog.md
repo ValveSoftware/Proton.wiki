@@ -1,10 +1,17 @@
-## Available in Proton Experimental (as of 2026-10-15):
+## Available in Proton Experimental (as of 2026-10-30):
 
 - All changes from Proton 11.0-2.
-- Now playable:  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, 8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World, **Breadbox**.
-- **Fixed a crash regression in C&C Red Alert, Counterstike and The Aftermath.**
-- **Fixed a controller hotplugging regression in Chrono Trigger.**
-- **Fixed a rare crash in ARC Raiders.**
+- Now playable:  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, 8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World, Breadbox, **Gray Raven, Crown Trick**
+- **Fixed The Witcher 3: Wild Hunt - Remastered having long load times after death when game controllers are plugged in.**
+- **Fixed mouse wheel scrolling in METAL GEAR SOLID V: GROUND ZEROES.**
+- **Fixed Way of the Hunter 2 and other games having issues on setups without Nvidia GPUs due to dxvk-nvapi presence.**
+- **Fixed BeamNG.drive crashing with their Vulkan renderer after a recent game update.**
+- **Fixed issue where multiple instances of Xalia were running in parallel.**
+- **Fixed Valor Mortis displaying driver GPU warning with AMD GPUs.**
+- **Fixed random crash in Helldivers 2 after a recent game update.**
+- Fixed a crash regression in C&C Red Alert, Counterstike and The Aftermath.
+- Fixed a controller hotplugging regression in Chrono Trigger.
+- Fixed a rare crash in ARC Raiders.
 - Fixed a rare prefix corruption that caused controllers to be not detected on subsequent launches with that prefix.
 - Fixed hang on exit in Labyrinth of Touhou Tri -The Dreaming Girls & The Mysterious Orbs-.
 - Fixed green line appearing at the bottom of the opening cutscene in Terminator: Dark Fate - Defiance.
