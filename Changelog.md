@@ -1,21 +1,24 @@
-## Available in Proton Experimental (as of 2026-11-10):
+## Available in Proton Experimental (as of 2026-11-13):
 
 - All changes from Proton 11.0-2.
-- Now playable:  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, 8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World, Breadbox, Gray Raven, Crown Trick, **Danganronpa V3: Killing Harmony**.
-- **Fixed Aliens: Fireteam Elite 2 hanging on the intro cutscene when allowed to play fully instead of being skipped.**
-- **Fixed AION 2 crashing when clicking audio icon in the party info.**
-- **Fixed video playback in Phantom Blade Zero when using high resolutions.**
-- **Fixed multiplayer in Catharage.**
-- **Fixed text to speech not working in Overwatch.**
-- **Fixed Age of Empires: Definitive Edition crashing when pressing arrow keys in text input fields.**
-- **Fixed DARK SOULS II: Scholar of the First Sin not being playable on the Steam Frame.**
-- **Fixed bad controller mappings in ONE PIECE PIRATE WARRIORS 3 with Steam Input enabled.**
-- **Fixed The Forest crashing when swapping through multiplayer options.**
-- **Fixed some HID-using peripherals crashing Proton's input stack making controllers unusable.**
-- **Fixed experimental regression that caused Wild Assault to crash on launch.**
-- **Fixed microphone not working in Among Us 3D on devices other than Steam Deck.**
-- **Added support for Nvidia Streamline OTA updates.**
-- **Updated Xalia to [0.5.0.1](https://github.com/madewokherd/xalia/releases/tag/xalia-0.5.0.1) to help with idle CPU usage.**
+- Now playable:  Welcome to Elderfield Demo, The Rabbit's Scroll, Blair Witch VR, Elisa: The Innkeeper - Prequel, City Car Driving, Korea. IL-2 Series, The Heroic Legend of America: Second Revolutionary War, One Shot: Fading Memory, Impulse Response, Cool People Club, 8bit Fiesta - The Drinking Game, Bloody Zombies, Soul Land: Awakening World, Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, **ArcheAge Chronicles.**
+- **Fixed Warhammer 40,000: Darktide not working in windowed mode.**
+- **Fixed Deep Rock Galactic hitching when clicking mouse.**
+- **Fixed VRChat news videos having wavy colors during playback.**
+- Fixed Aliens: Fireteam Elite 2 hanging on the intro cutscene when allowed to play fully instead of being skipped.
+- Fixed AION 2 crashing when clicking audio icon in the party info.
+- Fixed video playback in Phantom Blade Zero when using high resolutions.
+- Fixed multiplayer in Catharage.
+- Fixed text to speech not working in Overwatch.
+- Fixed Age of Empires: Definitive Edition crashing when pressing arrow keys in text input fields.
+- Fixed DARK SOULS II: Scholar of the First Sin not being playable on the Steam Frame.
+- Fixed bad controller mappings in ONE PIECE PIRATE WARRIORS 3 with Steam Input enabled.
+- Fixed The Forest crashing when swapping through multiplayer options.
+- Fixed some HID-using peripherals crashing Proton's input stack making controllers unusable.
+- Fixed experimental regression that caused Wild Assault to crash on launch.
+- Fixed microphone not working in Among Us 3D on devices other than Steam Deck.
+- Added support for Nvidia Streamline OTA updates.
+- Updated Xalia to [0.5.0.1](https://github.com/madewokherd/xalia/releases/tag/xalia-0.5.0.1) to help with idle CPU usage.
 - Fixed The Witcher 3: Wild Hunt - Remastered having long load times after death when game controllers are plugged in.
 - Fixed mouse wheel scrolling in METAL GEAR SOLID V: GROUND ZEROES.
 - Fixed Way of the Hunter 2 and other games having issues on setups without Nvidia GPUs due to dxvk-nvapi presence.
