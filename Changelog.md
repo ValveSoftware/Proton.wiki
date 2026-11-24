@@ -102,6 +102,97 @@
 ## Available in Proton 11.0
 ### Changelog
 
+### Proton 11.0-3
+
+- Now playable:
+  - Hero Plus
+  - City Car Driving
+  - Soul Land: Awakening World
+  - Bloody Zombies
+  - Welcome to Elderfield Demo
+  - The Heroic Legend of America: Second Revolutionary War
+  - Blair Witch VR
+  - Cool People Club
+  - The Eden of Grisaia
+  - The Rabbit's Scroll
+  - Elisa: The Innkeeper - Prequel
+  - Korea. IL-2 Series
+  - One Shot: Fading Memory
+  - Impulse Response
+  - 8Bit Fiesta
+- Improved controller support for Far Cry New Dawn, Binding of Isaac: Rebirth and Split/Second when Steam Input is used.
+- Fixed a controller hotplugging regression in Chrono Trigger.
+- Re-enabled Xalia for Deus Ex: Mankind Divided to improve controller support in launcher.
+- Improved Xalia support for Final Fantasy XI launcher to avoid breaking gamepad configuration.
+- Fixed Call of Duty: Modern Warfare 2 (2009) Safe Mode window popup not working with Xalia.
+- Fixed Seed of God displaying a non-fatal error on game launch.
+- Fixed RaceRoom Racing crashing when joining a ranked race.
+- Fixed Fallout: New Vegas incorrectly highlighting some options in the launcher with Xalia.
+- Fixed Achron displaying warning about missing fonts.
+- Fixed VITAL not being able to close the redist installer window with Xalia.
+- Fixed Final Fantasy XIV launcher not working on the Steam Frame.
+- Fixed The Unfinished Swan locking up after opening the book.
+- Fixed a memory leak in Plan B: Terraform.
+- Fixed audio cutting out in Touhou Danmaku Kagura Phantasia Lost.
+- Fixed audio issues in DRAGON QUEST BUILDERS happening after device suspend.
+- Fixed audio issues in LEGO Batman: The Videogame.
+- Fixed audio issues appearing after 30 min of gameplay in Plants vs Zombies: Game of the Year.
+- Fixed a crash in Terminator: Dark Fate - Defiance.
+- Fixed controllers not working in Dragon Age: Inquisition.
+- Fixed Hide and Moo! showing error when quitting the game.
+- Added early support for 32bit OpenXR (requires `PROTON_USE_WOW64=1` on x86).
+- Fixed Crysis and Crysis Wars not being playable for some newer AMD CPUs that support CPUID faulting.
+- Fixed Steam authentication failure in Nightingale.
+- Fixed rendering corruption in Return to Krondor.
+- Fixed Ragnarok: The New World to be playable on other devices than Steam Decks.
+- Fixed Far Cry 5 showing old GPU drivers warning with AMD GPUs.
+- Fixed HDR in Far Cry 5 on OLED Steam Decks.
+- Fixed Legends of Dawn Reborn displaying error message box on start.
+- Fixed Blue Effect VR not starting on some CPUs.
+- Fixed The Unfinished Swan book being upside down.
+- Fixed rendering issues with Sword of the Stars II: Enhanced Edition.
+- Fixed blue outline around Worms Blast window.
+- Fixed "SuspendThread loop" crash with VRChat when fsync is used.
+- Fixed Horizon Zero Dawn Remastered and The Last of Us Part II showing Gnome's top bar in fullscreen mode.
+- Fixed the main menu of The I of the Dragon being non-interactable with the mouse cursor.
+- Fixed video playback in Making Lovers.
+- Fixed some input issues occurring after changing focus between the game and the launcher in Arma 3 on gamescope.
+- Fixed rendering issues affecting the carpet in The I of the Dragon.
+- Fixed Avatar: Frontiers of Pandora and Star Wars Outlaws not detecting game controllers.
+- Fixed Borderlands 4 showing up command prompt on the first launch.
+- Fixed Japanese text rendering in Killer7.
+- Fixed garbled and flickering rendering in SYDE Rugby League Simulator.
+- Fixed middle mouse button not being able to move camera in Company of Heroes 3.
+- Fixed camera rotation stutter regression in STEEL GULLET Demo.
+- Fixed Far Cry New Dawn showing GPU warning with AMD GPUs.
+- Fixed Proton 11 regressions:
+  - Deus Ex: Mankind Divided should be playable again with AMD GPUs.
+  - Lords of The Fallen is playable again.
+  - Command & Conquer™: Generals should no longer have graphical glitches in the menu.
+  - Serious Sam Double D XXL campaign should no longer crash on launch.
+  - Guild Wars 2 should no longer show KDE's taskbar when in fullscreen.
+  - Surviving Deponia Playtest is playable again.
+  - Intro videos in Grand Theft Auto III and Locoland play again.
+  - Lunacid: Tears of the Moon is playable again.
+  - Ligo is playable again.
+  - Forza Horizon 4 should no longer leak memory on first start on KDE Wayland.
+  - Far Cry will no longer be uninteractible after switching to a different application and back on SteamOS.
+  - Improved focus loss behavior on KDE for several games including Overwatch and Garry's Mod.
+  - Mugsters should no longer display the taskbar over the game with certain window managers.
+  - Awakened PoE Trade should be able to read clipboard set by Proton reliably again.
+  - LARA CROFT AND THE TEMPLE OF OSIRIS no longer has controller stutter.
+  - RaceRoom Racing Experience will now load the HUD in-game during races.
+  - FLY'N now starts in fullscreen properly.
+  - Command & Conquer: Red Alert Counterstrike and The Aftermath is playable again.
+  - Empyrion: Galactic Survival video plays video correctly again.
+- Updated dxvk and vkd3d-proton to the latest state of their Proton 11 support branches.
+- Updated vkd3d to [2.1](https://gitlab.winehq.org/wine/vkd3d/-/releases/vkd3d-2.1).
+- Updated dxvk-nvapi to v0.9.2-94-g0f26995d8126.
+- Updated Wine Mono to [11.3.0](https://gitlab.winehq.org/mono/wine-mono/-/releases/wine-mono-11.3.0).
+- Updated Xalia to [0.5.0.1](https://github.com/madewokherd/xalia/releases/tag/xalia-0.5.0.1).
+- Updated FEX to [2610](https://fex-emu.com/FEX-2610/).
+
+
 ### Proton 11.0-2
 
 - Now playable:
