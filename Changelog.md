@@ -36,7 +36,6 @@
   - Locoland is playing videos properly again.
   - Warhammer: Vermintide 2 should no longer display the title bar in fullscreen mode with certain window managers.
   - Elite Dangerous HUD Mod should no longer crash the game.
-- Fixed missing character voice lines in STEINS;GATE RE:BOOT.
 - Fixed controller not working reliably in Far Cry 4.
 - Fixed some input issues occurring after changing focus between the game and the launcher in Arma 3 on gamescope.
 - Improved controller support on desktops in Kingdom Come: Deliverance II.
