@@ -1,10 +1,15 @@
-## Available in Proton Experimental (as of 2026-11-13):
+## Available in Proton Experimental (as of 2026-11-27):
 
 - All changes from Proton 11.0-3.
-- Now playable: Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, **ArcheAge Chronicles.**
-- **Fixed Warhammer 40,000: Darktide not working in windowed mode.**
-- **Fixed Deep Rock Galactic hitching when clicking mouse.**
-- **Fixed VRChat news videos having wavy colors during playback.**
+- **Now playable:** Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, ArcheAge Chronicles, **EVERYONE'S TIER LIST!**
+- **Fixed FBC: Firebreak crashing when anyone joins a party.**
+- **Fixed main menu and HUD rendering in VR mode in F1 22 and F1 23.**
+- **Fixed missing audio in the cutscenes of Terminator: Dark Fate - Defiance.**
+- **Fixed memory leak of the Strange Brigade launcher.**
+- **Fixed missing text on new game intro screen in Return to Krondor.**
+- Fixed Warhammer 40,000: Darktide not working in windowed mode.
+- Fixed Deep Rock Galactic hitching when clicking mouse.
+- Fixed VRChat news videos having wavy colors during playback.
 - Fixed Aliens: Fireteam Elite 2 hanging on the intro cutscene when allowed to play fully instead of being skipped.
 - Fixed AION 2 crashing when clicking audio icon in the party info.
 - Fixed video playback in Phantom Blade Zero when using high resolutions.
