@@ -1,12 +1,18 @@
-## Available in Proton Experimental (as of 2026-11-27):
+## Available in Proton Experimental (as of 2026-12-04):
 
 - All changes from Proton 11.0-3.
-- **Now playable:** Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, ArcheAge Chronicles, **EVERYONE'S TIER LIST!**
-- **Fixed FBC: Firebreak crashing when anyone joins a party.**
-- **Fixed main menu and HUD rendering in VR mode in F1 22 and F1 23.**
-- **Fixed missing audio in the cutscenes of Terminator: Dark Fate - Defiance.**
-- **Fixed memory leak of the Strange Brigade launcher.**
-- **Fixed missing text on new game intro screen in Return to Krondor.**
+- **Now playable:** Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, ArcheAge Chronicles, EVERYONE'S TIER LIST!, **CPM2, Sudden Strike Gold, Cool People Club, Nancy Drew Dossier: Lights, Camera, Curses!**
+- **Fixed Sword Art Online: Hollow Realization Deluxe Edition crashing on machines with high CPU count.**
+- **Fixed Sword Art Online: Hollow Realization Deluxe Edition freezing after tutorial.**
+- **Fixed voice chat in Gray Zone Warfare not working after a recent game update.**
+- **Fixed The Electorate missing scenario data if installed on an external drive in some cases.**
+- **Fixed some icons appearing black in load/save game dialogs in RollerCoaster Tycoon.**
+- **Fixed Warcraft III: Reforged failing to start after a recent game update.**
+- Fixed FBC: Firebreak crashing when anyone joins a party.
+- Fixed main menu and HUD rendering in VR mode in F1 22 and F1 23.
+- Fixed missing audio in the cutscenes of Terminator: Dark Fate - Defiance.
+- Fixed memory leak of the Strange Brigade launcher.
+- Fixed missing text on new game intro screen in Return to Krondor.
 - Fixed Warhammer 40,000: Darktide not working in windowed mode.
 - Fixed Deep Rock Galactic hitching when clicking mouse.
 - Fixed VRChat news videos having wavy colors during playback.
