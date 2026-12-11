@@ -1,13 +1,18 @@
-## Available in Proton Experimental (as of 2026-12-04):
+## Available in Proton Experimental (as of 2026-12-11):
 
 - All changes from Proton 11.0-3.
-- **Now playable:** Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, ArcheAge Chronicles, EVERYONE'S TIER LIST!, **CPM2, Sudden Strike Gold, Cool People Club, Nancy Drew Dossier: Lights, Camera, Curses!**
-- **Fixed Sword Art Online: Hollow Realization Deluxe Edition crashing on machines with high CPU count.**
-- **Fixed Sword Art Online: Hollow Realization Deluxe Edition freezing after tutorial.**
-- **Fixed voice chat in Gray Zone Warfare not working after a recent game update.**
-- **Fixed The Electorate missing scenario data if installed on an external drive in some cases.**
-- **Fixed some icons appearing black in load/save game dialogs in RollerCoaster Tycoon.**
-- **Fixed Warcraft III: Reforged failing to start after a recent game update.**
+- Now playable: Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, ArcheAge Chronicles, EVERYONE'S TIER LIST!, CPM2, Sudden Strike Gold, Cool People Club, Nancy Drew Dossier: Lights, Camera, Curses!
+- ***Fix Hogwarts Legacy not launching on ARM64 systems.**
+- **Fixed Attack on Titan 3 / A.O.T. 3 DEMO being stuck on a black screen.**
+- **Fixed Proton 11 regressions:**
+    - **Lumberjack Dynasty should render Simplified Chinese correctly again.**
+- **Fixed Proton Experimental regression that made Surgeon Simulator: Experience Reality hang on start.**
+- Fixed Sword Art Online: Hollow Realization Deluxe Edition crashing on machines with high CPU count.
+- Fixed Sword Art Online: Hollow Realization Deluxe Edition freezing after tutorial.
+- Fixed voice chat in Gray Zone Warfare not working after a recent game update.
+- Fixed The Electorate missing scenario data if installed on an external drive in some cases.
+- Fixed some icons appearing black in load/save game dialogs in RollerCoaster Tycoon.
+- Fixed Warcraft III: Reforged failing to start after a recent game update.*
 - Fixed FBC: Firebreak crashing when anyone joins a party.
 - Fixed main menu and HUD rendering in VR mode in F1 22 and F1 23.
 - Fixed missing audio in the cutscenes of Terminator: Dark Fate - Defiance.
