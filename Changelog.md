@@ -1,18 +1,26 @@
-## Available in Proton Experimental (as of 2026-12-11):
+## Available in Proton Experimental (as of 2026-12-22):
 
 - All changes from Proton 11.0-3.
-- Now playable: Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, ArcheAge Chronicles, EVERYONE'S TIER LIST!, CPM2, Sudden Strike Gold, Cool People Club, Nancy Drew Dossier: Lights, Camera, Curses!
-- ***Fix Hogwarts Legacy not launching on ARM64 systems.**
-- **Fixed Attack on Titan 3 / A.O.T. 3 DEMO being stuck on a black screen.**
-- **Fixed Proton 11 regressions:**
-    - **Lumberjack Dynasty should render Simplified Chinese correctly again.**
-- **Fixed Proton Experimental regression that made Surgeon Simulator: Experience Reality hang on start.**
+- **Now playable:** Breadbox, Gray Raven, Crown Trick, Danganronpa V3: Killing Harmony, ArcheAge Chronicles, EVERYONE'S TIER LIST!, CPM2, Sudden Strike Gold, Cool People Club, Nancy Drew Dossier: Lights, Camera, Curses!, **Star Mining Co.**
+- **Fixed Grimwar Playtest crashing on launch for some of the Steam accounts.**
+- **Fixed more memory leaks in The King of Fighters XIII Global Match.**
+- **Fixed stuttering in Metro Redux when using DLSS.**
+- **Fixed sprite rendering issues in ETHER VAPOR Remaster.**
+- **Fixed Age of Empires II: Definitive Edition freezing on Steam Frame.**
+- **Fixed a crash in Mafia II Demo.**
+- **Fixed text rendering issues in Quake Live on Steam Frame.**
+- **Fixed hang on exit in Love Begins with Goodbye.**
+- Fix Hogwarts Legacy not launching on ARM64 systems.
+- Fixed Attack on Titan 3 / A.O.T. 3 DEMO being stuck on a black screen.
+- Fixed Proton 11 regressions:
+    - Lumberjack Dynasty should render Simplified Chinese correctly again.
+- Fixed Proton Experimental regression that made Surgeon Simulator: Experience Reality hang on start.
 - Fixed Sword Art Online: Hollow Realization Deluxe Edition crashing on machines with high CPU count.
 - Fixed Sword Art Online: Hollow Realization Deluxe Edition freezing after tutorial.
 - Fixed voice chat in Gray Zone Warfare not working after a recent game update.
 - Fixed The Electorate missing scenario data if installed on an external drive in some cases.
 - Fixed some icons appearing black in load/save game dialogs in RollerCoaster Tycoon.
-- Fixed Warcraft III: Reforged failing to start after a recent game update.*
+- Fixed Warcraft III: Reforged failing to start after a recent game update.
 - Fixed FBC: Firebreak crashing when anyone joins a party.
 - Fixed main menu and HUD rendering in VR mode in F1 22 and F1 23.
 - Fixed missing audio in the cutscenes of Terminator: Dark Fate - Defiance.
